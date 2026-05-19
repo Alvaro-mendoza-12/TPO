@@ -838,6 +838,131 @@ h1, h2, h3, h4 {
 }
 
 /* ==========================================================================
+   CASES VIEW
+   ========================================================================== */
+.cases-header {
+    text-align: center;
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.cases-header h2 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.cases-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.case-card {
+    padding: 2rem;
+}
+
+.case-title {
+    color: var(--accent-primary);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.case-qa {
+    margin-top: 1.5rem;
+}
+
+.case-qa h4 {
+    color: var(--text-primary);
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+}
+
+.case-qa p, .case-qa ul {
+    color: var(--text-secondary);
+    line-height: 1.7;
+}
+
+.case-qa ul {
+    padding-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.case-qa li {
+    margin-bottom: 0.5rem;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    margin: 1.5rem 0;
+}
+
+.case-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.case-table th {
+    background: var(--accent-light);
+    color: var(--accent-primary);
+    padding: 1rem;
+    text-align: left;
+}
+
+.case-table td {
+    padding: 1rem;
+    border-top: 1px solid var(--border-glass);
+    color: var(--text-secondary);
+}
+
+.form-group {
+    margin-bottom: 2rem;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin-bottom: 0.75rem;
+    line-height: 1.4;
+}
+
+.exam-textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-glass);
+    background: rgba(0,0,0,0.05);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    resize: vertical;
+    transition: var(--transition);
+}
+
+[data-theme="dark"] .exam-textarea {
+    background: rgba(255,255,255,0.05);
+}
+
+.exam-textarea:focus {
+    outline: none;
+    border-color: var(--accent-primary);
+    background: var(--bg-secondary);
+    box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.btn-large {
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+}
+
+/* ==========================================================================
    ANIMATIONS & UTILITIES
    ========================================================================== */
 .animate-slide-up {
@@ -926,5 +1051,51 @@ h1, h2, h3, h4 {
     
     .btn {
         width: 100%;
+    }
+    
+    .exam-footer {
+        flex-direction: column;
+    }
+}
+
+/* ==========================================================================
+   PRINT STYLES (EXPORT TO PDF)
+   ========================================================================== */
+@media print {
+    body {
+        background: white;
+        color: black;
+    }
+
+    .app-header, 
+    .dashboard-controls, 
+    #btn-back-dashboard-cases,
+    .exam-footer {
+        display: none !important;
+    }
+
+    .glass-panel {
+        background: none;
+        box-shadow: none;
+        border: 1px solid #ccc;
+        margin-bottom: 2rem;
+    }
+
+    .exam-textarea {
+        border: 1px solid #000;
+        background: transparent !important;
+        color: #000 !important;
+    }
+    
+    .text-gradient {
+        background: none;
+        -webkit-text-fill-color: black;
+        color: black;
+    }
+    
+    .case-title {
+        color: black;
+        border-bottom: 2px solid #ccc;
+        padding-bottom: 0.5rem;
     }
 }
