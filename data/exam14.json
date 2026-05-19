@@ -1,0 +1,187 @@
+{
+  "id": 14,
+  "title": "Examen 14 - Innovación Abierta y Ecosistemas",
+  "session": "Sesión 12",
+  "questions": [
+    {
+      "id": "E14Q01",
+      "text": "¿Qué es la Innovación Abierta según el modelo de Henry Chesbrough (2003)?",
+      "options": ["Publicar los secretos comerciales de la empresa en internet", "El uso de entradas y salidas intencionales de conocimiento para acelerar la innovación interna y expandir los mercados; asumir que 'no todos los expertos trabajan para nosotros'", "Un software de código abierto (open source) usado en el departamento de TI", "Permitir que cualquier empleado invente lo que quiera sin supervisión"],
+      "correct": 1,
+      "explanation": "Henry Chesbrough (2003) define la Innovación Abierta como el uso de flujos intencionales de conocimiento (hacia adentro y hacia afuera) para acelerar la innovación. El principio fundamental es: 'No todos los expertos trabajan para nosotros', por lo que debemos colaborar con el ecosistema externo.",
+      "reference": "Sesión 12, diapositiva 14",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E14Q02",
+      "text": "¿Cuál es la diferencia entre el modelo tradicional (Cerrado) y el modelo de Innovación Abierta?",
+      "options": ["El modelo abierto es más barato que el cerrado", "En el cerrado, la empresa genera sus propias ideas, las desarrolla y comercializa sola. En el abierto, la empresa usa ideas externas e internas, y usa canales de comercialización internos y externos", "El cerrado solo se usa en manufactura y el abierto en software", "El cerrado es más rápido que el abierto"],
+      "correct": 1,
+      "explanation": "Modelo Cerrado: embudo donde las ideas entran por I+D interno, se filtran internamente y salen al mercado propio. Modelo Abierto: el embudo tiene paredes 'porosas'; entran ideas de startups, universidades y clientes, y salen tecnologías propias hacia otros mercados a través de licencias o spin-offs.",
+      "reference": "Sesión 12, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q03",
+      "text": "¿Qué es un Ecosistema de Innovación?",
+      "options": ["Una red de empresas que venden el mismo producto", "Una red interconectada de actores (empresas, startups, universidades, gobierno, inversores) que coevolucionan y colaboran para crear valor que no podrían generar individualmente", "Un departamento especializado dentro de una gran corporación", "Una plataforma tecnológica para registrar patentes"],
+      "correct": 1,
+      "explanation": "Un Ecosistema de Innovación es una red interconectada de diversos actores (corporaciones, startups, universidades, gobierno, VCs) que colaboran y coevolucionan. Ningún actor controla el ecosistema entero; el valor surge de las interacciones entre ellos.",
+      "reference": "Sesión 12, diapositiva 15",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E14Q04",
+      "text": "¿Cuál es el rol de las 'Startups' dentro de un ecosistema de innovación corporativo?",
+      "options": ["Son competidores que deben ser eliminados", "Aportan agilidad, tecnología disruptiva, tolerancia al riesgo y talento emprendedor; actúan como 'lanchas rápidas' explorando nuevos modelos de negocio para el 'barco corporativo'", "Proveen financiamiento a las grandes empresas", "Redactan las regulaciones gubernamentales"],
+      "correct": 1,
+      "explanation": "En el ecosistema, las startups aportan agilidad extrema, tecnologías disruptivas y tolerancia al riesgo. Las corporaciones se asocian con ellas (o las compran) porque las corporaciones son eficientes escalando negocios probados, pero lentas creando negocios nuevos. Startups = exploración; Corporaciones = explotación.",
+      "reference": "Sesión 12, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q05",
+      "text": "¿Qué es el Corporate Venture Capital (CVC)?",
+      "options": ["Un préstamo bancario para empresas grandes", "La inversión directa de fondos corporativos en startups externas (capital de riesgo corporativo) para acceder a tecnología, talento y nuevos mercados", "El presupuesto de marketing de una empresa", "El pago de dividendos a los accionistas"],
+      "correct": 1,
+      "explanation": "El Corporate Venture Capital (CVC) es cuando una corporación invierte dinero (capital de riesgo) directamente en startups externas. El objetivo principal suele ser estratégico: acceder a tecnología innovadora, entender nuevos mercados y asegurar talento externo, no solo buscar retorno financiero.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q06",
+      "text": "En el contexto de innovación corporativa peruana, ¿qué es 'Krealo'?",
+      "options": ["Una startup de delivery", "El brazo de Corporate Venture Capital de Credicorp (BCP, Pacífico), creado para invertir en fintechs en toda América Latina", "Un programa del gobierno peruano", "Una universidad enfocada en innovación"],
+      "correct": 1,
+      "explanation": "Krealo es el brazo de innovación abierta y Corporate Venture Capital de Credicorp. Se dedica a construir, invertir y gestionar fintechs en Perú, Colombia y Chile, ilustrando cómo los bancos tradicionales usan CVC para acelerar su transformación digital con talento externo.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E14Q07",
+      "text": "¿Qué es un 'Spin-off' en innovación abierta?",
+      "options": ["Una empresa que se fusiona con otra más grande", "Cuando una corporación separa internamente un proyecto o tecnología prometedora y crea una nueva empresa independiente para comercializarla, a menudo porque no encaja en su modelo de negocio principal", "Un tipo de patente de software", "Un departamento que fracasa y es cerrado"],
+      "correct": 1,
+      "explanation": "Un Spin-off ocurre cuando una empresa desarrolla una innovación valiosa internamente pero decide no comercializarla ella misma (generalmente porque no encaja con su core business). Entonces, crea una nueva empresa independiente (spin-off) para desarrollarla, reteniendo acciones de ella. Es el flujo 'hacia afuera' de la innovación abierta.",
+      "reference": "Sesión 12, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q08",
+      "text": "¿Cómo se define el mecanismo de 'Crowdsourcing' en innovación?",
+      "options": ["Contratar exclusivamente a multitudes para protestar", "Externalizar la resolución de un problema u obtención de ideas a una multitud abierta de personas a través de una convocatoria pública en internet", "Comprar empresas grandes (crowds)", "Vender productos a muchas personas a la vez"],
+      "correct": 1,
+      "explanation": "El Crowdsourcing (crowd = multitud, sourcing = abastecimiento) es externalizar una tarea, problema o generación de ideas a una multitud indefinida de personas a través de una convocatoria pública, generalmente en plataformas digitales. Permite acceder a una diversidad de soluciones imposible de tener internamente.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E14Q09",
+      "text": "¿Cuál es la diferencia entre un 'Hub de Innovación' y una 'Aceleradora Corporativa'?",
+      "options": ["Son exactamente lo mismo", "Hub: espacio físico/virtual que agrupa actores para fomentar colaboración. Aceleradora: programa estructurado de tiempo limitado que ofrece financiamiento, mentoría y acceso a mercado a startups en etapas tempranas", "Hub es para empresas grandes; aceleradora para pequeñas", "Hub es solo para tecnología; aceleradora para cualquier industria"],
+      "correct": 1,
+      "explanation": "Un Hub de Innovación es principalmente un espacio y una comunidad que facilita conexiones continuas. Una Aceleradora Corporativa es un programa estructurado y riguroso (ej. 3 a 6 meses) donde la corporación selecciona startups, les da fondos y mentoría, buscando acelerar su crecimiento e integrarlas a su cadena de valor.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q10",
+      "text": "¿Qué es 'Wayra' en el ecosistema peruano?",
+      "options": ["El hub de innovación de la Universidad de Lima", "El brazo de inversión e innovación abierta (aceleradora y CVC) de Telefónica Movistar, que invierte en startups digitales en LATAM", "Un programa del Concytec", "Una plataforma de crowdsourcing del BCP"],
+      "correct": 1,
+      "explanation": "Wayra es el brazo de innovación abierta, aceleradora y fondo de Corporate Venture Capital de Telefónica Movistar. Es uno de los actores más antiguos e importantes en el desarrollo del ecosistema de innovación en Perú y Latinoamérica, invirtiendo en startups para luego vender sus servicios a clientes de Telefónica.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E14Q11",
+      "text": "¿Por qué es crucial el rol de las 'Universidades' en el ecosistema de innovación?",
+      "options": ["Solo porque otorgan títulos profesionales", "Son generadoras de conocimiento básico, investigación aplicada, patentes y talento especializado (estudiantes e investigadores) que alimenta a las startups y corporaciones", "Porque son los principales clientes de las startups", "Porque financian la mayor parte de las empresas"],
+      "correct": 1,
+      "explanation": "En un ecosistema (ej. Silicon Valley y Stanford; Boston y MIT), las universidades son el motor de conocimiento básico e investigación profunda que las empresas no podrían financiar solas. Además, proveen el talento especializado (ingenieros, científicos) y, frecuentemente, transfieren tecnología al sector privado mediante spin-offs universitarios.",
+      "reference": "Sesión 12, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q12",
+      "text": "Según la sesión 12, ¿cuál es el mayor desafío cultural para implementar innovación abierta en una empresa tradicional?",
+      "options": ["Comprar el software adecuado", "Superar el síndrome 'Not Invented Here' y aceptar que ideas de afuera pueden ser mejores, requiriendo humildad corporativa y cambio en métricas de evaluación", "Encontrar startups en el mercado", "Firmar contratos de confidencialidad (NDAs)"],
+      "correct": 1,
+      "explanation": "El mayor desafío es cultural: el síndrome 'Not Invented Here' (No inventado aquí). Las corporaciones tradicionales suelen tener el ego alto y sus gerentes desconfían de soluciones externas o startups ('¿qué me van a enseñar unos chicos de 25 años?'). Vencer esto requiere profunda humildad corporativa.",
+      "reference": "Sesión 12, diapositivas 14 y 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q13",
+      "text": "¿Qué es un 'Hackathon Corporativo' cuando se usa para innovación abierta?",
+      "options": ["Contratar hackers para atacar a la competencia", "Un evento abierto al público (desarrolladores externos, estudiantes) convocado por la empresa para resolver un desafío de negocio específico en un corto periodo de tiempo (24-48 horas)", "Una reunión anual de gerentes para revisar presupuesto", "Un programa para enseñar a programar a los empleados"],
+      "correct": 1,
+      "explanation": "Cuando se usa externamente (innovación abierta), un Hackathon Corporativo invita a talento de fuera de la empresa (estudiantes, programadores independientes, startups) a competir resolviendo un desafío propuesto por la corporación en 24-48 horas. Sirve para captar ideas frescas, identificar talento (recruiting) y posicionar la marca empleadora.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q14",
+      "text": "¿Cuál es el 'riesgo' de asociarse con startups para una gran corporación?",
+      "options": ["Que las startups cobren muy caro por sus servicios", "Choque cultural y asimetría de velocidad: la corporación toma meses para aprobar un contrato que para la startup significa quedarse sin caja y morir", "Que la startup tenga demasiada burocracia", "Que la startup no quiera usar la tecnología de la corporación"],
+      "correct": 1,
+      "explanation": "El principal riesgo es el choque cultural y de velocidad institucional. La corporación tiene procesos pesados (compras, legal, pagos a 90 días). Si aplica esos procesos a una startup ágil, la ahoga financieramente o la desespera. Colaborar requiere que la corporación cree procesos 'fast-track' especiales para startups.",
+      "reference": "Sesión 12, diapositiva 17",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E14Q15",
+      "text": "¿Qué es el 'Venture Client' (Cliente Emprendedor) como modelo de innovación corporativa?",
+      "options": ["La corporación invierte comprando acciones de la startup", "La corporación NO invierte acciones, sino que se convierte en un cliente estratégico temprano (early adopter) de la startup, comprando sus productos o servicios innovadores", "El CEO de la corporación funda una startup paralelamente", "Los clientes de la empresa invierten en ella"],
+      "correct": 1,
+      "explanation": "El modelo Venture Client (ej. BMW Startup Garage) significa que la corporación actúa como cliente en etapa temprana, no como inversor. Compra el producto de la startup para probarlo en sus operaciones reales. Para la startup, ganar a BMW como cliente es mejor que recibir inversión, porque valida su tecnología y genera ingresos.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E14Q16",
+      "text": "¿Cómo define el MIT (Massachusetts Institute of Technology) el concepto de 'Innovation Capacity' (Capacidad de Innovación)?",
+      "options": ["La cantidad de patentes registradas por año", "La habilidad de una organización para movilizar recursos internos y externos en red para percibir oportunidades, desarrollar soluciones y escalarlas comercialmente de forma repetible", "El dinero gastado en el departamento de innovación", "La edad promedio de los empleados de TI"],
+      "correct": 1,
+      "explanation": "La Capacidad de Innovación no es un golpe de suerte puntual. Es la competencia sistémica y repetible de la organización para percibir oportunidades, movilizar la red de actores, desarrollar la solución y escalar el modelo de negocio con éxito una y otra vez.",
+      "reference": "Sesión 12, diapositiva 18",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q17",
+      "text": "¿Cuál fue la premisa central del cambio de paradigma de la innovación cerrada a la innovación abierta?",
+      "options": ["La globalización de las leyes de propiedad intelectual", "La movilidad de los trabajadores del conocimiento: si la gente brillante cambia de empresa frecuentemente, ninguna corporación puede retener todo el talento; por ende, debe colaborar con el talento que está afuera", "La caída en los precios de las computadoras", "La eliminación de los departamentos de I+D"],
+      "correct": 1,
+      "explanation": "Chesbrough (2003) señaló que en el siglo XX (innovación cerrada), las empresas tenían centros de I+D donde los científicos trabajaban toda la vida. En el siglo XXI, el talento es altamente móvil, hay mucho capital de riesgo y el conocimiento se difunde rápido. Como no puedes encerrar a los expertos, la única opción es abrir la innovación.",
+      "reference": "Sesión 12, diapositiva 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E14Q18",
+      "text": "¿Cuál es un ejemplo peruano de 'innovación arquitectónica' y ecosistema mencionado en el contexto de las plataformas?",
+      "options": ["Pilsen Callao", "Yape, que pasó de ser solo una billetera de transferencias (P2P) a orquestar un ecosistema de pagos, recargas, créditos, promociones y cobros para millones de negocios y usuarios", "Gloria S.A. en su planta de Huachipa", "SUNAT con su facturación electrónica"],
+      "correct": 1,
+      "explanation": "Yape es el ejemplo de plataforma que construye un ecosistema. Empezó como transferencia entre personas (P2P), pero luego orquestó componentes: pago de servicios, recargas móviles, microcréditos, promociones en comercios y remesas. Reconfiguró la relación de los peruanos con el sistema financiero y comercial.",
+      "reference": "Sesión 12 y Sesión 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E14Q19",
+      "text": "Si una empresa minera peruana publica un problema complejo de extracción de mineral en una plataforma global ofreciendo 50,000 dólares a quien lo resuelva, ¿qué modelo está aplicando?",
+      "options": ["Corporate Venture Capital", "Aceleradora Corporativa", "Crowdsourcing de innovación (Open Innovation Challenge)", "Spin-off corporativo"],
+      "correct": 2,
+      "explanation": "Esto es un 'Open Innovation Challenge' basado en Crowdsourcing. La empresa define el problema exacto pero no especifica cómo resolverlo, y lo lanza a la multitud global (universidades, institutos, startups). El ganador recibe el premio y la empresa obtiene una solución que sus ingenieros internos no hallaron.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E14Q20",
+      "text": "¿Por qué es importante el rol del 'Gobierno/Sector Público' en un ecosistema de innovación?",
+      "options": ["Para controlar directamente qué inventan las empresas", "Para proveer financiamiento en etapas de alto riesgo tecnológico, establecer un marco regulatorio favorable y proteger la propiedad intelectual, actuando como habilitador sistémico", "Para contratar a todos los investigadores", "Para cobrar impuestos a las nuevas ideas"],
+      "correct": 1,
+      "explanation": "El Gobierno es el habilitador sistémico del ecosistema: provee fondos no reembolsables para investigación básica (donde el riesgo es muy alto para inversores privados), establece reglas claras (leyes de startups, incentivos tributarios), y protege la propiedad intelectual (patentes).",
+      "reference": "Sesión 12, diapositiva 15",
+      "difficulty": "intermediate"
+    }
+  ]
+}

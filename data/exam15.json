@@ -1,0 +1,187 @@
+{
+  "id": 15,
+  "title": "Examen 15 - Futuro del Trabajo y Transformación Digital",
+  "session": "Sesiones 11 y 14",
+  "questions": [
+    {
+      "id": "E15Q01",
+      "text": "¿Qué plantea la 'Paradoja de la Automatización' (Bainbridge, 1983) mencionada en el contexto de la digitalización?",
+      "options": ["Que las máquinas nunca superarán a los humanos en nada", "A medida que los sistemas se vuelven más automatizados y eficientes, la contribución del operador humano se vuelve MÁS crítica (no menos), porque los humanos deben manejar las excepciones, fallas y casos atípicos complejos que la máquina no puede resolver", "Que la automatización reducirá todos los costos a cero", "Que mientras más se automatiza, más lentos se vuelven los procesos"],
+      "correct": 1,
+      "explanation": "La 'Paradoja de la Automatización' de Lisanne Bainbridge (1983) señala que al automatizar tareas rutinarias, lo que queda para el ser humano son los casos más complejos, ambiguos y críticos (excepciones y fallos de la máquina). Por tanto, la automatización paradójicamente requiere operadores humanos con MAYORES habilidades cognitivas, no menores.",
+      "reference": "Sesión 14, diapositiva 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E15Q02",
+      "text": "¿Cuál de las siguientes habilidades es considerada 'a prueba de futuro' frente a la inteligencia artificial, según el World Economic Forum (2023)?",
+      "options": ["Programación básica de bases de datos", "Pensamiento analítico, pensamiento creativo, inteligencia emocional, liderazgo e influencia social, y resiliencia", "Velocidad de digitación y cálculo numérico", "Memorización de leyes y regulaciones"],
+      "correct": 1,
+      "explanation": "El WEF (2023) señala que las habilidades cognitivas de alto nivel (pensamiento analítico y creativo) y las habilidades socioemocionales (inteligencia emocional, liderazgo, influencia, resiliencia) son las competencias clave del futuro porque son las más difíciles de replicar por algoritmos de IA.",
+      "reference": "Sesión 14, diapositiva 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q03",
+      "text": "¿Qué significa que los datos son 'el nuevo activo estratégico' en el diseño organizacional de la 4ta Revolución?",
+      "options": ["Que las empresas deben vender datos de sus clientes ilegalmente", "Los datos pasan de ser un subproducto operativo gestionado por TI, a ser el núcleo de la ventaja competitiva gestionado por un CDO en el C-suite", "Que las empresas solo deben comprar datos externos", "Que ya no es necesario tener productos físicos"],
+      "correct": 1,
+      "explanation": "En el siglo XXI, los datos dejan de ser un simple subproducto de la operación (guardado en servidores del área de TI) y se convierten en el activo estratégico central que define nuevos modelos de negocio, productos hiper-personalizados y ventajas competitivas. Por eso se requiere un Chief Data Officer al más alto nivel.",
+      "reference": "Sesión 14, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q04",
+      "text": "¿Cómo transforma la tecnología 'Cloud Computing' (Computación en la Nube) la estructura de costos y la agilidad de las organizaciones?",
+      "options": ["Hace que la tecnología sea más costosa y lenta de implementar", "Convierte costos fijos masivos (comprar servidores propios) en costos variables (pago por consumo), permitiendo escalar globalmente en minutos sin necesidad de poseer infraestructura", "Exige contratar a muchos más ingenieros para mantener servidores locales", "Solo beneficia a empresas que venden software"],
+      "correct": 1,
+      "explanation": "El Cloud Computing (AWS, Google Cloud, Azure) es revolucionario porque convierte gigantescos costos fijos de capital (CAPEX) en costos operativos variables (OPEX). Una startup como Rappi o Netflix puede escalar su servicio a millones de usuarios en minutos, alquilando potencia de cómputo por segundo, sin comprar un solo servidor físico.",
+      "reference": "Sesión 14, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q05",
+      "text": "¿Qué impacto tiene el 'Edge Computing' y el IoT en la descentralización organizacional?",
+      "options": ["Obligan a centralizar todas las decisiones en el CEO", "Permiten procesar datos y tomar decisiones en tiempo real en la periferia de la organización (ej. en la fábrica, en la sucursal) sin esperar análisis de la sede central, descentralizando el poder y la velocidad de respuesta", "Desconectan a los trabajadores de la empresa", "Solo sirven para ahorrar energía eléctrica"],
+      "correct": 1,
+      "explanation": "El Edge Computing (computación en el borde) y el IoT procesan datos exactamente donde ocurren los hechos (en el camión, en la máquina de la fábrica, en el retail). Esto permite respuestas automáticas instantáneas sin enviar los datos a la nube central, lo que empodera estructuralmente a las unidades locales y operativas.",
+      "reference": "Sesión 14, diapositiva 5",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E15Q06",
+      "text": "Si un banco digital reemplaza su proceso de crédito tradicional (análisis humano de 48 horas) por un algoritmo de machine learning (decisión en 5 segundos), ¿qué efecto estructural inmediato se produce?",
+      "options": ["Aumento de niveles jerárquicos", "Aplanamiento estructural (flattening): se elimina todo un nivel de analistas intermedios, reduciendo la jerarquía y cambiando el diseño de la función de riesgos de 'análisis de crédito' a 'entrenamiento de algoritmos'", "Se crean más departamentos funcionales", "La estructura matricial se vuelve obligatoria"],
+      "correct": 1,
+      "explanation": "La automatización con IA produce 'flattening' (aplanamiento) estructural. El trabajo repetitivo de análisis intermedio desaparece. El departamento ya no evalúa créditos caso por caso; ahora se dedica a diseñar, auditar y mejorar el algoritmo que evalúa. La naturaleza del rol cambia completamente.",
+      "reference": "Sesión 14, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q07",
+      "text": "¿Qué es la estrategia de 'Gemelo Digital' (Digital Twin) adoptada por algunas corporaciones?",
+      "options": ["Contratar a dos personas idénticas para el mismo puesto", "Crear una representación virtual exacta de un activo físico, proceso u organización (ej. la planta de Alicorp) para simular, predecir y optimizar operaciones mediante IA antes de actuar en el mundo real", "Tener dos páginas web idénticas", "Copiar el modelo de negocio de un competidor"],
+      "correct": 1,
+      "explanation": "Un Gemelo Digital es una réplica virtual exacta de un sistema físico que se actualiza en tiempo real mediante sensores IoT. Se usa en fábricas, minas y cadenas de suministro logísticas para simular escenarios ('¿qué pasa si la máquina X falla?') y tomar decisiones preventivas optimizadas por IA.",
+      "reference": "Sesión 14, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q08",
+      "text": "¿Cómo define el MIT Sloan la diferencia entre 'Digitalización' y 'Transformación Digital'?",
+      "options": ["No hay diferencia", "Digitalización es convertir procesos de papel a formato digital (hacer lo mismo pero digital); Transformación Digital es rediseñar completamente el modelo de negocio y la organización aprovechando las nuevas capacidades tecnológicas", "Transformación digital es comprar software; digitalización es usarlo", "Digitalización es interna y transformación digital es externa"],
+      "correct": 1,
+      "explanation": "Digitalización (Digitization) es el paso técnico de analógico a digital (ej. usar PDF en vez de papel). Transformación Digital (Digital Transformation) es un cambio estratégico profundo: cómo la tecnología nos permite redefinir la propuesta de valor, la estructura, la cultura y la relación con los clientes. Es un cambio organizacional, no técnico.",
+      "reference": "Sesión 14, diapositiva 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q09",
+      "text": "En el contexto de la economía de plataformas, ¿qué es el 'efecto de red' (Network Effect)?",
+      "options": ["El problema de la caída del internet", "Cuando un producto o servicio gana valor adicional a medida que más personas lo utilizan (ej. Rappi, Yape, Airbnb); esto permite a las organizaciones en red escalar exponencialmente y crear monopolios naturales", "El impacto de la publicidad en televisión", "La red de contactos del CEO de la empresa"],
+      "correct": 1,
+      "explanation": "El efecto de red es la ley fundamental de la economía de plataformas. Yape no tiene valor si solo tú lo tienes. Si lo tienen 12 millones de peruanos, su valor es inmenso. El efecto de red hace que la plataforma que gana tracción temprana se convierta en el estándar dominante del mercado.",
+      "reference": "Sesión 11 y Sesión 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q10",
+      "text": "¿Qué plantea el concepto de 'Cobotización' (Robótica Colaborativa) en el futuro del trabajo?",
+      "options": ["Que los robots destruirán a la humanidad", "La transición del robot industrial aislado en una jaula al 'Cobot' (robot colaborativo) diseñado para trabajar lado a lado y de forma segura con el operador humano, complementando sus habilidades", "Reemplazar completamente al 100% de los trabajadores", "Crear robots que parezcan humanos"],
+      "correct": 1,
+      "explanation": "La 'Cobotización' se refiere a la robótica colaborativa. A diferencia de los robots tradicionales (peligrosos, encerrados en jaulas en la línea automotriz), los cobots están diseñados para operar de manera segura junto al trabajador humano, asumiendo el esfuerzo físico mientras el humano aporta destreza fina y juicio.",
+      "reference": "Sesión 14, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E15Q11",
+      "text": "¿Cuál es el riesgo de ciberseguridad derivado de adoptar modelos organizacionales en red (plataformas) y trabajo 100% remoto?",
+      "options": ["Ningún riesgo, la nube es 100% segura", "La 'superficie de ataque' se expande masivamente: los límites físicos de la oficina desaparecen y los datos fluyen por redes wifi domésticas, proveedores externos y múltiples dispositivos, requiriendo arquitecturas 'Zero Trust'", "Solo el robo de computadoras físicas", "El hackeo es exclusivo de los bancos"],
+      "correct": 1,
+      "explanation": "La ciberseguridad se vuelve crítica. En el modelo tradicional, el firewall protegía la oficina. En el modelo híbrido/red, la 'superficie de ataque' es infinita: empleados en Starbucks, APIs de terceros, miles de endpoints. Esto obliga a adoptar arquitecturas 'Zero Trust' (confianza cero): no confiar por defecto en ningún usuario o dispositivo.",
+      "reference": "Sesión 14, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q12",
+      "text": "Según el material, ¿qué significa que la IA es una 'General Purpose Technology' (Tecnología de Propósito General)?",
+      "options": ["Que solo la usan los generales militares", "Al igual que la electricidad o la máquina de vapor en el pasado, la IA no afecta a un solo sector, sino que transforma profundamente los modos de producción y organización en todas las industrias de la economía simultáneamente", "Que sirve para cualquier tipo de computadora", "Que todos los empleados deben saber programar IA"],
+      "correct": 1,
+      "explanation": "Una General Purpose Technology (GPT) como la máquina de vapor, la electricidad, el internet y ahora la IA generativa, se caracteriza por transformar radicalmente todas las industrias y modelos operativos. No es una innovación sectorial, es un cambio de época tecnológica fundamental.",
+      "reference": "Sesión 14, diapositiva 4",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q13",
+      "text": "¿Cómo se aplica el concepto de 'T-shaped professional' (Profesional en forma de T) para el talento en la era de la transformación digital?",
+      "options": ["Profesionales que solo trabajan temporalmente", "Profesionales que combinan una profunda especialización en su área (el palo vertical de la T) con amplia capacidad para colaborar horizontalmente con otras disciplinas, entender de negocio y tecnología (barra horizontal)", "Profesionales que solo conocen un tema", "Profesionales enfocados únicamente en tecnología de la información"],
+      "correct": 1,
+      "explanation": "El profesional 'T-shaped' es el talento ideal para estructuras ágiles y matriciales. La vertical representa la profundidad técnica (ej. experto tributario). La horizontal representa habilidades transversales: comunicación, empatía y comprensión general de negocio, diseño y tecnología para colaborar en squads multidisciplinarios.",
+      "reference": "Sesión 10 y Sesión 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q14",
+      "text": "En el caso de implementación de 'squads' en Interbank, ¿por qué fue esencial modificar las métricas y los incentivos (OKRs)?",
+      "options": ["Porque los empleados querían ganar más dinero", "Porque si creas un equipo ágil colaborativo, pero evalúas a las personas con KPIs estrictamente individuales y funcionales, el sistema colapsa; la estructura y el sistema de incentivos deben estar alineados", "Porque la SBS lo exigía por normativa", "Porque el software lo solicitaba"],
+      "correct": 1,
+      "explanation": "Este es el principio de Galbraith (alinear recompensas). Interbank tuvo que cambiar de KPIs individuales a OKRs de equipo por 'journey' del cliente. Si la estructura dice 'trabaja en equipo' pero el bono dice 'destruye a tu compañero para ascender', la cultura será tóxica y la estructura fallará.",
+      "reference": "Sesión 11, diapositiva 8 y Sesión 10",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E15Q15",
+      "text": "¿Qué rol juega la 'Seguridad Psicológica' (Amy Edmondson) en la transformación digital y adopción tecnológica?",
+      "options": ["Evitar accidentes laborales físicos", "Es el factor #1 de alto desempeño en equipos (proyecto Aristóteles de Google): la creencia de que uno no será castigado por cometer un error, proponer una idea o hacer una pregunta, lo cual es vital en procesos de innovación tecnológica", "Mantener la información de los empleados en privado", "Pagar seguros de salud a los trabajadores"],
+      "correct": 1,
+      "explanation": "La 'Seguridad Psicológica' (concepto acuñado por Amy Edmondson de Harvard) es fundamental para la agilidad y la transformación. Si los empleados temen ser despedidos o humillados por equivocarse o usar mal una nueva tecnología, ocultarán los errores y paralizarán la innovación. Google demostró que es el factor más predictivo de equipos exitosos.",
+      "reference": "Sesión 10 y Sesión 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q16",
+      "text": "¿Qué impacto tiene el modelo de plataforma en la 'fricción de mercado' (Costos de Transacción)?",
+      "options": ["Aumenta los costos drásticamente", "Reduce radicalmente los costos de transacción e intermediación, conectando oferta y demanda de manera tan eficiente que hace obsoletos a los intermediarios tradicionales", "Los mantiene exactamente igual", "Solo afecta a los impuestos gubernamentales"],
+      "correct": 1,
+      "explanation": "Según la teoría de Costos de Transacción (Coase), las empresas existen para reducir los costos de buscar, negociar y coordinar mercado. Las plataformas tecnológicas (como Uber o Upwork) reducen drásticamente esta 'fricción' algorítmicamente, permitiendo que la coordinación de mercado (red) sea más eficiente que la jerarquía tradicional.",
+      "reference": "Sesión 9 y Sesión 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E15Q17",
+      "text": "¿Qué significa que la estrategia digital debe 'moverse simultáneamente' con cultura, procesos y estructura?",
+      "options": ["Que las 4 áreas deben tener oficinas conjuntas", "Las palancas del diseño organizacional son un ecosistema integrado; cambiar una sola palanca (ej. implementar tecnología) sin adaptar los procesos, reentrenar a la gente y modificar el organigrama, garantiza el fracaso", "Que los 4 gerentes deben viajar juntos", "Que el presupuesto debe dividirse exactamente en 4"],
+      "correct": 1,
+      "explanation": "El diseño organizacional es holístico. Como las 4 palancas (estrategia digital, estructura, procesos/datos, cultura/talento) son interdependientes, un desajuste en cualquiera de ellas bloquea la transformación. La tecnología por sí sola no salva procesos rotos ni culturas resistentes.",
+      "reference": "Sesión 14, diapositiva 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q18",
+      "text": "¿Cuál es la 'amenaza existencial' para las empresas que no adaptan su estructura a la revolución digital según el material?",
+      "options": ["Pagar multas gubernamentales", "La obsolescencia: ser desplazadas por organizaciones nativas digitales, más ágiles, ligeras en activos (asset-light) y centradas en datos, que capturan a sus clientes", "Que se queden sin conexión a internet", "Perder sus oficinas corporativas"],
+      "correct": 1,
+      "explanation": "La amenaza existencial es la obsolescencia disruptiva. Las empresas tradicionales con estructuras sólidas, pesadas y lentas no pueden competir contra nativos digitales (empresas líquidas, asset-light, guiadas por algoritmos) que responden instantáneamente a las necesidades del cliente. Es adaptarse o morir comercialmente.",
+      "reference": "Sesión 14, diapositivas 2 y 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E15Q19",
+      "text": "Si Alicorp, una empresa de manufactura tradicional con estructura divisional, desarrolla algoritmos propios y una app de relación directa con bodegueros (B2B), ¿qué representa estructuralmente?",
+      "options": ["Una pérdida de tiempo", "La infusión de tecnología y lógica de red (ecosistema) dentro de una estructura divisional física tradicional, ejemplificando el patrón de rediseño de procesos y la creación de un modelo híbrido industrial-digital", "La privatización de la empresa", "Una estructura completamente mecanicista"],
+      "correct": 1,
+      "explanation": "Este escenario real ilustra cómo las corporaciones industriales están creando ecosistemas digitales (apps B2B, algoritmos de recomendación) e integrando capacidades de organización líquida y de plataforma dentro de su sólida estructura de producción física. Es un modelo altamente híbrido.",
+      "reference": "Sesión 11 y Sesión 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E15Q20",
+      "text": "¿Cuál fue el rol del CEO en los casos exitosos peruanos (BCP, Interbank, Rimac) de transformación ágil y digital?",
+      "options": ["Delegar todo el proceso al gerente de Sistemas (TI)", "Liderar personalmente la transformación cultural y estructural, entendiendo que no era un proyecto tecnológico sino un cambio completo de estrategia y de diseño organizacional", "Contratar a una agencia de publicidad para el anuncio", "Mantener la estructura antigua y solo comprar computadoras nuevas"],
+      "correct": 1,
+      "explanation": "El patrón común en los éxitos de transformación peruanos (BCP, Interbank, Rimac) fue que el CEO lideró el proceso personalmente. Entendieron que la agilidad y la digitalización son mandatos estratégicos de diseño organizacional que implican dolorosos cambios de poder y cultura; por tanto, no pueden delegarse al área de TI.",
+      "reference": "Sesión 10, diapositiva 9 y Sesión 14",
+      "difficulty": "intermediate"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 18,
+  "title": "Examen 18 - Liderazgo, Cultura y Gestión del Cambio",
+  "session": "Sesiones 10, 11, 12 y 14",
+  "questions": [
+    {
+      "id": "E18Q01",
+      "text": "De acuerdo con el modelo de Cultura de Innovación (Sesión 12), ¿qué tipo de comportamiento debe exhibir el líder para generar 'Seguridad Psicológica' en su equipo?",
+      "options": ["Nunca admitir que no sabe algo, para mantener la autoridad y el respeto", "Mostrarse vulnerable, admitir errores propios abiertamente, hacer preguntas en lugar de dar órdenes directas y reaccionar a las fallas del equipo con curiosidad en vez de castigo", "Sancionar públicamente a los empleados que cometen errores para dar el ejemplo a los demás", "Aislarse en su oficina para tomar todas las decisiones solo"],
+      "correct": 1,
+      "explanation": "La 'seguridad psicológica' requiere líderes vulnerables. Si el líder admite errores y dice 'no sé la respuesta, averigüémoslo juntos', modela que está bien no saberlo todo. Esto elimina el miedo y permite que los empleados hagan preguntas y propongan ideas audaces sin temor al castigo o humillación.",
+      "reference": "Sesión 12, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q02",
+      "text": "Si una empresa tradicional con 'Cultura de Control' decide implementar una estructura de 'Squads Ágiles' (modelo Spotify) sin hacer gestión del cambio cultural previo, ¿qué sucederá probablemente?",
+      "options": ["El equipo adoptará la agilidad mágicamente el primer día y aumentará sus ventas", "La cultura de control ahogará a los squads: los gerentes exigirán reportes diarios detallados de avance, socavando la autonomía del equipo y convirtiendo a la agilidad en una farsa burocrática (agilidad cosmética)", "La cultura de control desaparecerá por sí sola", "El gobierno sancionará a la empresa"],
+      "correct": 1,
+      "explanation": "La estructura no sobrevive a la cultura ('Culture eats strategy for breakfast'). Si pones squads autónomos bajo gerentes acostumbrados al micromanagement, se produce agilidad cosmética. Usarán los términos (squad, sprint, scrum) pero seguirán operando con la lógica de comando y control tradicional.",
+      "reference": "Sesión 10 y Sesión 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E18Q03",
+      "text": "En el trabajo 100% remoto, ¿por qué el 'liderazgo por actividad' conduce rápidamente al burnout (síndrome de agotamiento)?",
+      "options": ["Porque los empleados prefieren que los controlen para no aburrirse", "Porque genera una presión constante por demostrar 'que se está trabajando' frente a la pantalla (presentismo digital), llevando a los empleados a extender sus jornadas y no desconectarse nunca por miedo a ser juzgados", "Porque el software de monitoreo consume demasiada electricidad", "El liderazgo por actividad reduce el burnout porque da instrucciones más claras"],
+      "correct": 1,
+      "explanation": "El liderazgo por actividad en entornos remotos obliga al empleado a simular productividad mediante la hiperconexión (responder correos al instante a las 10 pm, no alejarse de la PC). Esta incapacidad de desconexión borra los límites entre vida y trabajo, causando agotamiento mental severo (burnout).",
+      "reference": "Sesión 10, diapositivas 16-17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q04",
+      "text": "Durante un proceso de Transformación Digital (Sesión 14), ¿cuál es la causa principal del fracaso del 70% de las iniciativas según McKinsey?",
+      "options": ["Falta de presupuesto para comprar licencias de software", "Elegir un proveedor de tecnología equivocado o barato", "La resistencia organizacional: las personas no cambian de comportamiento si no entienden el 'por qué', temen perder poder/empleo, o no tienen las habilidades necesarias (falta de gestión del cambio)", "Las computadoras no son lo suficientemente rápidas"],
+      "correct": 2,
+      "explanation": "El cambio digital es un 20% tecnología y un 80% gestión de personas. La resistencia surge del miedo (a perder el empleo por la IA, a perder estatus) y de la falta de competencias. Si el liderazgo no aborda el componente humano (comunicación, reskilling, seguridad), la tecnología sola fracasará.",
+      "reference": "Sesión 14, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q05",
+      "text": "¿Cómo debe evolucionar el rol del líder en un 'Modelo Híbrido' (hibridación temporal y espacial) respecto a la comunicación?",
+      "options": ["El líder debe asumir que todos saben lo mismo por instinto", "El líder pasa de ser un 'capataz' de oficina a ser un 'arquitecto de la comunicación', diseñando intencionalmente qué se discute de forma síncrona (reuniones valiosas) y qué se comunica de forma asíncrona (documentos)", "El líder solo debe comunicarse con los que van a la oficina física", "El líder debe delegar toda la comunicación al departamento de RRHH"],
+      "correct": 1,
+      "explanation": "En la oficina tradicional, la comunicación 'ocurría sola' (pasillos). En entornos híbridos, si no se diseña, no ocurre, causando asimetría de información y exclusión. El líder debe arquitectar el flujo de información, dominando herramientas asíncronas y reservando las reuniones para co-creación y conexión humana.",
+      "reference": "Sesión 10 y Sesión 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E18Q06",
+      "text": "Si el líder de una unidad divisional (P&L propio) descubre una mejor práctica operativa, ¿qué mecanismo de aprendizaje organizacional (Sesión 12) facilitaría que comparta ese conocimiento con otras divisiones, superando el síndrome del 'Silo'?",
+      "options": ["Obligarlo mediante castigos a compartir la información", "Implementar 'Comunidades de Práctica' (CoPs) transversales donde líderes de distintas divisiones se reúnan voluntariamente por interés en el tema operativo, creando puentes horizontales sobre los silos verticales", "Despedir al líder y poner uno nuevo", "Ninguno, la estructura divisional prohíbe explícitamente compartir información"],
+      "correct": 1,
+      "explanation": "Las Comunidades de Práctica (CoPs) son el antídoto orgánico contra los silos estructurales. Permiten que profesionales de distintas divisiones aisladas por su P&L propio construyan relaciones informales y transversales para transferir conocimiento tácito y buenas prácticas, beneficiando a la corporación global.",
+      "reference": "Sesión 12, diapositiva 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q07",
+      "text": "En el marco de la 'Organización Líquida' (Haier, Sesión 11), donde el liderazgo es distribuido y no jerárquico, ¿de dónde emana la autoridad de un líder de proyecto?",
+      "options": ["Del cargo formal impreso en su tarjeta de presentación", "De la antigüedad y los años que lleva trabajando en la empresa", "Del conocimiento experto, la capacidad de persuasión y la idoneidad contextual para resolver ese problema específico en ese momento (autoridad basada en competencia, no en posición)", "De su relación de amistad con el CEO de la empresa"],
+      "correct": 2,
+      "explanation": "En las redes líquidas y squads ágiles, el título jerárquico no sirve para coordinar ('líder sin cargo'). La autoridad fluye hacia quien posee la competencia técnica y las habilidades interpersonales requeridas por el proyecto en ese instante. Es un liderazgo emergente y temporal.",
+      "reference": "Sesión 11, diapositiva 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E18Q08",
+      "text": "¿Qué error clásico de liderazgo y cultura ilustra el fracaso de Kodak frente a la fotografía digital?",
+      "options": ["El error de enfocarse excesivamente en proteger el modelo de negocio rentable del presente ('la vaca lechera') a costa de ignorar la disrupción del futuro, penalizando a los innovadores internos", "El error de invertir en demasiada investigación y desarrollo", "El error de contratar a los empleados equivocados para el departamento de ventas", "El error de no tener una estructura divisional por productos"],
+      "correct": 0,
+      "explanation": "Los líderes de Kodak tenían la tecnología (ellos la inventaron), pero sufrieron 'ceguera estratégica'. Sus incentivos y su cultura premiaban las ventas millonarias de los rollos de película. Proteger ese flujo de caja presente llevó al liderazgo a enterrar el futuro digital hasta que fue demasiado tarde.",
+      "reference": "Sesión 14, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q09",
+      "text": "¿Cuál es el rol del CEO peruano (como en BCP, Interbank, Rimac) en el éxito de una transformación hacia un modelo organizacional híbrido y ágil?",
+      "options": ["Aprobar el presupuesto y no intervenir en la implementación", "El CEO no debe participar porque es un tema exclusivo de los informáticos y programadores", "Liderar el proceso activamente, enviando señales culturales inequívocas de que este no es un 'proyecto de TI', sino una refundación estratégica que requiere cambiar el balance de poder de toda la institución", "El CEO debe renunciar para que un líder extranjero tome el mando"],
+      "correct": 2,
+      "explanation": "El caso BCP/Interbank demuestra que si el CEO delega la transformación al CIO (jefe de TI), fracasa. Las estructuras tradicionales resistirán el cambio de poder. Solo el CEO tiene el capital político para desmantelar silos, forzar la adopción de los squads ágiles y proteger a las células de innovación corporativa.",
+      "reference": "Sesión 10 y Sesión 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q10",
+      "text": "Si un banco decide implementar Inteligencia Artificial para atención al cliente, automatizando el trabajo de 500 teleoperadores. Según el concepto de 'Reskilling' ético (Sesión 14), ¿cuál es la responsabilidad de liderazgo de la organización?",
+      "options": ["Despedirlos a todos el mismo día sin previo aviso para ahorrar costos", "Asumir la responsabilidad proactiva de entrenar intensivamente (reskilling) a esos trabajadores en nuevas habilidades para reubicarlos en roles de mayor valor agregado dentro o fuera de la empresa", "Demandarlos por no saber usar inteligencia artificial por su cuenta", "No hacer nada y esperar que renuncien solos"],
+      "correct": 1,
+      "explanation": "El liderazgo organizacional frente a la automatización masiva tiene un componente ético y estratégico. En lugar de despido directo, empresas responsables (ej. BCP) invierten en reskilling, preparando a su personal afectado para transicionar a roles técnicos, analíticos o comerciales donde el juicio humano sea irremplazable.",
+      "reference": "Sesión 14, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q11",
+      "text": "En el contexto de la cultura de innovación, ¿qué impacto negativo tiene el 'Síndrome Not Invented Here' (No inventado aquí)?",
+      "options": ["Destruye la capacidad de una empresa de hacer innovación abierta, ya que el liderazgo y los empleados rechazan sistemáticamente ideas, tecnologías o startups externas por orgullo y ceguera corporativa", "Aumenta la autoestima de la organización, haciéndola más productiva", "Reduce los costos legales de propiedad intelectual para la empresa", "Solo afecta al departamento de legal de la corporación"],
+      "correct": 0,
+      "explanation": "El síndrome NIH (Not Invented Here) es una barrera cultural letal. Provoca que grandes corporaciones prefieran reinventar la rueda (gastando años y millones) antes que colaborar o licenciar la tecnología superior de una startup externa. Es ego corporativo disfrazado de calidad.",
+      "reference": "Sesión 12, diapositiva 7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q12",
+      "text": "¿Cómo se define el 'Sesgo de Presencialidad' (Proximity Bias) en un entorno de trabajo híbrido y por qué es un problema de liderazgo cultural?",
+      "options": ["Es la preferencia de los empleados por estar en su casa", "Es la tendencia inconsciente de los líderes a evaluar mejor, dar más proyectos clave y promover a los empleados que ven físicamente en la oficina, excluyendo a quienes trabajan remoto, destruyendo la equidad", "Es una enfermedad visual causada por el uso prolongado de Zoom", "Es el rechazo a cualquier persona nueva en la oficina"],
+      "correct": 1,
+      "explanation": "El sesgo de presencialidad ('ojos que no ven, corazón que no siente') es el mayor peligro de equidad en el modelo híbrido. Si el líder no es consciente de este sesgo, formará 'un club de los presenciales' que toman decisiones, creando ciudadanos de primera clase (presenciales) y de segunda clase (remotos).",
+      "reference": "Sesión 10, diapositivas 14 y 18",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E18Q13",
+      "text": "¿De qué manera el pilar 'Incentivos y Reconocimiento' moldea la Cultura de Innovación en una organización?",
+      "options": ["Entregando diplomas de participación a fin de año", "Porque la cultura es 'lo que se tolera y lo que se premia'. Si la empresa premia únicamente los resultados financieros de corto plazo, nadie arriesgará tiempo en proyectos de innovación con alto riesgo de fracaso", "Reduciendo los salarios a quienes cometen errores", "Eliminando los bonos para todos por igual"],
+      "correct": 1,
+      "explanation": "El sistema de incentivos es el lenguaje no verbal más poderoso del liderazgo. Puedes poner 'Innovación' en las paredes, pero si los bonos anuales dependen exclusivamente de no equivocarse y cumplir el presupuesto operativo al centavo, la gente optimizará su comportamiento para cobrar el bono, no para innovar.",
+      "reference": "Sesión 12, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q14",
+      "text": "¿Qué lección cultural sobre el fracaso e innovación deja el modelo de experimentación en Sprints de los Squads (Spotify/Agile)?",
+      "options": ["El modelo busca eliminar el fracaso completamente con más planificación", "Al trabajar en iteraciones cortas (2 semanas), el modelo Agile promueve 'equivocarse rápido y barato' (Fail Fast). El fracaso temprano deja de ser una tragedia corporativa y se convierte en una herramienta económica de validación", "El fracaso se oculta para no afectar el bono del trimestre", "Los squads no pueden fracasar porque son independientes"],
+      "correct": 1,
+      "explanation": "La estructura ágil cambia la economía del fracaso. En el modelo tradicional (Waterfall), fracasar al final del año cuesta millones. En Agile, lanzar un prototipo imperfecto a las 2 semanas y que el cliente lo rechace (fracaso) ahorra meses de desarrollo inútil. El liderazgo debe aplaudir el fracaso validado rápido.",
+      "reference": "Sesión 10 y Sesión 12",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E18Q15",
+      "text": "Si un gerente peruano tradicional cree profundamente que 'si no veo a mi trabajador, seguro no está trabajando', ¿qué barrera específica del contexto peruano para la adopción de modelos líquidos está demostrando?",
+      "options": ["La brecha de habilidades digitales avanzadas (solo el 32% las tiene)", "Alta informalidad laboral del país", "La fuerte cultura del control y la desconfianza institucional (68% de gerentes asocian productividad con horas en la oficina en lugar de objetivos cumplidos)", "El bajo nivel de inversión en startups tecnológicas"],
+      "correct": 2,
+      "explanation": "Esta creencia gerencial refleja la cultura del control y la desconfianza arraigada en el modelo de gestión tradicional peruano. Los modelos líquidos, ágiles y remotos no pueden funcionar en un ecosistema de desconfianza. Requieren un cambio radical hacia el liderazgo basado en confianza y normalización de resultados.",
+      "reference": "Sesión 11, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q16",
+      "text": "¿Cuál es el propósito del mecanismo de aprendizaje organizacional llamado 'Post-mortem sin culpa' (Blameless Post-mortem)?",
+      "options": ["Para encontrar al culpable exacto de un error y despedirlo de inmediato", "Para investigar de forma estructural y documentada por qué falló un proyecto o sistema, identificando fallas en el proceso (no en las personas) para evitar que el conocimiento se pierda y el error se repita", "Es solo una reunión de quejas formales de recursos humanos", "Para celebrar que el proyecto terminó aunque haya fracasado"],
+      "correct": 1,
+      "explanation": "El 'post-mortem sin culpa' (clásico en tecnología) asume que las personas hicieron el mejor trabajo posible. Si ocurrió un error grave, la culpa es del sistema/proceso que lo permitió. La reunión busca aprender la lección estructural. Si hay culpa o señalamiento personal, la gente ocultará la verdad la próxima vez.",
+      "reference": "Sesión 12, diapositiva 9",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q17",
+      "text": "¿Qué plantea el concepto de 'Organización Ambidiestra' respecto al perfil de liderazgo requerido?",
+      "options": ["El líder debe ser experto en dos industrias distintas", "Requiere un liderazgo capaz de tolerar y orquestar la tensión cognitiva de gestionar simultáneamente dos culturas opuestas: la cultura de eficiencia/control (explotación) y la cultura de innovación/riesgo (exploración)", "El líder no debe intervenir, las dos culturas se gestionan solas", "Requiere tener a dos CEOs separados, uno para cada mano de la organización"],
+      "correct": 1,
+      "explanation": "El gran desafío de la organización ambidiestra no es solo estructural, es cognitivo y de liderazgo. El CEO debe asignar presupuesto al área funcional estable exigiendo Six Sigma y cero errores, y el mismo día asignar presupuesto a un squad de innovación exigiéndole experimentación y tolerancia al error. Mantener este balance es el pico del liderazgo moderno.",
+      "reference": "Sesión 11 y Sesión 8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E18Q18",
+      "text": "Durante la transformación digital de Banco Pichincha o Interbank, ¿cómo se posicionó el rol de TI (Tecnología de la Información) frente al negocio?",
+      "options": ["TI se externalizó completamente para ahorrar costos", "TI pasó de ser un 'área de soporte pasivo o toma-pedidos' escondida en el sótano, a ser un 'socio estratégico y co-creador' del modelo de negocio, sentado en la mesa de decisiones estratégicas", "TI fue absorbida por el departamento de contabilidad", "Se eliminó TI porque todos los empleados aprendieron a programar"],
+      "correct": 1,
+      "explanation": "El cambio cultural en la transformación digital implica revalorizar a la tecnología. Si TI es visto como 'los que arreglan las impresoras y los cables', la empresa no puede transformarse. TI debe ascender a socio estratégico (patrón de McKinsey) que propone soluciones tecnológicas proactivas para el cliente final.",
+      "reference": "Sesión 14, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q19",
+      "text": "¿Qué rol juegan las 'políticas escritas' en el éxito de los modelos híbridos organizacionales, de acuerdo con el material de la sesión 10?",
+      "options": ["Ninguno, todo debe ser acordado informalmente", "Son esenciales; el 'improvisar no es una política'. Si no se formalizan las reglas del juego (cuándo ir, cómo medir desempeño), se genera inequidad, caos y sesgos donde las minorías suelen salir perjudicadas", "Las políticas escritas solo sirven en estructuras burocráticas antiguas", "Solo sirven para que el departamento legal no sea demandado"],
+      "correct": 1,
+      "explanation": "La informalidad en el trabajo híbrido favorece los sesgos inconscientes de los líderes ('el que viene a la oficina trabaja más'). Las políticas escritas cristalizan la cultura: definen claramente las expectativas, los horarios de conexión asíncrona y la evaluación por resultados, protegiendo a los grupos vulnerables.",
+      "reference": "Sesión 10, diapositivas 13 y 18",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E18Q20",
+      "text": "La frase 'No existe la estructura perfecta, existe la estructura adecuada', ¿qué implicancia tiene para el liderazgo en el Diseño Organizacional?",
+      "options": ["Que no importa qué estructura se elija, todas fallarán eventualmente", "Que los líderes no deben preocuparse por el diseño organizacional", "Que el líder no busca una utopía libre de problemas, sino que ejerce el juicio estratégico para elegir qué 'limitaciones y costos (trade-offs)' la organización está más dispuesta y capacitada para manejar en su contexto actual", "Que la estructura perfecta existe pero es demasiado costosa de implementar"],
+      "correct": 2,
+      "explanation": "Esta es la filosofía fundamental del liderazgo en diseño organizacional. Todo diseño genera problemas por definición (la matricial genera conflictos de mando, la funcional genera silos). El líder brillante no busca la estructura sin problemas; busca la estructura cuyos problemas su cultura y talento puedan resolver mejor.",
+      "reference": "Sesión 9, diapositiva 23",
+      "difficulty": "hard"
+    }
+  ]
+}

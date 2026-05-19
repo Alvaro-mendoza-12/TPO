@@ -1,0 +1,187 @@
+{
+  "id": 20,
+  "title": "Examen 20 - Examen Final Integrador",
+  "session": "Todas las sesiones",
+  "questions": [
+    {
+      "id": "E20Q01",
+      "text": "Según Chandler y la Teoría de Contingencia, si una organización cambia radicalmente su estrategia de negocio, pero decide mantener su estructura organizacional intacta, ¿cuál será la consecuencia inevitable?",
+      "options": ["La organización logrará una ventaja competitiva sostenible a largo plazo", "La organización sufrirá ineficiencia estructural, cuellos de botella y eventual fracaso en la ejecución de la nueva estrategia, ya que 'la estructura debe seguir a la estrategia' para soportar el flujo de información y decisiones requerido", "Los empleados estarán más felices por la estabilidad laboral", "La tecnología de la empresa se actualizará automáticamente"],
+      "correct": 1,
+      "explanation": "El axioma de Alfred Chandler es fundamental: 'La estructura sigue a la estrategia'. La estructura es la herramienta de ejecución. Si la estrategia cambia (ej. de mercado local a expansión internacional), pero mantienes la estructura centralizada original, la ejecución colapsará bajo su propia ineficiencia.",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q02",
+      "text": "El Diseño Organizacional no es estático, es un ciclo de vida. ¿Cuál es el punto de quiebre típico donde una estructura Funcional madura se ve forzada a migrar hacia una Estructura Divisional?",
+      "options": ["Cuando el CEO decide retirarse y nombra a un sucesor más joven", "Cuando la empresa despide al 50% de sus empleados por falta de presupuesto operativo", "Cuando la empresa diversifica su portafolio hacia múltiples productos radicalmente distintos o múltiples regiones geográficas muy diversas, haciendo que el corporativo funcional central se sature de decisiones complejas", "Cuando la empresa compra su primer sistema ERP contable"],
+      "correct": 2,
+      "explanation": "El límite de la funcional es la complejidad del portafolio. Funciona excelente para 1 línea de productos. Cuando diversificas a 15 productos en 5 países, el gerente general se convierte en el cuello de botella. La única solución es dividir (divisional) para delegar responsabilidad (P&L) por producto o país.",
+      "reference": "Sesión 9, diapositivas 11-13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E20Q03",
+      "text": "Frente a los retos de la Transformación Digital y la IA, ¿por qué la capacitación técnica pura es insuficiente, haciendo del 'Reskilling' y el 'Aprendizaje Organizacional' prioridades de diseño estructural?",
+      "options": ["Porque los empleados olvidan la tecnología en un mes", "Porque la vida útil del conocimiento técnico se ha reducido drásticamente; lo que importa no es la habilidad técnica de hoy, sino la 'capacidad de aprender a aprender' continuamente y adaptar los modelos mentales de la fuerza laboral", "Porque el gobierno exige un número mínimo de horas de capacitación anuales", "Porque la capacitación técnica es demasiado cara"],
+      "correct": 1,
+      "explanation": "La tecnología de la 4ta Revolución cambia tan rápido que el conocimiento técnico caduca en pocos años. Por tanto, el diseño de la organización (Sesiones 12 y 14) debe priorizar el desarrollo de la 'agilidad de aprendizaje' (learning agility) y la resiliencia en su talento, más que el simple entrenamiento en software.",
+      "reference": "Sesión 12 y Sesión 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q04",
+      "text": "¿Cómo se diferencian conceptualmente el mecanismo de coordinación 'Normalización de Procesos' (Mintzberg) y la 'Estandarización de Algoritmos' en la economía de plataformas (Rappi/Uber)?",
+      "options": ["La normalización de procesos usa libros, la estandarización algorítmica usa hojas de cálculo de Excel estáticas", "Ambos son métodos obsoletos y ya no se utilizan", "La normalización de procesos tradicional dicta pasos a un humano (ej. manual de McDonald's); el algoritmo automatiza y orquesta el flujo de valor completo en tiempo real, reemplazando la supervisión y optimizando el proceso sin intervención humana", "No hay ninguna diferencia, ambos son ejecutados por gerentes medios en la oficina central"],
+      "correct": 2,
+      "explanation": "La revolución de las plataformas es que el algoritmo es el nuevo mecanismo de coordinación. En lugar de un manual que un supervisor humano revisa, el algoritmo coordina instantáneamente oferta y demanda, fija el precio y evalúa el desempeño (estrellas) en tiempo real. Es 'coordinación' elevada a la potencia tecnológica.",
+      "reference": "Sesión 8 y Sesión 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q05",
+      "text": "La Estructura Matricial (Balanceada) genera intencionalmente tensión y conflicto entre la dimensión funcional y la dimensión divisional/proyecto. ¿Cuál es la principal ventaja estratégica de este diseño aparentemente caótico?",
+      "options": ["Que facilita despedir gerentes ineficientes", "Que es la más fácil y barata de implementar de todas las estructuras", "Permite a la organización procesar altos niveles de complejidad y responder a necesidades duales del entorno simultáneamente: lograr eficiencia técnica (funcional) mientras entrega innovación o adaptación local (divisional/proyecto)", "Elimina la necesidad de tomar decisiones difíciles en la alta gerencia"],
+      "correct": 2,
+      "explanation": "La matriz existe porque los entornos modernos exigen ambas cosas: necesitas los mejores expertos técnicos (funcional), pero también necesitas velocidad adaptativa por proyecto (divisional). El diseño matricial abraza esta paradoja, obligando a los gerentes a negociar la mejor solución para la empresa en cada decisión.",
+      "reference": "Sesión 9, diapositivas 15-17",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q06",
+      "text": "¿Cuál es la lección principal del 'Corporate Venture Capital' (Krealo/Wayra) respecto a los límites de la Innovación Cerrada?",
+      "options": ["Que las grandes empresas tienen más dinero que las startups", "Que una gran corporación debe ser lo suficientemente humilde para reconocer que la disrupción de su modelo de negocio probablemente provendrá de startups externas; invertir en ellas es comprar una 'opción' sobre el futuro de la industria", "Que es un modelo financiero ilegal", "Que solo se debe invertir en tecnología ya madura y sin riesgos"],
+      "correct": 1,
+      "explanation": "La Innovación Abierta y el CVC asumen que las estructuras pesadas corporativas no pueden ser disruptivas desde adentro (dilema del innovador). Para sobrevivir, usan su exceso de capital para invertir en el talento periférico emprendedor. Es una forma de externalizar el departamento de I+D hacia el ecosistema.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E20Q07",
+      "text": "En el diseño de 'Squads y Tribus' (Spotify), ¿por qué es indispensable transitar del 'Liderazgo de Comando y Control' al 'Servant Leadership' (Liderazgo Servicial)?",
+      "options": ["Porque los jóvenes millennials y centennials exigen líderes débiles y complacientes", "Porque los sindicatos obligaron a las empresas suecas a implementarlo en 2012", "Porque si el líder jerárquico sigue dando órdenes técnicas de micromanagement, destruye el propósito del squad (que es autónomo, experto y cross-funcional). El líder debe pasar de 'decir qué hacer' a 'eliminar obstáculos' (Servant Leader)", "Para reducir los salarios de la gerencia media y ahorrar costos corporativos"],
+      "correct": 2,
+      "explanation": "Un squad tiene dentro de sí a todos los expertos necesarios (UX, Backend, Frontend). Un gerente general no sabe más de UX que el diseñador de UX. Por tanto, el rol del líder ágil no es ordenar (comando y control), es proveer alineamiento estratégico, recursos y quitar barreras burocráticas para que los expertos construyan.",
+      "reference": "Sesión 10 y Sesión 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q08",
+      "text": "Evalúe la siguiente premisa sobre el futuro del trabajo: 'El 100% Remoto es siempre el mejor modelo de diseño organizacional para cualquier empresa de conocimiento'. ¿Por qué esta afirmación es falsa desde la perspectiva del Diseño Organizacional?",
+      "options": ["Porque el gobierno prohíbe el trabajo remoto permanente en todas las industrias", "Ignora la Teoría de Contingencia. El modelo óptimo depende de la madurez cultural de la empresa, la naturaleza de la tarea (operativa vs. co-creación) y su capacidad de gestionar procesos asíncronos. Todo modelo tiene trade-offs", "Porque la productividad baja inevitablemente en el trabajo remoto según los estudios", "Porque las oficinas vacías generan pérdidas inaceptables en el mercado inmobiliario corporativo"],
+      "correct": 1,
+      "explanation": "El curso repite que no hay 'balas de plata'. El trabajo 100% remoto exige una madurez asíncrona brutal (tipo Gitlab). Para empresas con cultura de baja confianza o que requieren alta innovación colaborativa física, forzar un remoto extremo destruye valor. El modelo debe adecuarse a las capacidades organizacionales.",
+      "reference": "Sesión 10 y Resumen del Curso",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q09",
+      "text": "De los 5 Patrones de Adaptación Estructural a la Tecnología (McKinsey, Sesión 14), ¿cuál ilustra el caso de Falabella Perú reestructurando su área de TI?",
+      "options": ["Integración de CDO en el C-Suite", "TI como Socio Estratégico (con P&L propio y mandato de innovar transversalmente, dejando de ser un área de soporte de hardware reactivo)", "Creación de unidad digital autónoma (spin-off corporativo)", "Ecosistemas Tecnológicos y Alianzas de Plataforma abierta"],
+      "correct": 1,
+      "explanation": "Falabella Tecnología representa el patrón de convertir TI en socio estratégico. TI dejó de ser 'centro de costos' de reparaciones. Al tener un Profit & Loss (P&L) propio, se le exige proponer soluciones digitales proactivas que generen ingresos y ventajas estratégicas para el grupo, sentándose en la mesa directiva.",
+      "reference": "Sesión 14, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E20Q10",
+      "text": "¿Cómo se relacionan la 'Paradoja de la Liquidez' (Sesión 11) y la 'Innovación Arquitectónica' (Sesión 12) en empresas como Airbnb o Uber?",
+      "options": ["Ambas empresas fabrican productos de metal para exportar globalmente", "La innovación arquitectónica orquesta módulos externos (autos, casas) a través de una plataforma digital centralizada, lo cual resulta en una estructura organizacional extremadamente líquida (activos externos, fuerza laboral por horas), logrando escalar globalmente sin ser dueños del inventario físico", "La innovación arquitectónica solo ocurre en empresas tradicionales y sólidas, y la liquidez es un concepto que solo aplica a la contabilidad financiera", "No hay relación estructural; son simples casos de suerte en el mercado digital estadounidense de la década de 2010"],
+      "correct": 1,
+      "explanation": "Airbnb (arquitectónica + líquida). En vez de construir hoteles (innovación tradicional y estructura sólida mecanicista), Airbnb rediseñó la arquitectura de la red para conectar dueños y viajeros. Esto permite a la empresa operar con máxima liquidez (es la hotelera más grande sin ser dueña de ningún cuarto).",
+      "reference": "Sesión 11 y Sesión 12",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q11",
+      "text": "¿Por qué el caso de LogiTrans Cargo evidencia la limitación del mecanismo de 'Supervisión Directa' de Mintzberg frente a la expansión de mercado?",
+      "options": ["Porque la supervisión directa escala infinitamente", "Al expandir servicios a e-commerce y cadena de frío, la complejidad operativa superó el ancho de banda cognitivo y temporal del gerente general, convirtiendo su supervisión directa en el principal cuello de botella de la empresa", "Porque los nuevos empleados no querían ser supervisados por leyes laborales", "Porque el gerente decidió tomar vacaciones largas de 6 meses"],
+      "correct": 1,
+      "explanation": "El caso práctico central. La supervisión directa (el gerente decide todo y da la orden) funciona si el problema es simple. Si se agrega transporte de alimentos, frío y entregas de última milla, el cerebro de un solo gerente no puede procesar tantas variables operativas diarias. El crecimiento exige estandarización o delegación divisional.",
+      "reference": "Sesión 8, diapositivas 6 y 17",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q12",
+      "text": "Si el Banco BCP logra equilibrar la estabilidad regulatoria de sus operaciones tradicionales con la agilidad hiper-innovadora de 'Yape', ¿qué concepto estratégico-estructural de la Sesión 11 y 8 está materializando con éxito?",
+      "options": ["La organización disfuncional e improvisada", "La Organización Ambidiestra: orquestando el trade-off entre la explotación de su núcleo de rentabilidad maduro (banca) y la exploración ágil del futuro digital de ecosistemas y plataformas (Yape)", "La organización 100% mecanicista y piramidal de 1950", "La externalización masiva a la Gig Economy para reducir los salarios de gerentes corporativos al mínimo"],
+      "correct": 1,
+      "explanation": "El BCP es el caso paradigmático de la organización ambidiestra peruana. Necesita la burocracia, la estabilidad y la funcional para cumplir con las estrictas regulaciones de la SBS (explotación). Pero también necesita la velocidad, el 'fail fast' y el ecosistema para que Yape compita en la economía digital (exploración). Lograr que ambas coexistan es el arte ambidiestro.",
+      "reference": "Sesión 11, Sesión 14 y Casos Peruanos",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q13",
+      "text": "De acuerdo con la sesión sobre Cultura de Innovación, ¿cuál es la diferencia crítica entre un 'Comité Burocrático de Aprobación' tradicional y un 'Comité de Innovación' o Venture Board?",
+      "options": ["El primero se reúne cada año, el segundo cada cinco años", "El primero busca maximizar la tasa de retorno en 1 año (ROI) y rechaza cualquier iniciativa riesgosa que escape del 'core'. El segundo actúa como capital de riesgo, apostando en ideas audaces y midiendo el aprendizaje validado antes que las finanzas puras", "El primero usa hojas de Excel, el segundo usa inteligencia artificial para decidir todo automáticamente", "No hay diferencia, son simplemente nombres modernos para el mismo proceso de control corporativo"],
+      "correct": 1,
+      "explanation": "El comité burocrático (ej. Comité Financiero) está diseñado para evaluar la eficiencia (explotación), exigiendo certezas ('dime tu ROI exacto'). Un Venture Board (comité de innovación) sabe que en innovación radical (exploración) no hay certezas financieras, se evalúa mediante hitos de validación de mercado y aprendizaje iterativo.",
+      "reference": "Sesión 12, diapositiva 12",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q14",
+      "text": "¿Qué rol asume el 'Organigrama' dentro del concepto general de Diseño Organizacional, de acuerdo a las conclusiones de la Sesión 8?",
+      "options": ["Es la meta final del diseño organizacional", "Es simplemente un dibujo estético para que los auditores gubernamentales estén felices con los procesos de la empresa en la pared", "Es solo la representación gráfica superficial (el esqueleto visible). El diseño organizacional profundo abarca mucho más: los mecanismos de coordinación ocultos, los flujos reales de información, el poder, los incentivos y la cultura que hace vivir al esqueleto", "Es el documento legal que determina los salarios en secreto"],
+      "correct": 2,
+      "explanation": "El organigrama ('la caja') es solo la dimensión formal explícita. El verdadero diseño organizacional aborda las dimensiones complejas interconectadas: cómo fluye la información lateralmente, cómo se premia el comportamiento, y qué mecanismo de coordinación usan los humanos dentro de esas cajas de papel.",
+      "reference": "Sesión 8, diapositiva 19",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E20Q15",
+      "text": "En el marco de la 4ta Revolución Industrial, ¿por qué el 'Edge Computing' y el 'IoT' descentralizan el poder en la estructura organizacional?",
+      "options": ["Porque los empleados en los bordes de la red son más caros", "Al permitir que los sensores capturen información en tiempo real en la periferia de la operación y tomen decisiones automáticas inmediatas (ej. detener una máquina), eliminan la necesidad de que la información suba a la cima de la jerarquía para buscar aprobación gerencial directiva", "Porque hace que los gerentes viajen al borde de las instalaciones", "Porque obligan a cerrar las oficinas centrales permanentemente"],
+      "correct": 1,
+      "explanation": "En las organizaciones tradicionales (1ra/2da Revolución), la inteligencia de toma de decisiones estaba concentrada en la cima (centralización de datos). El IoT y el Edge Computing devuelven la inteligencia algorítmica al lugar físico donde ocurre la acción (borde), descentralizando la velocidad de respuesta y achatando la jerarquía.",
+      "reference": "Sesión 14, diapositiva 5",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q16",
+      "text": "¿Qué lección deja la analogía de la Organización Líquida 'como el agua' según Zygmunt Bauman, en el contexto de la economía digital y la agilidad de los Squads?",
+      "options": ["Las estructuras deben evaporarse y desaparecer para que la empresa sea más rentable a fin de año reduciendo costos laborales y de infraestructura permanentemente en todos los departamentos", "Que las empresas de tecnología consumen demasiados recursos hídricos para refrigerar sus servidores globales de inteligencia artificial avanzada y redes", "En entornos VUCA, la estructura ya no busca la solidez eterna del siglo XX (castillo de piedra inamovible). Busca la adaptabilidad constante del líquido: adoptar la forma del envase (el problema del cliente) para resolverlo y luego reconfigurarse rápidamente para el siguiente desafío", "El agua destruye la tecnología, por lo que las organizaciones líquidas fallan siempre que implementan sistemas de información masivos y complejos de software en la nube de forma global"],
+      "correct": 2,
+      "explanation": "La metáfora de la liquidez organizacional de Bauman ilustrada en modelos como el de Haier o los Squads ágiles. La rigidez estructural (el bloque de hielo) se rompe ante el impacto. La estructura líquida no tiene un estado final perfecto; muta constantemente, armando y desarmando equipos (squads) según el reto temporal del mercado, sin perder la cohesión molecular (cultura).",
+      "reference": "Sesión 11, diapositiva 10",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q17",
+      "text": "Si una empresa como Telefónica (Wayra) invierte fondos corporativos en una startup tecnológica peruana en lugar de crear la tecnología internamente. ¿Qué concepto integrador de las Sesiones 9 y 12 está ejecutando?",
+      "options": ["Cerrando sus operaciones y huyendo del país", "Implementando 'Innovación Abierta' a través de 'Corporate Venture Capital', actuando como el hub central para expandir y nutrir su 'Organización en Red' o Ecosistema Tecnológico de alianzas, internalizando la innovación periférica que la startup generó con riesgo externo", "Rechazando la tecnología para enfocarse exclusivamente en el talento gerencial del comité de directorio", "Aplicando una estructura funcional de control estricto mecanicista"],
+      "correct": 1,
+      "explanation": "Es la intersección perfecta de conceptos. Telefónica reconoce su límite de innovación burocrática interna (Innovación Cerrada). Utiliza el CVC (mecanismo financiero) para invertir en startups (Innovación Abierta) y conectarlas a su plataforma, construyendo un 'Ecosistema' (Organización en Red).",
+      "reference": "Sesión 9 y Sesión 12",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q18",
+      "text": "¿Qué concepto organizacional del curso se viola flagrantemente si un directivo impone a los profesionales de la salud en una clínica (Normalización de Habilidades) que sean micro-gestionados en cada pequeña decisión a través de Supervisión Directa estricta?",
+      "options": ["La Teoría del Reskilling ético digital", "El principio de alineación de contingencia. La alta especialización profesional requiere gran autonomía operativa; aplicar supervisión directa rígida (micromanagement) destruye la eficiencia del experto, baja la moral y distorsiona el mecanismo natural de la organización", "El concepto de innovación arquitectónica disruptiva modular", "La plataformización del mercado de gig workers"],
+      "correct": 1,
+      "explanation": "Mintzberg es claro: los distintos mecanismos son efectivos para distintos perfiles. La 'Burocracia Profesional' (hospitales, firmas de abogados, consultoras) coordina mediante la normalización de habilidades complejas adquiridas en años de universidad. Si le pones un jefe que no es médico a darle órdenes quirúrgicas a un cirujano experto (supervisión directa), el diseño colapsa y genera fuga de talento.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q19",
+      "text": "¿Cuál es la reflexión central del curso de TPO sobre el uso de métricas de 'KPIs individuales' frente al intento de crear 'Squads ágiles colaborativos'?",
+      "options": ["Los KPIs individuales son obligatorios por ley", "El diseño organizacional es holístico. Si cambias la estructura ('vamos a trabajar en equipos colaborativos multidisciplinarios') pero no cambias el sistema de recompensas ('te evalúo y pago el bono solo por tu rendimiento individual funcional en tu silo'), la estructura colapsará por la disonancia cultural. Las palancas deben moverse en armonía", "Los KPIs colaborativos son ilegales", "La agilidad solo funciona en la teoría, no en la práctica corporativa real peruana porque los gerentes no quieren perder el control numérico individual"],
+      "correct": 1,
+      "explanation": "El alineamiento de palancas (Modelo de Galbraith). La estructura (squads) fomenta cooperación. El incentivo (KPI individual funcional) fomenta competencia desleal interna y mantenimiento de silos funcionales. Esta contradicción es la receta segura para el fracaso de cualquier transformación ágil. Requiere pasar a OKRs compartidos del equipo para lograr el alineamiento total.",
+      "reference": "Sesión 10 y Sesión 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E20Q20",
+      "text": "Conclusión del Curso de Teoría y Procesos Organizacionales (TPO): ¿Por qué es fundamental que un estudiante universitario de tecnología o gestión moderna domine el 'Diseño Organizacional'?",
+      "options": ["Para poder memorizar fechas de nacimiento de teóricos históricos y aprobar exámenes con facilidad copiando organigramas sin analizarlos críticamente en casos aplicados", "Porque la tecnología más disruptiva del mundo y la estrategia financiera más brillante fracasarán irremediablemente si se intentan ejecutar sobre un 'esqueleto' (estructura), una cultura o unos procesos que no están diseñados para tolerar la velocidad, complejidad y ambigüedad de la Cuarta Revolución Industrial y la economía de ecosistemas", "Para dibujar gráficos coloridos en herramientas de oficina y presentarlos", "Porque el diseño organizacional permite ahorrar en el pago de impuestos gubernamentales aplicando el modelo de gig workers y plataformas globales"],
+      "correct": 1,
+      "explanation": "La premisa magna del curso. No importa cuán avanzada sea tu IA (tecnología), no importa cuán genial sea tu modelo de negocio (estrategia); si tu organización (estructura, cultura, liderazgo, procesos, incentivos) es un dinosaurio mecanicista lento que castiga el error, la innovación morirá dentro de la burocracia antes de tocar el mercado. El diseño organizacional es la clave de la supervivencia sistémica.",
+      "reference": "Conclusión General del Curso (Todas las sesiones)",
+      "difficulty": "hard"
+    }
+  ]
+}

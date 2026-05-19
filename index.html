@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TPO Simulator Pro - Teoría y Procesos Organizacionales</title>
+    <meta name="description" content="Simulador de exámenes avanzado para el curso de Teoría y Procesos Organizacionales.">
+    
+    <!-- Google Fonts: Inter para un look moderno y legible -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <!-- Font Awesome para Iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Background Elements for Premium Look -->
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+    <div class="bg-shape shape-3"></div>
+
+    <header class="app-header glass-panel">
+        <div class="logo">
+            <i class="fa-solid fa-layer-group"></i>
+            <h1>TPO <span>Simulator</span></h1>
+        </div>
+        <div class="header-controls">
+            <div class="global-stats">
+                <span class="stat-badge" id="completed-badge">
+                    <i class="fa-solid fa-check-circle"></i> <span id="completed-count">0</span>/20 Exámenes
+                </span>
+            </div>
+            <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <main class="app-container">
+        
+        <!-- DASHBOARD VIEW -->
+        <section id="dashboard-view" class="view active">
+            <div class="dashboard-header">
+                <h2>Selecciona un Examen</h2>
+                <p>Mide tus conocimientos en diseño organizacional, estructuras ágiles e innovación.</p>
+            </div>
+            
+            <!-- Controles de filtro y ordenamiento -->
+            <div class="dashboard-controls glass-panel">
+                <div class="search-box">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" id="search-exam" placeholder="Buscar examen o tema...">
+                </div>
+            </div>
+
+            <!-- Grid de Exámenes -->
+            <div class="exam-grid" id="exam-grid">
+                <!-- Los exámenes se inyectarán aquí vía JS -->
+            </div>
+        </section>
+
+
+        <!-- EXAM VIEW -->
+        <section id="exam-view" class="view hidden">
+            <div class="exam-header glass-panel">
+                <button id="btn-exit-exam" class="icon-btn-text">
+                    <i class="fa-solid fa-arrow-left"></i> Salir
+                </button>
+                <div class="exam-title-display">
+                    <h2 id="current-exam-title">Examen X</h2>
+                </div>
+                <div class="timer" id="exam-timer">
+                    <i class="fa-solid fa-clock"></i> <span id="time-display">30:00</span>
+                </div>
+            </div>
+
+            <div class="progress-container glass-panel">
+                <div class="progress-text">
+                    <span id="question-counter">Pregunta 1 de 20</span>
+                </div>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" id="progress-bar"></div>
+                </div>
+            </div>
+
+            <div class="question-container glass-panel animate-slide-up" id="question-container">
+                <div class="question-meta">
+                    <span class="difficulty-badge" id="question-difficulty">Intermedio</span>
+                </div>
+                <h3 class="question-text" id="question-text">¿Cargando pregunta...?</h3>
+                
+                <div class="options-container" id="options-container">
+                    <!-- Las opciones se inyectarán aquí vía JS -->
+                </div>
+            </div>
+
+            <div class="exam-footer">
+                <button id="btn-prev" class="btn btn-secondary" disabled>
+                    <i class="fa-solid fa-chevron-left"></i> Anterior
+                </button>
+                <button id="btn-next" class="btn btn-primary">
+                    Siguiente <i class="fa-solid fa-chevron-right"></i>
+                </button>
+                <button id="btn-submit" class="btn btn-accent hidden">
+                    Finalizar Examen <i class="fa-solid fa-flag-checkered"></i>
+                </button>
+            </div>
+        </section>
+
+
+        <!-- RESULTS VIEW -->
+        <section id="results-view" class="view hidden">
+            <div class="results-header glass-panel animate-slide-up">
+                <h2>Resultados del Examen</h2>
+                <h3 id="result-exam-title" class="text-gradient">Examen X</h3>
+                
+                <div class="score-display">
+                    <div class="score-circle">
+                        <svg viewBox="0 0 36 36" class="circular-chart">
+                            <path class="circle-bg"
+                            d="M18 2.0845
+                                a 15.9155 15.9155 0 0 1 0 31.831
+                                a 15.9155 15.9155 0 0 1 0 -31.831"
+                            />
+                            <path class="circle" id="score-circle-path"
+                            stroke-dasharray="0, 100"
+                            d="M18 2.0845
+                                a 15.9155 15.9155 0 0 1 0 31.831
+                                a 15.9155 15.9155 0 0 1 0 -31.831"
+                            />
+                            <text x="18" y="20.35" class="percentage" id="score-percentage">0%</text>
+                        </svg>
+                    </div>
+                    <div class="score-details">
+                        <p class="score-text">Puntaje Final</p>
+                        <p class="score-numbers"><span id="score-correct">0</span> / 20 correctas</p>
+                        <p class="score-message" id="score-message">¡Sigue practicando!</p>
+                    </div>
+                </div>
+                
+                <div class="results-actions">
+                    <button id="btn-review" class="btn btn-primary">
+                        <i class="fa-solid fa-magnifying-glass"></i> Revisar Respuestas
+                    </button>
+                    <button id="btn-back-dashboard" class="btn btn-secondary">
+                        <i class="fa-solid fa-house"></i> Volver al Inicio
+                    </button>
+                </div>
+            </div>
+
+            <div class="review-container hidden" id="review-container">
+                <!-- Feedback inyectado vía JS -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal for Loading -->
+    <div id="loading-overlay" class="loading-overlay">
+        <div class="spinner"></div>
+        <p>Cargando simulador...</p>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,187 @@
+{
+  "id": 1,
+  "title": "Examen 1 - Fundamentos de Estructura Organizacional",
+  "session": "Sesión 8",
+  "questions": [
+    {
+      "id": "E01Q01",
+      "text": "¿Cuál es la definición de estructura organizacional según Daft (2010)?",
+      "options": ["El conjunto de valores y creencias compartidas en la empresa","El sistema formal de tareas, relaciones de reporte y mecanismos de coordinación que la dirección diseña para que los empleados alcancen las metas","El manual de funciones y procesos operativos de la organización","La representación gráfica de los niveles jerárquicos de la empresa"],
+      "correct": 1,
+      "explanation": "Daft (2010) define la estructura organizacional exactamente como el sistema formal de tareas, relaciones de reporte y mecanismos de coordinación diseñado para que los empleados alcancen las metas. No es el organigrama ni el manual de funciones.",
+      "reference": "Sesión 8, diapositiva 4",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E01Q02",
+      "text": "¿Cuáles son los tres propósitos esenciales de la estructura organizacional?",
+      "options": ["Controlar, sancionar y reportar","Asignar responsabilidades, coordinar esfuerzos e integrar el aprendizaje","Maximizar ganancias, reducir costos y aumentar ventas","Definir horarios, salarios y beneficios laborales"],
+      "correct": 1,
+      "explanation": "Los tres propósitos son: (1) Asignar responsabilidades – quién hace qué; (2) Coordinar esfuerzos – sincronizar el trabajo hacia objetivos comunes; (3) Integrar el aprendizaje – facilitar el flujo de información y conocimiento entre áreas.",
+      "reference": "Sesión 8, diapositiva 4",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E01Q03",
+      "text": "Según Chandler (1962), ¿cuál es la relación fundamental entre estructura y estrategia?",
+      "options": ["La estrategia sigue a la estructura","La estructura y la estrategia son independientes","La estructura sigue a la estrategia","La cultura determina tanto la estructura como la estrategia"],
+      "correct": 2,
+      "explanation": "Chandler (1962) demostró con su investigación histórica que 'la estructura sigue a la estrategia'. Cuando la estrategia cambia y la estructura no se adapta, la organización entra en crisis.",
+      "reference": "Sesión 8, diapositiva 4 y 14",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E01Q04",
+      "text": "¿Qué revela el 'tramo de control' en un organigrama?",
+      "options": ["El número de niveles jerárquicos de la organización","Cuántos subordinados gestiona cada jefe","El presupuesto asignado a cada área","La velocidad de toma de decisiones"],
+      "correct": 1,
+      "explanation": "El tramo de control indica cuántos subordinados gestiona cada jefe. Un tramo amplio implica menos niveles jerárquicos; uno estrecho implica más niveles y mayor supervisión.",
+      "reference": "Sesión 8, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E01Q05",
+      "text": "¿Qué elemento NO puede capturar el organigrama según el material de estudio?",
+      "options": ["Los niveles verticales de autoridad","La organización informal y los flujos reales del trabajo","El criterio de departamentalización","Los canales formales de comunicación"],
+      "correct": 1,
+      "explanation": "El organigrama es la herramienta de diagnóstico más rápida, pero no captura la organización informal ni los flujos reales del trabajo. Muestra la estructura formal, no la realidad dinámica de las interacciones.",
+      "reference": "Sesión 8, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q06",
+      "text": "¿Qué empresa peruana reorganizó sus áreas en torno a segmentos de cliente (personas, PYMES, corporativo) para ejecutar mejor su estrategia de diferenciación digital?",
+      "options": ["Gloria S.A.","Alicorp S.A.A.","BCP - Banco de Crédito del Perú","Backus & Johnston"],
+      "correct": 2,
+      "explanation": "El BCP es el ejemplo citado en la sesión 8: reorganizó sus áreas en torno a segmentos de cliente para ejecutar su estrategia de diferenciación digital. Esto ilustra el principio de Chandler: la estructura sigue a la estrategia.",
+      "reference": "Sesión 8, diapositiva 4",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q07",
+      "text": "La teoría de la contingencia, desarrollada por Lawrence & Lorsch (1967), sostiene que:",
+      "options": ["Existe una estructura universalmente óptima para todas las organizaciones","La estructura óptima depende de factores contingentes como tamaño, estrategia, tecnología, entorno y cultura","La estructura funcional es siempre superior a los demás tipos","El tamaño de la organización es el único factor que determina la estructura"],
+      "correct": 1,
+      "explanation": "Lawrence & Lorsch (1967) establecieron que no existe una estructura universalmente óptima. La estructura adecuada depende de factores contingentes: tamaño, estrategia, tecnología, entorno y cultura. Su frase clave es 'todo depende'.",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q08",
+      "text": "Según Burns & Stalker (1961), ¿qué tipo de estructura corresponde a un entorno turbulento?",
+      "options": ["Estructura mecanicista (funcional, formalizada)","Estructura orgánica (flexible, descentralizada)","Estructura burocrática centralizada","Estructura piramidal tradicional"],
+      "correct": 1,
+      "explanation": "Burns & Stalker (1961) encontraron que: entorno estable → estructura mecanicista (funcional, formalizada). Entorno turbulento → estructura orgánica (flexible, descentralizada, como la matricial o en red).",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q09",
+      "text": "¿Qué significa que la estructura organizacional es 'el esqueleto de la organización'?",
+      "options": ["Es algo rígido e inmutable que no puede cambiar","Define quién toma decisiones, cómo fluye la información, cómo se coordinan los esfuerzos y cómo se reparten los recursos","Es únicamente el organigrama colgado en la pared","Es la estructura de costos de la empresa"],
+      "correct": 1,
+      "explanation": "La analogía del esqueleto significa que la estructura sostiene a la organización: define quién toma decisiones, cómo fluye la información, cómo se coordinan los esfuerzos y cómo se reparten los recursos. Sin ella, la organización no tiene rumbo.",
+      "reference": "Sesión 8, diapositiva 4",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E01Q10",
+      "text": "¿Cuándo una organización entra en crisis según el principio de Chandler?",
+      "options": ["Cuando pierde participación de mercado","Cuando la estrategia evoluciona pero la estructura no se adapta","Cuando aumentan los costos operativos","Cuando cambia la dirección general"],
+      "correct": 1,
+      "explanation": "Chandler demostró que cuando la estrategia cambia y la estructura no se adapta, la organización entra en crisis. Esto aplica tanto a PYMES como a grandes corporaciones. La estructura debe acompañar siempre a la estrategia.",
+      "reference": "Sesión 8, diapositiva 19",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E01Q11",
+      "text": "¿Cuáles son las cuatro estructuras organizacionales principales analizadas en el cuadro comparativo de la sesión 8?",
+      "options": ["Vertical, Horizontal, Diagonal y Circular","Funcional, Divisional, Matricial y en Red","Burocrática, Orgánica, Mecanicista y Adaptativa","Simple, Compleja, Descentralizada y Centralizada"],
+      "correct": 1,
+      "explanation": "El cuadro comparativo analiza cuatro estructuras: Funcional (agrupación por especialidad), Divisional (por producto/cliente/región), Matricial (función + proyecto) y en Red (relación contractual). Cada una tiene condiciones específicas de aplicación.",
+      "reference": "Sesión 8, diapositiva 12",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E01Q12",
+      "text": "¿Cuál es el criterio de coordinación de la estructura en Red según el cuadro comparativo?",
+      "options": ["Jerarquía vertical","Doble cadena de mando","Contratos y tecnología de información","Coordinación dentro de la división"],
+      "correct": 2,
+      "explanation": "Según el cuadro comparativo de la sesión 8, la estructura en Red se coordina mediante contratos y TI (tecnología de información), a diferencia de la funcional (jerarquía), divisional (dentro de la división) y matricial (doble cadena de mando).",
+      "reference": "Sesión 8, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q13",
+      "text": "Según la investigación de McKinsey & Company (2023) sobre 1,200 organizaciones, ¿qué estructura destaca en eficiencia de costos operativos?",
+      "options": ["Estructura en Red / Ágil","Estructura Matricial","Estructura Divisional","Estructura Funcional"],
+      "correct": 3,
+      "explanation": "McKinsey (2023) encontró que la estructura Funcional destaca en eficiencia de costos operativos pero falla en velocidad de respuesta al cliente. Es adecuada para mercados estables con competencia por precio.",
+      "reference": "Sesión 8, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q14",
+      "text": "¿Cuál es el ejemplo peruano de estructura en Red mencionado en la sesión 8?",
+      "options": ["Gloria S.A.","Alicorp/BCP","Backus (InBev)","Rappi Perú"],
+      "correct": 3,
+      "explanation": "Rappi Perú es el ejemplo de estructura en Red: coordina restaurantes, repartidores independientes y usuarios a través de una plataforma digital sin producir ni entregar nada directamente. Su núcleo son el algoritmo y la marca.",
+      "reference": "Sesión 8, diapositiva 11 y 12",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E01Q15",
+      "text": "Según Woodward (1965), ¿qué factor determina la estructura óptima de una organización?",
+      "options": ["El tamaño de la empresa medido en número de empleados","La tecnología de producción utilizada por la empresa","La antigüedad de la organización","La cultura nacional del país donde opera"],
+      "correct": 1,
+      "explanation": "Joan Woodward (1965) demostró que la tecnología de producción determina la estructura óptima: producción unitaria → estructura orgánica; producción masiva → mecanicista; producción continua → orgánica de nuevo.",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q16",
+      "text": "¿Cuál es el 'riesgo principal' de la estructura matricial según el cuadro comparativo de la sesión 8?",
+      "options": ["Silos funcionales","Duplicación de recursos","Conflicto de autoridad","Pérdida de control"],
+      "correct": 2,
+      "explanation": "Según el cuadro comparativo de la sesión 8, el riesgo principal de la estructura matricial es el conflicto de autoridad, producto de la doble cadena de mando. La funcional tiene silos, la divisional duplicación, y la en Red pérdida de control.",
+      "reference": "Sesión 8, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q17",
+      "text": "¿Qué indica la 'departamentalización' en un organigrama?",
+      "options": ["El número total de empleados de la organización","El criterio de agrupación: función, producto, cliente o zona","La velocidad de toma de decisiones en la empresa","El presupuesto asignado a cada departamento"],
+      "correct": 1,
+      "explanation": "La departamentalización indica el criterio de agrupación de las unidades: por función (funcional), por producto/cliente/región (divisional), o combinada (matricial). Es uno de los cinco elementos revelados por el organigrama.",
+      "reference": "Sesión 8, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E01Q18",
+      "text": "¿Cuál es la ventaja principal de la estructura divisional según el cuadro comparativo?",
+      "options": ["Eficiencia técnica","Enfoque en el resultado","Flexibilidad y eficiencia simultáneas","Máxima flexibilidad"],
+      "correct": 1,
+      "explanation": "Según el cuadro comparativo, la ventaja principal de la estructura Divisional es el 'Enfoque en el resultado'. La Funcional tiene eficiencia técnica, la Matricial flexibilidad+eficiencia, y la en Red máxima flexibilidad.",
+      "reference": "Sesión 8, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q19",
+      "text": "En el caso de Interbank analizado en la sesión 8, ¿qué estructura adoptó a partir de 2020?",
+      "options": ["Estructura funcional clásica","Estructura divisional por cliente","Estructura híbrida con squads ágiles para productos digitales","Estructura en red con socios externos"],
+      "correct": 2,
+      "explanation": "A partir de 2020, Interbank adoptó una estructura híbrida + ágil con squads multifuncionales para productos digitales (Yape, APP Interbank) con gerencias de soporte. Esto le permitió máxima velocidad de innovación.",
+      "reference": "Sesión 8, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E01Q20",
+      "text": "¿Para qué tipo de estudiantes tiene especial relevancia la estructura organizacional según la sesión 8?",
+      "options": ["Para estudiantes de Administración de Empresas únicamente","Para estudiantes de Ingeniería de Sistemas, porque define cómo se organizan proyectos tecnológicos, equipos de desarrollo y el gobierno de la información","Para estudiantes de Contabilidad porque define la estructura de costos","Para estudiantes de Derecho porque establece las relaciones contractuales"],
+      "correct": 1,
+      "explanation": "La sesión 8 señala que para los estudiantes de Ingeniería de Sistemas la estructura es especialmente relevante porque define cómo se organizan los proyectos tecnológicos, cómo se integran los equipos de desarrollo y cómo se gobierna la información.",
+      "reference": "Sesión 8, diapositiva 4",
+      "difficulty": "basic"
+    }
+  ]
+}

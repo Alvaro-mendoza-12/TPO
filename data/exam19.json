@@ -1,0 +1,187 @@
+{
+  "id": 19,
+  "title": "Examen 19 - Tipos de Estructuras (Repaso Avanzado)",
+  "session": "Sesiones 8, 9 y 11",
+  "questions": [
+    {
+      "id": "E19Q01",
+      "text": "¿Por qué el caso de Gloria S.A. demuestra que la Estructura Funcional no es intrínsecamente 'anticuada' o 'inferior' a la estructura Ágil?",
+      "options": ["Porque Gloria S.A. fue fundada hace poco tiempo", "Porque el diseño organizacional depende de contingencias. Para fabricar masivamente millones de latas de leche al menor costo con máxima estandarización de procesos, la mecanicista funcional es la herramienta óptima. Ágil no sirve para envasar leche", "Porque la familia dueña de la empresa así lo decidió", "Porque la estructura funcional es la única que es legal en el Perú"],
+      "correct": 1,
+      "explanation": "No existen jerarquías morales entre estructuras. La teoría de contingencia indica que para estrategias de 'liderazgo en costos', productos maduros y producción continua, la estructura funcional pura (como Gloria S.A.) es abrumadoramente superior a los modelos ágiles, porque maximiza eficiencia técnica.",
+      "reference": "Sesión 9, diapositiva 8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q02",
+      "text": "Si una empresa peruana tiene divisiones geográficas (Norte, Centro, Sur) porque la logística física es muy compleja en cada región. ¿Qué tipo de modelo de negocio haría que esta estructura divisional sea obsoleta rápidamente?",
+      "options": ["Si la empresa decide vender en Ecuador", "Si la empresa migra de vender productos físicos a vender software o servicios en la nube (SaaS), eliminando la fricción logística física y haciendo innecesarias las barreras geográficas internas", "Si la empresa despide al gerente de la región Sur", "Si los camiones de reparto se malogran"],
+      "correct": 1,
+      "explanation": "La estructura divisional geográfica tiene sentido cuando la geografía física es una barrera real (leyes, carreteras, idiosincrasia). Si el modelo de negocio se digitaliza (ej. venta de software), el espacio geográfico desaparece. Mantener divisiones Norte, Centro y Sur para vender software sería un error de diseño profundo.",
+      "reference": "Sesión 9 y Sesión 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q03",
+      "text": "En el contexto de la 'Normalización de Habilidades' (Mintzberg), ¿por qué las consultoras como McKinsey o los hospitales grandes no necesitan manuales de procesos estrictos para que sus profesionales coordinen?",
+      "options": ["Porque los profesionales son muy inteligentes", "Porque la coordinación ocurre internamente gracias al fuerte adoctrinamiento y entrenamiento externo previo (universidades, escuelas de negocios/medicina). Todos comparten el mismo marco mental y técnico de resolución de problemas", "Porque tienen mucho dinero para gastar", "Porque la ley prohíbe que se les den manuales de procesos"],
+      "correct": 1,
+      "explanation": "La genialidad de la 'Normalización de Habilidades' de Mintzberg: la organización delega el entrenamiento en procesos a las universidades externas. Cuando contrata cirujanos o MBAs, ya vienen 'programados' con el mismo marco de trabajo. No necesitan un manual de 500 páginas; saben qué hacer porque fueron entrenados igual.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E19Q04",
+      "text": "¿Cómo se define una 'Organización Modular' desde la perspectiva de la cadena de valor?",
+      "options": ["La organización posee todos los eslabones de la cadena de valor, desde materia prima hasta venta final", "La organización desagrega la cadena de valor, retiene internamente solo las actividades centrales donde tiene ventaja competitiva insuperable (ej. diseño y marketing) y externaliza el resto de módulos a socios especializados", "La organización produce casas modulares prefabricadas", "Una organización dividida en departamentos estáticos"],
+      "correct": 1,
+      "explanation": "La modularidad es el principio clave de las organizaciones en red (ej. Apple). En lugar de integración vertical total (modelo del siglo XX, Ford), la organización modular del siglo XXI identifica qué parte de la cadena aporta más valor (el núcleo estratégico) y subcontrata todo el resto de módulos periféricos.",
+      "reference": "Sesión 8 y Sesión 9",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E19Q05",
+      "text": "Si una Estructura Matricial Balanceada sufre constantemente de parálisis y lentitud en la toma de decisiones, ¿qué variable no estructural suele estar fallando según la teoría de Galbraith?",
+      "options": ["Falta de computadoras veloces en la empresa", "Fallas en las 'capas' invisibles: procesos de resolución de conflictos inexistentes, sistema de incentivos en competencia o cultura de aversión a la confrontación directa (falsa armonía) que bloquean el funcionamiento de la matriz", "Falta de un organigrama dibujado en un papel", "Falta de supervisión directa del gerente general"],
+      "correct": 1,
+      "explanation": "La matriz está diseñada para generar fricción y desacuerdo. Si hay parálisis es porque el diseño estructural (las líneas de reporte) se implementó SIN modificar la cultura o los incentivos. Si la cultura exige 'falsa armonía' (no discutir con el jefe), la matriz colapsará porque exige confrontación basada en datos.",
+      "reference": "Sesión 11, diapositiva 8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q06",
+      "text": "¿Por qué el crecimiento empresarial (factor tamaño) destruye invariablemente el mecanismo de coordinación por 'Ajuste Mutuo'?",
+      "options": ["Por la envidia entre los trabajadores", "Por pura limitación matemática de las comunicaciones (Fórmula N(N-1)/2). Si 5 personas tienen 10 canales de comunicación directa, 50 personas tienen 1,225 canales. Mantener a todos alineados informalmente se vuelve humanamente imposible y ruidoso", "Porque los empleados nuevos no confían en los fundadores de la empresa", "Porque el CEO prefiere enviar correos a tener reuniones"],
+      "correct": 1,
+      "explanation": "El crecimiento escala geométricamente la complejidad de la comunicación. El ajuste mutuo es extraordinario para la flexibilidad, pero no escala. Cuando una startup crece, la informalidad se convierte en caos, y la organización debe adoptar jerarquías y estandarización (formalización) para no morir de éxito.",
+      "reference": "Sesión 8, diapositivas 6 y 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q07",
+      "text": "La frase 'Un banco tradicional hoy no es una empresa financiera que usa software, sino una empresa de software que presta servicios financieros'. ¿Qué tipo de cambio organizacional implica esta afirmación?",
+      "options": ["Ningún cambio, es solo una frase de marketing sin impacto real", "Un cambio de giro de negocio: el banco debe dejar de dar préstamos", "Que la tecnología (TI) debe migrar de ser una función de soporte ('back-office') a ser el núcleo duro de la estrategia y la estructura de la organización ('core business')", "Que el banco debe contratar a publicistas en lugar de financistas"],
+      "correct": 2,
+      "explanation": "Este es el corolario de la 4ta Revolución. El software se comió al mundo. La transformación digital significa reestructurar la empresa para que la tecnología no sea un proveedor de servicios interno, sino el generador de la ventaja competitiva, implicando el rediseño de procesos, talento e incentivos alrededor del código.",
+      "reference": "Sesión 14, diapositivas 8 y 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E19Q08",
+      "text": "Si Alicorp, teniendo una sólida Estructura Divisional, decidiera centralizar corporativamente el 100% de las decisiones de Marketing, Precio y Producto de sus tres divisiones, ¿qué sucedería?",
+      "options": ["Alicorp ganaría el triple de dinero al ahorrar costos de gerencia", "Se destruiría el propósito de la estructura divisional. Las divisiones perderían su agilidad adaptativa al mercado, volverían los cuellos de botella en la cima, y el gerente divisional ya no podría hacerse responsable del resultado de su P&L", "Los clientes no notarían ninguna diferencia", "Mejoraría la innovación de productos"],
+      "correct": 1,
+      "explanation": "La esencia de la estructura divisional es la descentralización de la decisión operativa hacia el gerente de división para ganar velocidad en el mercado. Si centralizas las decisiones clave (Precio, Producto) en el corporativo, le quitas las herramientas al gerente divisional. No puedes exigirle rentabilidad (P&L) si no lo dejas decidir.",
+      "reference": "Sesión 9, diapositivas 11 y 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q09",
+      "text": "¿Qué debilidad fundamental de la Estructura en Red es mitigada fuertemente por la Cultura Organizacional de empresas como Gitlab?",
+      "options": ["Los altos costos de infraestructura física", "El riesgo extremo de pérdida de control, desalineamiento y disgregación, que se contrarresta mediante el cultivo de una cultura asíncrona fortísima, normas documentadas obsesivamente y confianza institucional explícita", "El exceso de burocracia departamental", "La falta de empleados calificados"],
+      "correct": 1,
+      "explanation": "La debilidad de la red es el control frágil. Gitlab (red virtual) soluciona esto sin usar supervisión directa (vigilancia). Lo hace con una cultura hiper-documentada (su manual público). La cultura y la tecnología actúan como el 'pegamento' estructural que la jerarquía tradicional proveía mediante órdenes.",
+      "reference": "Sesión 9 y Sesión 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q10",
+      "text": "El modelo 'Bimodal' (Funcional + Ágil) reconoce dos velocidades en la organización. ¿Por qué es un error estratégico común intentar que el área de Operaciones Core adopte la 'velocidad ágil'?",
+      "options": ["Porque los empleados de Operaciones son mayores de edad", "Porque las Operaciones Core (ej. contabilidad, nóminas, planta térmica) manejan riesgos regulatorios, financieros o de seguridad física donde la experimentación (Fail Fast) es inaceptable; necesitan alta eficiencia, estabilidad y cero errores", "Porque el software ágil es muy caro de comprar", "Porque los sindicatos no permiten métodos ágiles"],
+      "correct": 1,
+      "explanation": "Es la tesis de la organización ambidiestra/bimodal. 'Fail fast' funciona excelente desarrollando una app móvil; es catastrófico operando la central nuclear de la empresa, el balance financiero legal o los sistemas de seguridad. Cada subsistema organizacional debe operar con la velocidad y estructura acorde a su entorno de riesgo.",
+      "reference": "Sesión 11, diapositivas 6 y 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E19Q11",
+      "text": "Si una consultora peruana aplica el modelo de 'Gig Economy' contratando freelancers especializados globales para sus proyectos. ¿Cuál es la mayor barrera Oculta según la teoría peruana de Sesión 11?",
+      "options": ["El idioma inglés es demasiado difícil", "Las brechas de confianza institucional. El modelo líquido requiere alta confianza en el cumplimiento de contratos y entregables por partes invisibles, algo muy débil en la cultura de control y desconfianza empresarial peruana", "Que los peruanos no tienen conexión a internet", "Que los freelancers globales cobran demasiado caro"],
+      "correct": 1,
+      "explanation": "La barrera oculta en Perú para la Gig Economy y la liquidez no es solo tecnológica, es sociológica. Perú tiene una alta tasa de desconfianza interpersonal e institucional. Los modelos de red distribuida requieren confianza asíncrona y sistemas de reputación (rating). Superar la cultura de desconfianza es el primer paso.",
+      "reference": "Sesión 11, diapositiva 17",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q12",
+      "text": "En el contexto de la 'Tensión Funcional vs. Divisional', si una corporación de Retail organiza sus tiendas por divisiones geográficas (Norte, Sur), pero la negociación con los grandes proveedores (ej. Procter, Coca-Cola) la realiza cada gerente divisional independientemente, ¿qué costo estructural están sufriendo?",
+      "options": ["Aumento de ventas en todas las tiendas", "Pérdida dramática de economía de escala y poder de negociación al fragmentar la compra en lugar de negociar centralmente como una función única de la corporación", "Duplicación del número de cajeros en tienda", "Pérdida de flexibilidad geográfica en precios"],
+      "correct": 1,
+      "explanation": "Es el defecto de la duplicación en la divisional. Si cada región compra pañales independientemente, pierden el descuento por volumen masivo. Por ello, corporaciones maduras usan diseños matriciales: descentralizan la venta y exhibición en la tienda (divisional geográfico) pero centralizan las compras a proveedores a nivel nacional (funcional) para tener poder de escala.",
+      "reference": "Sesión 9, diapositivas 7 y 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q13",
+      "text": "¿Cómo aborda la 'Innovación Arquitectónica' el concepto de la estructura modular organizacional?",
+      "options": ["Contratando arquitectos para remodelar las oficinas de la empresa", "En lugar de inventar componentes tecnológicos nuevos, la empresa orquesta y reconfigura componentes de terceros (sistemas, datos, flujos físicos) en una nueva plataforma de valor, evidenciando el poder de la estructura en red", "Rechazando el uso de tecnología para enfocarse solo en el capital humano", "Comprando muchas empresas pequeñas en sectores aleatorios"],
+      "correct": 1,
+      "explanation": "La innovación arquitectónica (Sesión 12) es la manifestación de la organización modular (Sesión 9). Uber no inventó los autos (componente A), ni el GPS (componente B), ni los pagos móviles (componente C). Su innovación fue la 'arquitectura' de red: cómo conectar y orquestar eficientemente componentes externos a través de una plataforma para crear un nuevo modelo de transporte.",
+      "reference": "Sesión 12 y Sesión 9",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q14",
+      "text": "En una estructura matricial de proyecto, como la de Bechtel en minería, ¿qué problema enfrentan típicamente los profesionales funcionales (ej. ingenieros hidráulicos) al terminar el proyecto minero?",
+      "options": ["Automáticamente reciben un aumento de sueldo", "El 'síndrome de los dos jefes' en fase de transición: la incertidumbre o ansiedad de no saber cuál será su próxima asignación ('estar en la banca') mientras regresan temporalmente al área funcional de la cual salieron", "Que son despedidos inmediatamente sin beneficios laborales", "Que se convierten en directores del proyecto"],
+      "correct": 1,
+      "explanation": "El desafío operativo de la matricial orientada a proyectos. Mientras estás en el proyecto minero, el Project Manager define todo. Al terminar, regresas a tu 'hogar funcional' (departamento de hidráulica) esperando nueva asignación. Esta fase de transición genera incertidumbre sobre desarrollo de carrera y requiere una fuerte gestión de talento por el jefe funcional.",
+      "reference": "Sesión 9, diapositivas 16-17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E19Q15",
+      "text": "¿Por qué el mecanismo de 'Supervisión Directa' se vuelve ineficaz en entornos VUCA de alta complejidad e innovación?",
+      "options": ["Porque los gerentes actuales no saben dar órdenes claras", "Porque un solo cerebro (el jefe) asume la carga cognitiva de procesar toda la información de un entorno turbulento para dar órdenes al equipo, convirtiéndose rápidamente en un cuello de botella paralizante", "Porque es ilegal supervisar directamente a los empleados modernos", "Porque el software ágil no permite tener jefes formales"],
+      "correct": 1,
+      "explanation": "En un entorno estable, la supervisión directa es rápida y barata. En entornos VUCA (turbulentos), la cantidad de datos e imprevistos supera la capacidad de procesamiento de un solo líder. Si el equipo debe esperar que el jefe analice todo y dé la orden, la empresa es demasiado lenta. Por eso VUCA exige agilidad y descentralización cognitiva (decisiones en el borde).",
+      "reference": "Sesión 8, Sesión 10 y Sesión 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q16",
+      "text": "Tomando en cuenta la 'Curva de Adopción Tecnológica' y el impacto de ChatGPT, ¿cuál es el peligro del diseño organizacional conservador que espera a que una disrupción tecnológica sea madura antes de adoptar su uso?",
+      "options": ["Que las licencias de software bajarán de precio después", "Que la velocidad de adopción exponencial actual significa que la 'brecha de tiempo' para adaptarse desapareció. Esperar que ChatGPT o la IA madure significa ceder el mercado irremediablemente a las organizaciones que construyeron capacidades de integración temprana", "Ningún peligro, el enfoque conservador siempre es el más inteligente y seguro", "Que los ingenieros de sistemas renunciarán inmediatamente"],
+      "correct": 1,
+      "explanation": "En el pasado, esperar la maduración tecnológica ('late adopter') era seguro, porque las innovaciones tardaban décadas en permear (teléfono 75 años). Hoy, la IA y los ecosistemas digitales alcanzan 100 millones de usuarios en meses. El diseño organizacional debe permitir experimentación periférica temprana; la rigidez conservadora garantiza la irrelevancia.",
+      "reference": "Sesión 14, diapositivas 2 y 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E19Q17",
+      "text": "Si observamos a la fuerza de ventas descentralizada a nivel nacional de una empresa como Alicorp, ¿qué función cumple la 'Normalización de Procesos' en su entrenamiento interno?",
+      "options": ["Garantizar que todos los vendedores tengan un salario idéntico, sin importar su rendimiento", "Asegurar que sin importar en qué parte de Perú esté el vendedor, la forma de abordar al cliente, el speech de ventas y el proceso de cobranza sean consistentes y predecibles (control centralizado de la calidad de ejecución)", "Permitir que cada vendedor invente su propio estilo de ventas y marketing", "Eliminar a los gerentes de ventas regionales porque los manuales los reemplazan"],
+      "correct": 1,
+      "explanation": "La normalización de procesos (manuales, CRM, guiones de ventas) permite a organizaciones masivas garantizar calidad estándar sin supervisión directa in situ. Aunque estén descentralizados geográficamente, el 'proceso' asegura que el servicio se entregue con las especificaciones de calidad definidas por la sede central de Alicorp.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E19Q18",
+      "text": "Si una empresa usa el modelo de Squads (Spotify), ¿por qué es crítico el concepto de 'Alineamiento' previo a la 'Autonomía'?",
+      "options": ["Porque sin autonomía las personas renuncian", "Autonomía sin alineamiento estratégico previo (misión clara y OKRs definidos) es simplemente anarquía; cada squad avanzaría en direcciones diferentes desperdiciando recursos", "Porque el alineamiento es el único proceso legal permitido en empresas de software", "No importa el alineamiento, la autonomía soluciona todos los problemas mágicamente"],
+      "correct": 1,
+      "explanation": "El gran malentendido del modelo ágil es creer que autonomía significa hacer lo que quieras. El modelo Spotify exige altísimo alineamiento desde el liderazgo ('el qué' y 'el porqué' mediante misiones de tribu y OKRs) para poder soltar el control táctico ('el cómo') al Squad. Alineamiento fuerte habilita autonomía fuerte.",
+      "reference": "Sesión 10, diapositivas 7 y 16",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q19",
+      "text": "¿Cómo se conecta el concepto de 'Organización Líquida' (Bauman/Haier) con el 'Aprendizaje Organizacional' (Sesión 12)?",
+      "options": ["Que las organizaciones líquidas despiden a los que no aprenden", "La liquidez estructural (roles porosos, rotación alta, proyectos efímeros) impide la acumulación de conocimiento personal estático. Exige que el Aprendizaje Organizacional y la captura sistemática de conocimiento sea la competencia core para que la empresa evolucione y no sufra amnesia corporativa", "Las empresas líquidas no necesitan aprender nada porque subcontratan a expertos siempre", "Las organizaciones líquidas usan mucha agua en sus procesos de entrenamiento"],
+      "correct": 1,
+      "explanation": "Si la organización es 'líquida' (la gente entra, sale, cambia de rol constantemente), el riesgo de pérdida de conocimiento es catastrófico. Por tanto, la capacidad de captura y transferencia de conocimiento (wikis, CoPs, documentación asíncrona) debe ser el 'ADN' del diseño. La empresa no puede depender de la memoria de un solo experto permanente.",
+      "reference": "Sesión 11 y Sesión 12",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E19Q20",
+      "text": "En la teoría de 'Costos de Transacción' que fundamenta a las Organizaciones en Red, ¿por qué existen las empresas jerárquicas tradicionales?",
+      "options": ["Porque es la única forma legal de hacer negocios", "Porque a los humanos les gusta naturalmente tener jefes y recibir órdenes estrictas", "Porque históricamente, el costo de buscar en el mercado libre a alguien que haga cada tarea individual (negociar contratos, supervisar calidad) era tan caro, que salía más eficiente emplearlos a todos bajo una misma jerarquía de control central", "Porque no existían los computadores antes de 1990"],
+      "correct": 2,
+      "explanation": "Teoría de Coase (1937): Las empresas nacieron porque los 'costos de transacción' del mercado libre (buscar talento, negociar precio, supervisar calidad) eran enormes. Era más barato meter a todos en un edificio bajo un organigrama (jerarquía). Hoy, plataformas como Upwork o algoritmos como Uber redujeron esos costos a casi cero, permitiendo que la Red reemplace a la Jerarquía.",
+      "reference": "Sesión 9, diapositivas 18 y 20",
+      "difficulty": "hard"
+    }
+  ]
+}

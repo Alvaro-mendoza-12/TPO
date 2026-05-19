@@ -1,0 +1,187 @@
+{
+  "id": 7,
+  "title": "Examen 7 - Modelo Spotify y Trabajo Remoto",
+  "session": "Sesión 10",
+  "questions": [
+    {
+      "id": "E07Q01",
+      "text": "¿Cuáles son los 4 componentes del modelo Spotify según el material?",
+      "options": ["Teams, Groups, Guilds y Networks","Squad, Tribu, Capítulo y Gremio","Team, Chapter, Circle y Guild","Cell, Cluster, Community y Network"],
+      "correct": 1,
+      "explanation": "El modelo Spotify tiene 4 componentes: (1) Squad: equipo autónomo de 6-12 personas multifuncionales; (2) Tribu: conjunto de squads en áreas relacionadas (máx. 100 personas); (3) Capítulo: especialistas de la misma disciplina de distintos squads; (4) Gremio: comunidad de interés informal y transversal.",
+      "reference": "Sesión 10, diapositiva 7",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E07Q02",
+      "text": "¿Cuál es el tamaño recomendado de un Squad según el modelo Spotify?",
+      "options": ["2 a 5 personas","6 a 12 personas multifuncionales con autonomía","15 a 20 personas especializadas","30 a 50 personas por proyecto"],
+      "correct": 1,
+      "explanation": "Un Squad tiene entre 6 y 12 personas multifuncionales con autonomía para decidir qué construir, cómo y cuándo. Cada squad tiene misión, OKRs y herramientas propias. Son la unidad básica de entrega, como una startup en miniatura.",
+      "reference": "Sesión 10, diapositiva 7",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E07Q03",
+      "text": "¿Cuál es el máximo de personas en una Tribu del modelo Spotify?",
+      "options": ["50 personas","100 personas","200 personas","500 personas"],
+      "correct": 1,
+      "explanation": "Una Tribu es un conjunto de squads que trabajan en áreas relacionadas, con un máximo de 100 personas. Este límite permite coordinación entre squads sin burocracia excesiva. Superar las 100 personas requiere dividir la tribu.",
+      "reference": "Sesión 10, diapositiva 7",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E07Q04",
+      "text": "¿Cuál es la diferencia entre un Capítulo y un Gremio en el modelo Spotify?",
+      "options": ["El capítulo es más grande que el gremio","El capítulo agrupa especialistas de la misma disciplina de distintos squads (formal); el gremio es una comunidad de interés informal y transversal que cualquiera puede unirse","El gremio es obligatorio y el capítulo es voluntario","No hay diferencia, son sinónimos en el modelo Spotify"],
+      "correct": 1,
+      "explanation": "El Capítulo agrupa a especialistas de la misma disciplina (todos los QA, todos los diseñadores) de distintos squads. Se reúnen regularmente para compartir buenas prácticas. El Gremio es una comunidad de interés informal y transversal: cualquiera puede unirse, sin importar su rol. Ejemplo: gremio de machine learning.",
+      "reference": "Sesión 10, diapositiva 7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q05",
+      "text": "¿Cuáles son los 3 modelos de trabajo analizados en la sesión 10?",
+      "options": ["Formal, Semiformal e Informal","Presencial, Remoto Total e Híbrido","Full-time, Part-time y Freelance","Centralizado, Descentralizado y Distribuido"],
+      "correct": 1,
+      "explanation": "La sesión 10 analiza tres modelos de trabajo: (1) Presencial: todos en las instalaciones de la empresa; (2) Remoto Total: sin oficina física fija, coordinación por tecnología; (3) Híbrido: combinación de días en oficina y días remotos según rol, tarea o preferencia.",
+      "reference": "Sesión 10, diapositiva 12",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E07Q06",
+      "text": "¿Cuáles son los 5 retos críticos del trabajo remoto según la sesión 10?",
+      "options": ["Tecnología, presupuesto, personal, espacio y tiempo","Cultura organizacional, comunicación asíncrona, liderazgo y confianza, bienestar/burnout, y equidad e inclusión","Horarios, salarios, beneficios, productividad y control","Internet, software, hardware, seguridad y soporte técnico"],
+      "correct": 1,
+      "explanation": "Los 5 retos críticos del trabajo remoto son: (1) Cultura organizacional a distancia; (2) Comunicación y colaboración asíncronas; (3) Liderazgo y confianza en entornos virtuales; (4) Bienestar y prevención del burnout; (5) Equidad e inclusión en entornos híbridos.",
+      "reference": "Sesión 10, diapositivas 14-18",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E07Q07",
+      "text": "¿Cuál es el marco legal peruano que protege el derecho a la desconexión digital?",
+      "options": ["Decreto Legislativo 728 - Ley de Productividad y Competitividad Laboral","Decreto Supremo 004-2022-TR que prohíbe el contacto laboral fuera del horario de trabajo","Ley 30036 - Ley que regula el Teletrabajo","Resolución Ministerial 055-2020-TR sobre trabajo remoto"],
+      "correct": 1,
+      "explanation": "El DS 004-2022-TR (Decreto Supremo 004-2022-TR) reconoce el derecho a la desconexión digital de los trabajadores remotos en Perú. Las empresas deben respetar el horario de trabajo y prohibir contactos laborales fuera de él. Es fundamental para la equidad en el trabajo remoto.",
+      "reference": "Sesión 10, diapositiva 18",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q08",
+      "text": "¿Cuál es el 'peligro más serio' de la cultura en el trabajo remoto según el material?",
+      "options": ["Que los empleados pierdan sus habilidades técnicas","La cultura en remoto no desaparece, pero si no se gestiona activamente, se reemplaza por la cultura de cada individuo, resultando en incoherencia entre equipos","Que los equipos trabajen más horas de las debidas","Que los empleados remotos ganen más que los presenciales"],
+      "correct": 1,
+      "explanation": "El peligro más serio es que la cultura en remoto no desaparece, pero si no se gestiona activamente, se reemplaza por la cultura de cada individuo (su entorno doméstico, valores personales). El resultado es incoherencia entre equipos y pérdida de identidad organizacional.",
+      "reference": "Sesión 10, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q09",
+      "text": "¿Qué diferencia fundamental tiene la comunicación en la oficina versus la comunicación remota?",
+      "options": ["En la oficina se usa email; en remoto se usa solo chat","En la oficina el 80% de la comunicación es informal y espontánea; en remoto casi toda la comunicación debe ser intencional y explícitamente iniciada","En la oficina no hay comunicación formal; en remoto todo es formal","En la oficina la comunicación es más lenta que en remoto"],
+      "correct": 1,
+      "explanation": "En la oficina, el 80% de la comunicación es informal y espontánea (pasillos, almuerzos, conversaciones casuales). En remoto, casi toda la comunicación debe ser intencional y explícitamente iniciada. Este cambio es más profundo de lo que parece y requiere nuevas habilidades.",
+      "reference": "Sesión 10, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q10",
+      "text": "¿Cuál herramienta se recomienda para comunicación ASÍNCRONA de documentación y decisiones en el trabajo remoto?",
+      "options": ["Zoom y Google Meet","Notion / Confluence para documentación, wikis y decisiones registradas","Solo el correo electrónico","WhatsApp y llamadas telefónicas"],
+      "correct": 1,
+      "explanation": "Para comunicación asíncrona de documentación y decisiones registradas, el material recomienda Notion / Confluence (wikis, decisiones, knowledge bases). Para actualizaciones y preguntas: Slack/Teams. Para seguimiento de tareas: Jira/Trello. Para videollamadas síncronas: Zoom/Google Meet.",
+      "reference": "Sesión 10, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q11",
+      "text": "¿Cuál es la diferencia entre liderazgo por actividad y liderazgo por resultados en el contexto remoto?",
+      "options": ["El liderazgo por actividad es más moderno y efectivo","El liderazgo por actividad monitorea horas de conexión y genera burnout; el liderazgo por resultados define OKRs claros, da autonomía y genera alta productividad y retención","No hay diferencia, ambos son igualmente efectivos en remoto","El liderazgo por resultados solo funciona en empresas tecnológicas"],
+      "correct": 1,
+      "explanation": "Liderazgo por actividad: monitorea horas de conexión, exige reportes diarios, genera micromanagement virtual → burnout y rotación alta. Liderazgo por resultados: define OKRs claros, da autonomía sobre el 'cómo', realiza 1:1 semanales → alta productividad, compromiso y retención.",
+      "reference": "Sesión 10, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q12",
+      "text": "¿Cuál es el porcentaje de trabajadores remotos que reporta síntomas de burnout según Microsoft Work Trend Index (2022)?",
+      "options": ["25%","38%","52%","68%"],
+      "correct": 2,
+      "explanation": "El 52% de los trabajadores remotos reportan síntomas de burnout según Microsoft Work Trend Index (2022). La OMS reconoció el burnout como fenómeno ocupacional en 2019 y la pandemia lo convirtió en epidemia.",
+      "reference": "Sesión 10, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q13",
+      "text": "¿Qué porcentaje de trabajadoras remotas con hijos en Perú reportaron haber sido excluidas de decisiones importantes por no estar físicamente presentes?",
+      "options": ["30%","45%","61%","78%"],
+      "correct": 2,
+      "explanation": "Según IPSOS Perú (2022), el 61% de trabajadoras remotas con hijos reportaron haber sido excluidas de decisiones importantes porque 'no estaban en la sala'. Este es el costo invisible del híbrido no gestionado, que afecta desproporcionadamente a mujeres con responsabilidades familiares.",
+      "reference": "Sesión 10, diapositiva 18",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q14",
+      "text": "¿Cuál empresa es el modelo mundial de organización 100% remota mencionada en el contexto del trabajo remoto?",
+      "options": ["Spotify","Apple Inc.","Gitlab (2,000 empleados en 65 países con manual público de cultura de 2,000 páginas)","Amazon Web Services"],
+      "correct": 2,
+      "explanation": "Gitlab es el modelo mundial: 2,000 empleados en 65 países, 100% remota. Su manual público de cultura de 2,000 páginas (handbook.gitlab.com) documenta explícitamente todos sus procesos y normas culturales. Es el ejemplo de que la liquidez no significa caos, sino documentación extrema.",
+      "reference": "Sesión 10, diapositiva 14 y Sesión 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q15",
+      "text": "¿Qué es el 'Zoom fatigue' como factor de burnout en trabajo remoto?",
+      "options": ["El cansancio físico de mirar la pantalla muchas horas","Las videollamadas agotan más que las presenciales porque el cerebro trabaja más para compensar la ausencia de lenguaje corporal natural","El agotamiento por usar muchas aplicaciones digitales simultáneamente","La fatiga causada por las actualizaciones constantes de software"],
+      "correct": 1,
+      "explanation": "El Zoom fatigue es el agotamiento producido por las videollamadas: agotan más que las reuniones presenciales porque el cerebro trabaja más para compensar la ausencia del lenguaje corporal natural (gestos, postura, expresiones completas). Es uno de los factores de burnout en trabajo remoto.",
+      "reference": "Sesión 10, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q16",
+      "text": "¿Cuál es el principio clave sobre el uso de reuniones en el trabajo remoto según Amazon, Gitlab y Basecamp?",
+      "options": ["Hacer la mayor cantidad de reuniones posible para compensar la falta de contacto presencial","'Meeting-last': primero un documento escrito, luego si hace falta una llamada. No toda comunicación necesita una reunión","Las reuniones siempre deben hacerse en video, nunca en audio","Las reuniones remotas deben durar el doble que las presenciales"],
+      "correct": 1,
+      "explanation": "Amazon, Gitlab y Basecamp tienen políticas escritas de 'meeting-last': primero se comparte un documento escrito con la información relevante, y solo si hace falta se programa una llamada. El principio clave es: 'No toda comunicación necesita una reunión.'",
+      "reference": "Sesión 10, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q17",
+      "text": "¿Cuál es el modelo de trabajo de Interbank y BCP para sus equipos administrativos?",
+      "options": ["100% presencial en sus oficinas","100% remoto desde cualquier lugar","Modelo híbrido 3-2 (3 días presencial, 2 días remoto)","Solo presencial los lunes y viernes"],
+      "correct": 2,
+      "explanation": "Interbank, BCP y Rimac adoptaron el modelo híbrido 3-2 para sus equipos administrativos: 3 días en la oficina y 2 días en trabajo remoto. Sus equipos de atención al cliente directa son 100% presenciales por naturaleza del servicio.",
+      "reference": "Sesión 10, diapositiva 12",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E07Q18",
+      "text": "¿Qué porcentaje de empresas peruanas que implementaron trabajo híbrido NO tienen políticas escritas sobre cómo funciona?",
+      "options": ["25%","40%","67%","85%"],
+      "correct": 2,
+      "explanation": "Según IPSOS (2023), el 67% de empresas peruanas que implementaron trabajo híbrido no tienen políticas escritas de cómo funciona. El material señala que 'improvisar no es una política' y que la falta de políticas explícitas genera inequidad y disfuncionalidad.",
+      "reference": "Sesión 10, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E07Q19",
+      "text": "¿Qué empresa es el ejemplo de trabajo 100% presencial justificado en el material de la sesión 10?",
+      "options": ["BCP con sus cajeros bancarios","Gloria S.A. (planta de producción en Huachipa), 100% presencial por naturaleza del proceso industrial","Interbank con todos sus equipos","Rimac Seguros con sus auditores"],
+      "correct": 1,
+      "explanation": "Gloria S.A. (planta de producción en Huachipa) es el ejemplo de trabajo 100% presencial justificado: la naturaleza del proceso industrial de producción de lácteos requiere presencia física total. No se puede producir leche evaporada de forma remota.",
+      "reference": "Sesión 10, diapositiva 12",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E07Q20",
+      "text": "¿El modelo Spotify es una receta universal que todas las empresas deben adoptar?",
+      "options": ["Sí, es el modelo más efectivo para todas las organizaciones digitales","No, el propio Spotify lo ha modificado varias veces y el material advierte que NO es una receta universal","Solo es aplicable a empresas de streaming musical","Es universal pero solo para empresas europeas"],
+      "correct": 1,
+      "explanation": "El material advierte explícitamente: el modelo Spotify NO es una receta universal. El propio Spotify lo ha modificado varias veces. Empresas como BCP, Interbank y Rimac lo adoptaron en sus áreas digitales pero con adaptaciones a su contexto peruano.",
+      "reference": "Sesión 10, diapositiva 7",
+      "difficulty": "intermediate"
+    }
+  ]
+}

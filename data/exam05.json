@@ -1,0 +1,187 @@
+{
+  "id": 5,
+  "title": "Examen 5 - Estructura Matricial y en Red",
+  "session": "Sesiones 8 y 9",
+  "questions": [
+    {
+      "id": "E05Q01",
+      "text": "¿Dónde y cuándo surgió la estructura matricial originalmente?",
+      "options": ["En Silicon Valley en los años 80","En la NASA y la industria aeroespacial en los años 60","En Toyota Japón en los años 70","En McKinsey & Company en los años 90"],
+      "correct": 1,
+      "explanation": "La estructura matricial nació en la NASA y la industria aeroespacial en los años 60. El desafío era combinar la profundidad técnica de especialistas (ingenieros, físicos, químicos) con la coordinación rápida de proyectos complejos con plazos críticos.",
+      "reference": "Sesión 9, diapositiva 16",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E05Q02",
+      "text": "¿Cuántos jefes tiene un empleado en una estructura matricial y qué rol cumple cada uno?",
+      "options": ["Tres jefes: funcional, de proyecto y corporativo","Dos jefes: el jefe funcional (evalúa desempeño técnico y decide salario) y el jefe de proyecto (asigna tareas diarias y fija plazos)","Un solo jefe con doble función","Ningún jefe formal, solo coordinadores"],
+      "correct": 1,
+      "explanation": "En la estructura matricial el empleado tiene dos jefes: (1) Jefe funcional: evalúa desempeño técnico, decide salario y supervisa crecimiento profesional; (2) Jefe de proyecto: asigna tareas diarias, fija plazos de entrega y coordina con otros especialistas del proyecto.",
+      "reference": "Sesión 9, diapositiva 16",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E05Q03",
+      "text": "¿Cuáles son las tres variantes de la estructura matricial según el material?",
+      "options": ["Matricial simple, doble y triple","Matricial funcional, matricial balanceada y matricial de proyecto","Matricial vertical, horizontal y diagonal","Matricial pura, mixta e híbrida"],
+      "correct": 1,
+      "explanation": "Las tres variantes son: (1) Matricial funcional: poder en el jefe funcional; (2) Matricial balanceada: poder equilibrado entre ambos jefes; (3) Matricial de proyecto: poder en el jefe de proyecto. Cada una aplica a contextos diferentes.",
+      "reference": "Sesión 9, diapositiva 17",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E05Q04",
+      "text": "¿Cuándo se recomienda usar la matricial de proyecto?",
+      "options": ["Cuando los proyectos son temporales y de menor prioridad","Cuando el proyecto es crítico, de alta prioridad y con plazos inamovibles","Cuando la empresa tiene cultura funcional fuerte","Cuando se quiere mantener el poder en los jefes funcionales"],
+      "correct": 1,
+      "explanation": "La matricial de proyecto se usa cuando los proyectos son críticos, de alta prioridad y con plazos inamovibles. En esta variante el project manager controla totalmente al equipo. Es típica en construcción, defensa y TI. Ejemplo: Bechtel en grandes proyectos mineros.",
+      "reference": "Sesión 9, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q05",
+      "text": "¿Cuál es el caso peruano de matricial balanceada mencionado en el material?",
+      "options": ["Gloria S.A.","Alicorp S.A.A.","Procter & Gamble Perú (brand manager y gerente de Marketing con igual autoridad)","LATAM Airlines Perú"],
+      "correct": 2,
+      "explanation": "El ejemplo de matricial balanceada es Procter & Gamble Perú: el brand manager de Pampers y la gerente de Marketing tienen igual autoridad sobre el equipo de la marca. Ambos comparten poder, requiriendo alta madurez organizacional y cultura colaborativa.",
+      "reference": "Sesión 9, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q06",
+      "text": "¿Qué empresa peruana de ingeniería es el ejemplo de matricial de proyecto en el material?",
+      "options": ["Alicorp en sus plantas de producción","Bechtel en Perú con proyectos mineros donde el project manager controla totalmente al equipo","BCP en sus squads digitales","Rimac Seguros en gestión de siniestros"],
+      "correct": 1,
+      "explanation": "Bechtel en Perú (ingeniería de grandes proyectos) es el ejemplo de matricial de proyecto: el project manager del proyecto minero controla totalmente al equipo. Los recursos funcionales sirven al proyecto, no al revés.",
+      "reference": "Sesión 9, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q07",
+      "text": "¿Qué tensión resuelve la estructura matricial que las estructuras puras (funcional o divisional) no pueden resolver solas?",
+      "options": ["La tensión entre salarios altos y bajos","La tensión entre la especialización funcional (eficiencia) y la orientación al proyecto o cliente (flexibilidad)","La tensión entre empleados locales e internacionales","La tensión entre la empresa y sus competidores"],
+      "correct": 1,
+      "explanation": "La matricial resuelve la tensión entre especialización funcional (que genera eficiencia técnica) y orientación al proyecto o cliente (que genera flexibilidad y velocidad). Surge cuando ninguna de las dos alternativas puras es suficiente.",
+      "reference": "Sesión 9, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q08",
+      "text": "¿Por qué la estructura matricial requiere 'alta madurez organizacional'?",
+      "options": ["Porque es tecnológicamente compleja de gestionar con software","Porque el empleado con dos jefes debe negociar prioridades constantemente y resolver conflictos de autoridad, lo que requiere comunicación madura","Porque solo funciona en empresas con más de 50 años de antigüedad","Porque requiere que todos los empleados tengan maestría o doctorado"],
+      "correct": 1,
+      "explanation": "La matricial requiere alta madurez organizacional porque el empleado recibe órdenes de dos jefes y debe negociar prioridades constantemente. La empresa que adopta la matricial sin cultura colaborativa y habilidades de negociación crea confusión, política interna y caída de productividad.",
+      "reference": "Sesión 9, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q09",
+      "text": "¿Cuál es la lógica económica fundamental de la organización en red?",
+      "options": ["Maximizar el número de empleados propios para controlar la calidad","Para que poseer lo que puedes contratar: acceder a las mejores capacidades del mundo sin tener que poseerlas","Reducir el número de proveedores a solo uno por categoría","Eliminar completamente los costos variables"],
+      "correct": 1,
+      "explanation": "La lógica económica de la red es radical: '¿Para qué poseer lo que puedes contratar?' Si el mundo tiene empresas que fabrican mejor, distribuyen mejor o desarrollan software mejor, ¿por qué construir esas capacidades internamente? El núcleo se convierte en integrador estratégico.",
+      "reference": "Sesión 9, diapositiva 18",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q10",
+      "text": "En el modelo de organización en red de Rappi Perú, ¿qué son los 'activos estratégicos' de la empresa?",
+      "options": ["Los 10,000+ repartidores y sus motos","Los 5,000+ restaurantes y tiendas aliadas","El algoritmo de matching y la marca","Los servidores y la infraestructura tecnológica propia"],
+      "correct": 2,
+      "explanation": "Según el material, la clave estratégica de Rappi Perú es que no produce ni entrega nada. Sus activos estratégicos son el algoritmo de matching y la marca. Todo lo demás (repartidores, restaurantes, AWS para infraestructura) son parte de la red.",
+      "reference": "Sesión 9, diapositiva 19",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q11",
+      "text": "¿Cuántos empleados tiene el equipo núcleo de Rappi Perú en Lima según el material?",
+      "options": ["Alrededor de 500 empleados","Alrededor de 80 personas en el núcleo","Alrededor de 2,000 empleados directos","Alrededor de 15,000 empleados totales"],
+      "correct": 1,
+      "explanation": "Según el material, el equipo núcleo de Rappi Perú en Lima es de alrededor de 80 personas. La red incluye 10,000+ repartidores independientes y 5,000+ restaurantes y tiendas aliadas, más AWS para infraestructura tecnológica.",
+      "reference": "Sesión 9, diapositiva 19",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E05Q12",
+      "text": "¿Cuál es la ventaja principal de Apple (global) como organización en red?",
+      "options": ["Que tiene las fábricas más modernas del mundo","Que no tiene ninguna fábrica propia; su ventaja es el diseño y el ecosistema iOS, no la manufactura","Que tiene el mayor número de empleados en el sector tecnológico","Que produce todos sus componentes internamente para garantizar calidad"],
+      "correct": 1,
+      "explanation": "Apple es el caso paradigmático de red: no tiene ninguna fábrica propia. Foxconn fabrica el hardware, Qualcomm hace los chips, agencias crean publicidad. La ventaja de Apple es el diseño, el software (iOS) y el ecosistema, no la manufactura.",
+      "reference": "Sesión 9, diapositiva 19",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q13",
+      "text": "¿Cuántos empleados globales tiene Airbnb y cuántos anfitriones tiene en Perú?",
+      "options": ["20,000 empleados globales y 100,000 anfitriones en Perú","6,000 empleados globales y 50,000+ anfitriones en Perú","50,000 empleados globales y 200,000 anfitriones en Perú","1,000 empleados globales y 10,000 anfitriones en Perú"],
+      "correct": 1,
+      "explanation": "Airbnb tiene alrededor de 6,000 empleados globales y más de 50,000 anfitriones en Perú que ponen sus propiedades. Siendo la empresa de hospedaje más grande del mundo, no tiene una sola habitación propia. Solo posee la plataforma tecnológica.",
+      "reference": "Sesión 9, diapositiva 19",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E05Q14",
+      "text": "¿Cuál es la LIMITACIÓN principal de la organización en red?",
+      "options": ["Tiene costos fijos muy altos","Control de calidad débil: depende de que los socios cumplan sus estándares, y vulnerabilidad estratégica si un socio se convierte en competidor","No puede escalar rápidamente","Requiere muchos empleados propios para coordinar"],
+      "correct": 1,
+      "explanation": "La principal limitación de la red es el control débil: la ejecución está en manos de terceros, por lo que calidad y plazos pueden sufrir. Además, existe vulnerabilidad estratégica: el socio puede convertirse en competidor. También hay pérdida del conocimiento operativo al tercerizar demasiado.",
+      "reference": "Sesión 9, diapositiva 20",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q15",
+      "text": "¿Qué pregunta fundamental responde cada tipo de estructura según el resumen integrador del material?",
+      "options": ["La funcional responde '¿Cómo maximizo ventas?', la divisional '¿Cómo reduzco costos?'","La funcional '¿Cómo soy más eficiente?', divisional '¿Cómo sirvo mejor a cada mercado?', matricial '¿Cómo combino eficiencia y flexibilidad?', red '¿Cómo accedo a las mejores capacidades?'","La funcional '¿Cómo innovo?', divisional '¿Cómo crezco?', matricial '¿Cómo compito?', red '¿Cómo sobrevivo?'","Todas responden la misma pregunta: '¿Cómo organizo a mis empleados?'"],
+      "correct": 1,
+      "explanation": "El resumen integrador establece que cada estructura responde una pregunta específica: Funcional = '¿Cómo soy más eficiente?'; Divisional = '¿Cómo sirvo mejor a cada mercado?'; Matricial = '¿Cómo combino eficiencia y flexibilidad?'; En Red = '¿Cómo accedo a las mejores capacidades del mundo?'",
+      "reference": "Sesión 9, diapositiva 20",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q16",
+      "text": "¿Qué afirma el material sobre la elección de la estructura correcta?",
+      "options": ["Siempre existe una estructura perfecta que todas las empresas deberían usar","No existe la estructura perfecta; existe la estructura adecuada para el momento estratégico de cada organización","La estructura funcional es siempre la mejor opción para empresas peruanas","La estructura matricial es la más moderna y por eso la mejor"],
+      "correct": 1,
+      "explanation": "El material es claro: 'No existe la estructura perfecta. Existe la estructura adecuada para el momento estratégico de cada organización.' El arte del diseño organizacional consiste en elegir la estructura cuyas limitaciones la organización puede tolerar mejor dado su contexto.",
+      "reference": "Sesión 9, diapositiva 23",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E05Q17",
+      "text": "En una firma de auditoría peruana, los auditores tienen un jefe de especialidad (tributario, financiero) Y un jefe de cliente. ¿Qué tipo de estructura matricial describe esto?",
+      "options": ["Matricial de proyecto: el cliente controla completamente al equipo","Matricial funcional: el jefe de especialidad decide las asignaciones y tiene mayor autoridad","Matricial balanceada: ambos jefes tienen igual autoridad","No es una estructura matricial sino divisional por cliente"],
+      "correct": 1,
+      "explanation": "Es una matricial funcional porque el jefe de especialidad (tributario, financiero) tiene mayor autoridad y decide las asignaciones. Los gerentes de cliente coordinan pero no pueden mover recursos sin aprobación del jefe funcional. Es la forma más común en empresas con cultura funcional fuerte.",
+      "reference": "Sesión 9, diapositiva 17",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E05Q18",
+      "text": "¿Cuál es la condición ideal de uso de la estructura en red?",
+      "options": ["1 producto, entorno estable, estrategia de costos","Diversificación alta, múltiples mercados con P&L","Proyectos complejos de alta especialización","Entorno dinámico, producto intangible o digital, alta incertidumbre"],
+      "correct": 3,
+      "explanation": "La condición ideal de la estructura en red es: entorno dinámico (donde la flexibilidad es crítica), producto intangible o de base tecnológica, y alta incertidumbre (donde cambiar de proveedor o mercado rápidamente es una ventaja). El riesgo clave es pérdida de control y know-how.",
+      "reference": "Sesión 9, diapositiva 20",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E05Q19",
+      "text": "¿Qué tipo de estructura organizacional usaba el caso Backus según el material de la sesión 9?",
+      "options": ["Funcional pura como Gloria S.A.","En red como Rappi Perú","Una combinación: matricial con múltiples líneas de negocio y coordinación con casa matriz AB InBev","Divisional por región con plantas en distintas ciudades"],
+      "correct": 2,
+      "explanation": "El caso Backus ilustra complejidad real: tiene múltiples líneas de negocio (premium, masiva, no alcohólica) con lógicas distintas, además de la coordinación con la casa matriz belga AB InBev. El material sugiere una estructura matricial/híbrida que combina función y producto.",
+      "reference": "Sesión 9, diapositivas 21-22",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E05Q20",
+      "text": "¿Cuál es la 'escalabilidad' de la organización en red como ventaja?",
+      "options": ["Puede crecer contratando más empleados propios rápidamente","Puede crecer sin contratar ni construir infraestructura propia, simplemente sumando más socios y proveedores a la red","Puede expandirse a nuevos países sin necesidad de socios locales","Puede reducir precios más rápido que la competencia"],
+      "correct": 1,
+      "explanation": "La escalabilidad de la red es su gran ventaja: puede crecer rápidamente sin contratar empleados propios ni construir infraestructura. Rappi creció de 80 a miles de operaciones solo sumando más repartidores y restaurantes a su red, sin aumentar su planilla propia significativamente.",
+      "reference": "Sesión 9, diapositiva 20",
+      "difficulty": "intermediate"
+    }
+  ]
+}

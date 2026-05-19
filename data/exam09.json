@@ -1,0 +1,187 @@
+{
+  "id": 9,
+  "title": "Examen 9 - Organizaciones Líquidas y Gig Economy",
+  "session": "Sesión 11",
+  "questions": [
+    {
+      "id": "E09Q01",
+      "text": "¿Quién desarrolló el concepto de 'modernidad líquida' que inspira el concepto de organización líquida?",
+      "options": ["Richard Daft","Henry Mintzberg","Zygmunt Bauman (sociólogo polaco-británico, obra 'Modernidad Líquida' 2000)","Jay Galbraith"],
+      "correct": 2,
+      "explanation": "Zygmunt Bauman (1925-2017), sociólogo polaco-británico, desarrolló el concepto de 'Modernidad Líquida' en su obra del año 2000. Propuso que la sociedad contemporánea disolvió las estructuras 'sólidas' del siglo XX y emergió una nueva realidad 'líquida' donde todo fluye y cambia constantemente.",
+      "reference": "Sesión 11, diapositiva 10",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E09Q02",
+      "text": "¿Cuál es la diferencia entre una organización 'sólida' (siglo XX) y una 'líquida' (siglo XXI) en cuanto al empleo?",
+      "options": ["En la sólida los empleados ganan más; en la líquida ganan menos","En la sólida el empleo es permanente de por vida; en la líquida es temporal por proyecto","En la sólida hay más empleados; en la líquida hay menos","En la sólida se trabaja más horas; en la líquida menos horas"],
+      "correct": 1,
+      "explanation": "Según el cuadro comparativo del material: en la organización sólida (siglo XX) el empleo es permanente, de por vida. En la organización líquida (siglo XXI) el empleo es temporal, por proyecto. Esto cambia radicalmente la relación entre empleado y organización.",
+      "reference": "Sesión 11, diapositiva 10",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E09Q03",
+      "text": "¿Cuáles son las 6 características de una organización líquida según el material?",
+      "options": ["Pequeña, remota, digital, ágil, innovadora y rentable","Roles porosos y renegociables, equipos temporales de alta intensidad, liderazgo distribuido y contextual, estructura como servicio, aprendizaje continuo como competencia core, y fronteras organizacionales porosas","Sin jerarquía, sin reglas, sin horarios, sin oficina, sin contratos y sin jefe","Solo freelancers, solo proyectos, solo tecnología, solo innovación, solo digital y solo remoto"],
+      "correct": 1,
+      "explanation": "Las 6 características de la organización líquida son: (1) Roles porosos y renegociables; (2) Equipos temporales de alta intensidad; (3) Liderazgo distribuido y contextual; (4) Estructura como servicio; (5) Aprendizaje continuo como competencia core; (6) Fronteras organizacionales porosas.",
+      "reference": "Sesión 11, diapositiva 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E09Q04",
+      "text": "¿Qué significa que el 'liderazgo es distribuido y contextual' en una organización líquida?",
+      "options": ["Que todos los empleados tienen el mismo salario","El liderazgo no es un puesto sino una función que puede ejercer cualquier persona con la competencia adecuada en ese momento; el líder de un proyecto puede ser subordinado jerárquico de quien coordina el siguiente","Que el CEO lidera todos los proyectos simultáneamente","Que el liderazgo se distribuye geográficamente por regiones"],
+      "correct": 1,
+      "explanation": "En la organización líquida, el liderazgo no es un puesto fijo sino una función contextual: la ejerce quien tiene la competencia adecuada para ese momento específico. La misma persona puede liderar un proyecto y ser contribuidora individual en otro, independientemente de su posición jerárquica formal.",
+      "reference": "Sesión 11, diapositiva 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q05",
+      "text": "¿Cuál empresa es 'la más líquida del mundo' según el material, con 4,000 microempresas autónomas?",
+      "options": ["Apple Inc.","Amazon","Haier (China), con 10B de dólares en ventas, reorganizada en 4,000 microempresas autónomas llamadas 'rendanheyi'","Spotify"],
+      "correct": 2,
+      "explanation": "Haier (China), el mayor fabricante de electrodomésticos del mundo con 10B de dólares en ventas, es el caso de máxima liquidez: se reorganizó en 4,000 microempresas autónomas llamadas 'rendanheyi'. Cada una define su modelo de negocio, contrata a quien necesita y decide su estrategia. Sin gerentes medios.",
+      "reference": "Sesión 11, diapositiva 12",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E09Q06",
+      "text": "¿Cuál es la 'lección' del caso Haier para el diseño organizacional?",
+      "options": ["Que solo las empresas chinas pueden ser líquidas","La liquidez es posible a escala masiva si se tiene la plataforma tecnológica y la cultura correctas","Que las microempresas autónomas siempre son más rentables","Que eliminar gerentes medios siempre mejora el desempeño"],
+      "correct": 1,
+      "explanation": "La lección del caso Haier es que la liquidez es posible a escala masiva (10B USD, 4,000 microempresas) si se tiene la plataforma tecnológica adecuada y la cultura organizacional correcta. No es solo para startups pequeñas.",
+      "reference": "Sesión 11, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q07",
+      "text": "¿Cómo opera Yape (BCP) como ejemplo de 'liquidez parcial' en el contexto peruano?",
+      "options": ["Yape es completamente independiente de BCP","Yape opera como una organización líquida dentro de un banco tradicional sólido: squads que se forman y disuelven, roles fluidos, decisiones en el equipo sin escalar al banco","Yape usa la misma estructura rígida que el resto del BCP","Yape solo usa freelancers externos sin empleados propios"],
+      "correct": 1,
+      "explanation": "Yape ilustra la 'liquidez parcial': opera como organización líquida (squads que se forman y disuelven, roles fluidos, decisiones en el equipo) dentro de un banco tradicional sólido (BCP). La lección: es posible crear 'bolsas de liquidez' dentro de organizaciones sólidas. No es todo o nada.",
+      "reference": "Sesión 11, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q08",
+      "text": "¿Cuál es el principal RIESGO de la organización líquida relacionado con la identidad?",
+      "options": ["Que los empleados no recuerden el nombre de la empresa","Sin roles claros y permanentes, algunos colaboradores experimentan incertidumbre sobre su lugar en la organización, su carrera y su valor, generando ansiedad que reduce productividad","Que la empresa pierda su marca comercial","Que los clientes no sepan con quién hablar"],
+      "correct": 1,
+      "explanation": "El riesgo de identidad difusa: sin roles claros y permanentes, algunos colaboradores experimentan incertidumbre sobre su lugar en la organización, su carrera y su valor. Esto genera ansiedad que reduce la productividad y el compromiso. La mitigación: definir identidades profesionales sólidas.",
+      "reference": "Sesión 11, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q09",
+      "text": "¿Cómo se puede perder el 'conocimiento institucional' en una organización líquida?",
+      "options": ["Cuando los empleados se van a trabajar a la competencia","Si los equipos se forman y disuelven rápidamente sin documentación sistemática, el conocimiento crítico se pierde con las personas y los proyectos futuros repiten errores del pasado","Cuando la empresa actualiza sus sistemas tecnológicos","Cuando el CEO cambia de estrategia"],
+      "correct": 1,
+      "explanation": "El riesgo de pérdida de conocimiento institucional: si los equipos temporales no documentan sistemáticamente sus aprendizajes, el conocimiento se pierde cuando las personas se van. La mitigación: sistemas rigurosos de documentación (wikis, post-mortems, knowledge bases). Lo que no está escrito no existe.",
+      "reference": "Sesión 11, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q10",
+      "text": "¿Por qué la organización líquida NO es aplicable a todos los contextos?",
+      "options": ["Porque es muy cara de implementar","La liquidez requiere trabajo de conocimiento, alta autonomía y colaboradores maduros; una fábrica, hospital de urgencias o entidad reguladora no puede operar con roles fluidos porque la rigidez salva vidas","Porque solo funciona en empresas con más de 1,000 empleados","Porque requiere tecnología que solo está disponible en países desarrollados"],
+      "correct": 1,
+      "explanation": "La organización líquida tiene límites reales: requiere trabajo de conocimiento, alta autonomía y colaboradores maduros. Contextos donde la rigidez es necesaria (fábricas, hospitales de urgencias, entidades reguladoras) no pueden operar con roles fluidos porque afectaría la seguridad y la calidad. La hibridación es la respuesta más honesta.",
+      "reference": "Sesión 11, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q11",
+      "text": "¿De dónde viene el término 'gig' en 'gig economy'?",
+      "options": ["De las siglas en inglés Global Independent Gigs","Del mundo del jazz: los músicos no tenían contratos fijos sino 'gigs' (actuaciones puntuales contratadas para una noche)","De la palabra 'gigabyte' relacionada con la economía digital","Del nombre de un economista llamado Gig"],
+      "correct": 1,
+      "explanation": "El término 'gig' viene del mundo del jazz: los músicos no tenían contratos fijos sino 'gigs', actuaciones puntuales contratadas para una noche. La gig economy aplica esa lógica al mercado laboral: trabajadores que no buscan empleadores sino proyectos puntuales.",
+      "reference": "Sesión 11, diapositiva 15",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E09Q12",
+      "text": "¿Qué porcentaje de la fuerza laboral de Estados Unidos participa en alguna forma de trabajo gig según Gallup (2023)?",
+      "options": ["15%","25%","36%","50%"],
+      "correct": 2,
+      "explanation": "Según Gallup (2023), el 36% de la fuerza laboral de Estados Unidos participa en alguna forma de trabajo gig. En Perú, el INEI estima que el 28% de los trabajadores de Lima realiza algún tipo de trabajo por cuenta propia a través de plataformas digitales.",
+      "reference": "Sesión 11, diapositiva 15",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E09Q13",
+      "text": "¿Cuál es la diferencia entre plataformas de servicios locales y plataformas de trabajo de conocimiento en la gig economy?",
+      "options": ["Solo difieren en el tamaño del mercado","Las de servicios locales (Rappi, Uber, Glovo) conectan proveedores y consumidores de servicios físicos; las de trabajo de conocimiento (Upwork, Freelancer, Toptal) conectan profesionales especializados con proyectos globales","Las de servicios locales son más rentables","Solo las de conocimiento están reguladas"],
+      "correct": 1,
+      "explanation": "Existen dos tipos de plataformas gig: (1) Servicios locales (Rappi, Uber, Glovo): conectan proveedores y consumidores de servicios físicos (delivery, transporte); (2) Trabajo de conocimiento (Upwork, Freelancer, Toptal): conectan profesionales especializados con proyectos globales de cualquier industria.",
+      "reference": "Sesión 11, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q14",
+      "text": "En el modelo de gestión de talento líquido, ¿cómo se retiene a los colaboradores (vs. el modelo sólido tradicional)?",
+      "options": ["Con salarios más altos que el mercado","Con salario fijo + beneficios estándar + estabilidad (modelo sólido) vs. propósito + autonomía + maestría + proyectos interesantes + flexibilidad total + participación en resultados (modelo líquido)","Solo con horarios más flexibles","Con más días de vacaciones anuales"],
+      "correct": 1,
+      "explanation": "El modelo sólido retiene con: salario fijo + beneficios estándar + estabilidad como principal incentivo. El modelo líquido retiene con: propósito + autonomía + maestría (Pink, 2009) + proyectos interesantes + flexibilidad total + participación en resultados. La motivación intrínseca sobre la extrínseca.",
+      "reference": "Sesión 11, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q15",
+      "text": "¿Cuáles son las barreras ESPECÍFICAS del contexto peruano para implementar modelos líquidos?",
+      "options": ["Falta de dinero, escasez de empleados y leyes restrictivas","Cultura de control y presencia (68% de gerentes asocia productividad con horas visibles), informalidad laboral (72% de PEA), brecha de habilidades digitales (solo 32% tiene competencias avanzadas) y desconfianza institucional","Solo la falta de tecnología avanzada","Solo la falta de capacitación en metodologías ágiles"],
+      "correct": 1,
+      "explanation": "Las barreras peruanas específicas son: (1) Cultura de control: 68% de gerentes asocia productividad con horas visibles; (2) Informalidad laboral: 72% de PEA; (3) Brecha digital: solo 32% tiene competencias digitales avanzadas; (4) Desconfianza institucional que dificulta la confianza necesaria para modelos líquidos.",
+      "reference": "Sesión 11, diapositiva 17",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E09Q16",
+      "text": "¿Cuál es una OPORTUNIDAD específica del contexto peruano para implementar modelos líquidos?",
+      "options": ["Que Perú tiene el mayor PIB de América Latina","Perú tiene una de las tasas de emprendimiento más altas de LATAM y las PYMEs (96% de empresas) son naturalmente líquidas por necesidad","Que los salarios en Perú son más bajos que en otros países","Que Perú no tiene regulación laboral que limite la flexibilidad"],
+      "correct": 1,
+      "explanation": "Las oportunidades peruanas para modelos líquidos incluyen: alta tasa de emprendimiento (GEM, 2022), las PYMEs (96% de empresas) son naturalmente líquidas por necesidad, el sector tecnológico crece 15% anual, y el 72% de jóvenes 18-25 tiene smartphone con internet.",
+      "reference": "Sesión 11, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q17",
+      "text": "En el modelo de evaluación de desempeño líquido, ¿cómo difiere de la evaluación tradicional?",
+      "options": ["No hay diferencia, ambos usan evaluación anual","El modelo sólido usa evaluación anual donde el jefe califica al subordinado; el modelo líquido usa OKRs trimestrales, feedback continuo en tiempo real y evaluación de 360 grados donde el equipo evalúa tanto como el jefe","El modelo líquido solo evalúa una vez cada 5 años","El modelo líquido no tiene evaluación formal"],
+      "correct": 1,
+      "explanation": "Diferencias en evaluación: Modelo sólido: evaluación anual con formulario donde el jefe califica al subordinado. Modelo líquido: OKRs trimestrales + feedback continuo en tiempo real + evaluación de 360 grados donde el equipo evalúa tanto como el jefe. El foco cambia de comportamientos a resultados y aprendizaje.",
+      "reference": "Sesión 11, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q18",
+      "text": "¿Qué porcentaje de la PEA de Lima trabaja en trabajo gig o plataforma según INEI + IPSOS (2023)?",
+      "options": ["5%","12%","18%","30%"],
+      "correct": 2,
+      "explanation": "Según INEI + IPSOS (2023), el 18% de la fuerza laboral de Lima trabaja en trabajo gig o plataforma digital. El 38% son empleados formales fijos, el 24% son independientes sin plataforma y el 20% son empleados informales tradicionales.",
+      "reference": "Sesión 11, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E09Q19",
+      "text": "¿Qué es el 'rendanheyi' en el modelo de Haier?",
+      "options": ["El nombre del CEO fundador de Haier","Las 4,000 microempresas autónomas en que se reorganizó Haier: cada una define su modelo de negocio, contrata a quien necesita y decide su estrategia","El nombre del sistema tecnológico de gestión de Haier","El programa de innovación interna de Haier"],
+      "correct": 1,
+      "explanation": "'Rendanheyi' es el nombre del modelo organizacional de Haier: las 4,000 microempresas autónomas en que se reorganizó la empresa. Cada rendanheyi define su propio modelo de negocio, contrata a quien necesita (incluyendo personas externas) y decide su estrategia. Sin gerentes medios.",
+      "reference": "Sesión 11, diapositiva 12",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E09Q20",
+      "text": "¿Cuál es la lección del caso Gitlab (2,000 empleados, 0 oficinas) para las organizaciones líquidas?",
+      "options": ["Que la liquidez requiere muy pocos empleados","La liquidez no significa caos; requiere documentación extrema (manual público de 2,000 páginas en handbook.gitlab.com), confianza y madurez organizacional alta","Que solo las empresas de software pueden ser completamente remotas","Que las empresas sin oficinas siempre son más rentables"],
+      "correct": 1,
+      "explanation": "La lección de Gitlab: la liquidez no significa caos. Requiere documentación extrema (manual público de 2,000 páginas), confianza entre todos los niveles y madurez organizacional alta. Sus 2,000 empleados en 65 países operan con total transparencia documental.",
+      "reference": "Sesión 11, diapositiva 12",
+      "difficulty": "intermediate"
+    }
+  ]
+}

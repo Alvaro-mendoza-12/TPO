@@ -1,0 +1,187 @@
+{
+  "id": 2,
+  "title": "Examen 2 - Mecanismos de Coordinación de Mintzberg",
+  "session": "Sesión 8",
+  "questions": [
+    {
+      "id": "E02Q01",
+      "text": "¿Quién identificó los cinco mecanismos fundamentales de coordinación organizacional?",
+      "options": ["Alfred Chandler (1962)","Henry Mintzberg (1979)","Lawrence & Lorsch (1967)","Joan Woodward (1965)"],
+      "correct": 1,
+      "explanation": "Henry Mintzberg identificó los cinco mecanismos en su obra 'La Estructuración de las Organizaciones' (1979). Su frase clave: 'La coordinación es el problema central de cualquier diseño organizacional.'",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E02Q02",
+      "text": "¿En qué consiste el mecanismo de 'ajuste mutuo'?",
+      "options": ["Un jefe coordina el trabajo de sus subordinados dando instrucciones","Las personas coordinan su trabajo mediante la comunicación informal directa","El trabajo se coordina mediante procedimientos estandarizados escritos","La coordinación ocurre por la formación común previa de los especialistas"],
+      "correct": 1,
+      "explanation": "El ajuste mutuo consiste en que las personas coordinan su trabajo mediante la comunicación informal directa, sin supervisión formal. Funciona en organizaciones pequeñas o equipos altamente autónomos. Ejemplo: startup de 5 programadores sin jefe formal.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E02Q03",
+      "text": "¿Cuál es el ejemplo típico de normalización de procesos según Mintzberg?",
+      "options": ["Una startup tecnológica con 5 programadores","Un hospital donde médicos y enfermeras se coordinan por su formación","McDonald's, SUNAT y el Banco de la Nación","Un equipo de consultores de McKinsey en un proyecto"],
+      "correct": 2,
+      "explanation": "McDonald's, SUNAT y el Banco de la Nación son ejemplos de normalización de procesos: el trabajo se coordina mediante procedimientos estandarizados escritos (manuales, protocolos). Son operaciones masivas con procesos repetitivos y estandarizados.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E02Q04",
+      "text": "¿Cómo se coordinan un médico y una enfermera en un hospital sin necesidad de un manual, según Mintzberg?",
+      "options": ["Mediante supervisión directa del director médico","A través de la normalización de habilidades: su formación común previa","Con procedimientos escritos detallados paso a paso","Mediante ajuste mutuo informal en cada turno"],
+      "correct": 1,
+      "explanation": "En un hospital, la normalización de habilidades permite que médicos y enfermeras se coordinen sin manual porque comparten conocimiento profesional adquirido en su formación. La coordinación surge de la experticia común, no de reglas escritas.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E02Q05",
+      "text": "¿En qué tipo de organizaciones predomina la supervisión directa como mecanismo de coordinación?",
+      "options": ["Startups de tecnología con 5 personas","Organizaciones de mediano tamaño con pocas cualificaciones especializadas","Grandes corporaciones multinacionales","Hospitales y universidades con alta especialización"],
+      "correct": 1,
+      "explanation": "La supervisión directa predomina en organizaciones de mediano tamaño con pocas cualificaciones especializadas. Un jefe coordina el trabajo de sus subordinados dando instrucciones y controlando resultados.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E02Q06",
+      "text": "¿Qué es la 'normalización de resultados' como mecanismo de coordinación?",
+      "options": ["Estandarizar los procedimientos de trabajo paso a paso","Estandarizar los outputs esperados (metas, especificaciones) dejando libertad sobre cómo alcanzarlos","Supervisar directamente el trabajo de cada empleado","Seleccionar personas con la misma formación profesional"],
+      "correct": 1,
+      "explanation": "La normalización de resultados estandariza los outputs esperados (metas, especificaciones), dejando libertad sobre cómo alcanzarlos. Es común en estructuras divisionales donde los gerentes de unidad tienen objetivos de rentabilidad (P&L).",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E02Q07",
+      "text": "¿Por qué la especialización sin coordinación es peligrosa según Mintzberg?",
+      "options": ["Porque reduce la productividad individual","Porque crea silos que destruyen más valor del que generan","Porque aumenta los costos de producción","Porque dificulta el reclutamiento de personal"],
+      "correct": 1,
+      "explanation": "Mintzberg señala: 'Sin ella, la especialización crea silos que destruyen más valor del que generan.' Cuando los departamentos se especializan sin coordinación, cada uno optimiza su propio trabajo perdiendo de vista el objetivo común.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E02Q08",
+      "text": "¿Cuántos mecanismos de coordinación identificó Mintzberg en su obra de 1979?",
+      "options": ["Tres","Cuatro","Cinco","Siete"],
+      "correct": 2,
+      "explanation": "Mintzberg identificó exactamente cinco mecanismos: (1) Ajuste mutuo, (2) Supervisión directa, (3) Normalización de procesos, (4) Normalización de resultados, y (5) Normalización de habilidades.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E02Q09",
+      "text": "¿Qué mecanismo de coordinación usaría AB InBev para coordinar a Backus con sus otras subsidiarias globales?",
+      "options": ["Ajuste mutuo informal","Supervisión directa diaria","Normalización de resultados con objetivos de rentabilidad (P&L)","Normalización de habilidades mediante formación común"],
+      "correct": 2,
+      "explanation": "AB InBev coordina a sus subsidiarias (incluyendo Backus Perú) mediante normalización de resultados: cada subsidiaria tiene objetivos de rentabilidad (P&L) claros y autonomía para alcanzarlos. Es el mecanismo típico de estructuras divisionales globales.",
+      "reference": "Sesión 8 y Sesión 9 - Caso Backus",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E02Q10",
+      "text": "¿En qué se diferencia la normalización de procesos de la normalización de habilidades?",
+      "options": ["La de procesos es más cara que la de habilidades","La de procesos usa manuales escritos; la de habilidades usa la formación previa común de los especialistas","La de procesos es para grandes empresas y la de habilidades para pequeñas","La de procesos es más moderna que la de habilidades"],
+      "correct": 1,
+      "explanation": "La normalización de procesos coordina mediante procedimientos estandarizados escritos (manuales, protocolos). La normalización de habilidades coordina a través de la formación común previa: los especialistas saben qué hacer porque fueron formados igual, sin necesitar manuales.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E02Q11",
+      "text": "¿En qué año publicó Mintzberg su obra 'La Estructuración de las Organizaciones'?",
+      "options": ["1962","1967","1979","1990"],
+      "correct": 2,
+      "explanation": "Henry Mintzberg publicó 'La Estructuración de las Organizaciones' en 1979, obra en la que identificó los cinco mecanismos de coordinación y las cinco partes básicas de la organización.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E02Q12",
+      "text": "¿Cuál mecanismo de coordinación es más adecuado para un equipo de squads ágiles en Yape (BCP)?",
+      "options": ["Supervisión directa del gerente general","Normalización de procesos con manuales detallados","Ajuste mutuo mediante comunicación informal y continua dentro del squad","Normalización de habilidades por formación bancaria común"],
+      "correct": 2,
+      "explanation": "Los squads ágiles como los de Yape operan principalmente con ajuste mutuo: comunicación informal directa y continua dentro del equipo. Esto les permite adaptarse rápidamente sin esperar instrucciones del jefe o seguir manuales rígidos.",
+      "reference": "Sesión 8 y Sesión 10 - BCP Yape",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E02Q13",
+      "text": "¿Cuál es la frase central de Mintzberg sobre el problema de la coordinación?",
+      "options": ["'La coordinación es el arte de gestionar personas'","'La coordinación es el problema central de cualquier diseño organizacional'","'Sin coordinación no hay estrategia posible'","'La coordinación sigue a la cultura organizacional'"],
+      "correct": 1,
+      "explanation": "La frase exacta de Mintzberg es: 'La coordinación es el problema central de cualquier diseño organizacional. Sin ella, la especialización crea silos que destruyen más valor del que generan.' Esta cita proviene de 'La Estructuración de las Organizaciones' (1979).",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E02Q14",
+      "text": "Un consultor senior de una firma como McKinsey, al trabajar en varios proyectos simultáneos con colegas de distintas especialidades, ¿qué mecanismo de coordinación usa principalmente?",
+      "options": ["Normalización de procesos con manuales internos","Supervisión directa del socio de la firma","Ajuste mutuo con sus pares del proyecto","Normalización de resultados con métricas de entrega"],
+      "correct": 0,
+      "explanation": "Las firmas de auditoría y consultoría usan principalmente normalización de habilidades (todos los consultores tienen formación similar) combinada con normalización de resultados (entregables y plazos). El ajuste mutuo también ocurre, pero la coordinación base es por habilidades comunes.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E02Q15",
+      "text": "¿Por qué el mecanismo de ajuste mutuo puede fallar en organizaciones grandes?",
+      "options": ["Porque es demasiado costoso de implementar","Porque a mayor tamaño, la comunicación informal directa entre todos los miembros se vuelve imposible","Porque requiere tecnología avanzada que no siempre está disponible","Porque los trabajadores no confían entre sí en organizaciones grandes"],
+      "correct": 1,
+      "explanation": "El ajuste mutuo funciona en organizaciones pequeñas o equipos autónomos porque la comunicación informal directa es factible. En organizaciones grandes con cientos o miles de empleados, coordinar mediante conversación informal directa se vuelve operativamente imposible.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E02Q16",
+      "text": "¿Qué mecanismo de coordinación usa SUNAT para gestionar el trabajo de sus miles de funcionarios a nivel nacional?",
+      "options": ["Ajuste mutuo entre funcionarios","Supervisión directa de cada jefe de oficina","Normalización de procesos con reglamentos y procedimientos estandarizados","Normalización de habilidades por formación tributaria común"],
+      "correct": 2,
+      "explanation": "SUNAT es citado como ejemplo explícito de normalización de procesos en el material. Como entidad pública con miles de empleados y operaciones masivas estandarizadas (cobranza, fiscalización, atención), coordina mediante reglamentos y procedimientos escritos uniformes.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E02Q17",
+      "text": "La normalización de resultados es el mecanismo más adecuado cuando:",
+      "options": ["El trabajo es altamente rutinario y repetitivo","Los empleados son poco calificados y necesitan supervisión constante","Se quiere dar autonomía sobre el 'cómo' pero control sobre el 'qué' (outputs esperados)","La organización tiene solo 5 a 10 personas"],
+      "correct": 2,
+      "explanation": "La normalización de resultados es ideal cuando se quiere descentralizar la decisión sobre cómo ejecutar el trabajo, pero manteniendo control sobre los outputs esperados (metas, especificaciones de calidad, indicadores). Permite autonomía con accountability.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E02Q18",
+      "text": "¿En qué tipo de estructura organizacional predomina la normalización de resultados como mecanismo de coordinación?",
+      "options": ["Estructura funcional con departamentos especializados","Estructura divisional con gerentes de unidad que tienen P&L propio","Estructura en red con socios externos","Organización startup de pocos empleados"],
+      "correct": 1,
+      "explanation": "La normalización de resultados es el mecanismo característico de las estructuras divisionales, donde los gerentes de cada división tienen objetivos de rentabilidad (P&L: profit and loss) propios y autonomía para alcanzarlos con sus propios métodos.",
+      "reference": "Sesión 8, diapositiva 6 y 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E02Q19",
+      "text": "¿Cuál de los cinco mecanismos de Mintzberg es el más sofisticado y requiere mayor madurez organizacional?",
+      "options": ["Supervisión directa","Normalización de procesos","Ajuste mutuo en equipos altamente autónomos","Normalización de habilidades en profesiones complejas"],
+      "correct": 2,
+      "explanation": "El ajuste mutuo en equipos de alta autonomía (como squads ágiles) es el más sofisticado porque requiere madurez organizacional, confianza entre pares, comunicación efectiva y capacidad de autorregulación sin jefe formal. Es el mecanismo de organizaciones más avanzadas.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E02Q20",
+      "text": "¿Qué relación existe entre el mecanismo de coordinación elegido y el tipo de estructura organizacional?",
+      "options": ["No existe relación: cualquier mecanismo funciona en cualquier estructura","Cada estructura tiende a usar mecanismos predominantes: funcional usa normalización de procesos, divisional usa normalización de resultados, ágil usa ajuste mutuo","Solo la estructura matricial puede combinar mecanismos de coordinación","El mecanismo de coordinación lo elige siempre el empleado individualmente"],
+      "correct": 1,
+      "explanation": "Existe una relación directa: la estructura funcional usa principalmente normalización de procesos; la divisional usa normalización de resultados (P&L); la matricial combina supervisión directa con normalización de resultados; la ágil/red usa ajuste mutuo. La estructura y el mecanismo deben ser coherentes.",
+      "reference": "Sesión 8, diapositivas 6 y 12",
+      "difficulty": "hard"
+    }
+  ]
+}

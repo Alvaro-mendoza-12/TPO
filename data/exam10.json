@@ -1,0 +1,187 @@
+{
+  "id": 10,
+  "title": "Examen 10 - Cultura de Innovación y Aprendizaje Organizacional",
+  "session": "Sesión 12",
+  "questions": [
+    {
+      "id": "E10Q01",
+      "text": "¿Cuál es la definición de Cultura de Innovación según el material de la sesión 12?",
+      "options": ["El departamento de I+D de una empresa","El conjunto de valores, creencias, normas y prácticas compartidas que fomentan y recompensan la generación, experimentación e implementación de nuevas ideas que crean valor","El proceso de lanzar nuevos productos al mercado","El presupuesto destinado a investigación y desarrollo"],
+      "correct": 1,
+      "explanation": "La Cultura de Innovación es el conjunto de valores, creencias, normas y prácticas compartidas que fomentan y recompensan la generación, experimentación e implementación de nuevas ideas que crean valor. No es solo un departamento ni un presupuesto.",
+      "reference": "Sesión 12, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E10Q02",
+      "text": "¿Cuál es la fórmula de innovación presentada en la sesión 12?",
+      "options": ["Innovación = Tecnología + Dinero","Innovación = Creatividad × Ejecución × Valor","Innovación = Ideas + Recursos","Innovación = Investigación ÷ Tiempo"],
+      "correct": 1,
+      "explanation": "La fórmula de innovación es: INNOVACIÓN = CREATIVIDAD × EJECUCIÓN × VALOR. Creatividad = generar ideas nuevas; Ejecución = implementar las ideas; Valor = crear impacto real (en clientes, negocio o sociedad). Los tres elementos son multiplicativos: si cualquiera es cero, la innovación es cero.",
+      "reference": "Sesión 12, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E10Q03",
+      "text": "¿Cuáles son los 4 tipos de innovación según el material de la sesión 12?",
+      "options": ["Pequeña, mediana, grande y disruptiva","Incremental, Disruptiva, Radical y Arquitectónica","Interna, Externa, Abierta y Cerrada","Tecnológica, Comercial, Social y Organizacional"],
+      "correct": 1,
+      "explanation": "Los 4 tipos de innovación son: (1) Incremental: mejoras continuas a lo existente (iPhone 14→15); (2) Disruptiva: cambia fundamentalmente el mercado (Netflix vs Blockbuster); (3) Radical: crea categorías completamente nuevas (iPhone en 2007); (4) Arquitectónica: reconfigura componentes existentes (Uber = tech + transporte).",
+      "reference": "Sesión 12, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E10Q04",
+      "text": "¿Qué tipo de innovación representa Netflix respecto a Blockbuster?",
+      "options": ["Incremental","Arquitectónica","Disruptiva: cambió fundamentalmente el mercado de entretenimiento en video","Radical"],
+      "correct": 2,
+      "explanation": "Netflix representa innovación disruptiva: cambió fundamentalmente el mercado de entretenimiento en video, desplazando a Blockbuster y al modelo de alquiler físico. La innovación disruptiva no solo mejora lo existente sino que transforma radicalmente las reglas del mercado.",
+      "reference": "Sesión 12, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E10Q05",
+      "text": "¿Qué tipo de innovación representa la creación del iPhone en 2007?",
+      "options": ["Incremental: mejoró los teléfonos móviles existentes","Disruptiva: desplazó a Nokia y Motorola","Radical: creó la categoría de smartphone completamente nueva","Arquitectónica: recombinó tecnologías existentes"],
+      "correct": 2,
+      "explanation": "El iPhone en 2007 representa innovación radical: creó la categoría de smartphone completamente nueva. Aunque combinó elementos existentes (teléfono + internet + cámara), lo hizo de manera que creó una categoría que antes no existía como concepto unificado.",
+      "reference": "Sesión 12, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q06",
+      "text": "¿Cuántas barreras a la innovación identifica el material de la sesión 12?",
+      "options": ["3 barreras","5 barreras","7 barreras","10 barreras"],
+      "correct": 2,
+      "explanation": "El material identifica 7 barreras a la innovación: (1) Miedo al fracaso (castigo por errores); (2) Burocracia excesiva; (3) Silos organizacionales; (4) Enfoque de corto plazo; (5) Liderazgo que no modela; (6) Cultura de conformidad; (7) Falta de recursos.",
+      "reference": "Sesión 12, diapositiva 7",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E10Q07",
+      "text": "¿Qué significa el síndrome 'Not invented here' como barrera a la innovación?",
+      "options": ["Que la empresa no tiene oficinas en el lugar correcto","La resistencia a adoptar ideas que vienen de fuera de la propia área o empresa: 'si no lo inventamos nosotros, no es válido'. Es una manifestación de los silos organizacionales","Que la empresa no tiene presencia internacional","Que los empleados no viajan a conferencias de innovación"],
+      "correct": 1,
+      "explanation": "El síndrome 'Not invented here' es la resistencia a adoptar ideas que vienen de fuera del propio grupo, área o empresa. Es una manifestación de los silos organizacionales: si no fue inventado internamente, no se valora ni adopta. Es una barrera cultural frecuente en organizaciones conservadoras.",
+      "reference": "Sesión 12, diapositiva 7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q08",
+      "text": "¿Cuál es la definición de Aprendizaje Organizacional según el material?",
+      "options": ["El proceso de capacitar empleados en nuevas habilidades","Proceso mediante el cual una organización adquiere, crea, transfiere y retiene conocimiento, modificando su comportamiento en base a ese aprendizaje","Los cursos de formación que ofrece la empresa a sus empleados","El departamento de Recursos Humanos que gestiona la capacitación"],
+      "correct": 1,
+      "explanation": "El Aprendizaje Organizacional es el proceso mediante el cual una organización adquiere, crea, transfiere y retiene conocimiento, modificando su comportamiento en base a ese aprendizaje. La diferencia clave con el aprendizaje individual: el conocimiento se institucionaliza y no se pierde cuando la persona se va.",
+      "reference": "Sesión 12, diapositiva 8",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E10Q09",
+      "text": "¿Cuál es la diferencia clave entre aprendizaje individual y aprendizaje organizacional?",
+      "options": ["El individual es más rápido que el organizacional","En el individual, la persona aprende; en el organizacional, el conocimiento se institucionaliza (no se pierde si la persona se va)","El organizacional solo ocurre en grandes empresas","El individual cuesta más dinero que el organizacional"],
+      "correct": 1,
+      "explanation": "La diferencia clave: Aprendizaje individual = la persona aprende (y si se va, el conocimiento se va con ella). Aprendizaje organizacional = el conocimiento se institucionaliza en procesos, sistemas, cultura y rutinas organizacionales, y persiste aunque las personas cambien.",
+      "reference": "Sesión 12, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q10",
+      "text": "¿Cuáles son los 5 mecanismos de aprendizaje organizacional según el material?",
+      "options": ["Cursos, talleres, conferencias, libros y videos","Captura de conocimiento, transferencia de conocimiento, comunidades de práctica, experimentación y prototipado, y benchmarking y aprendizaje externo","Solo entrenamiento formal y evaluación de desempeño","Solo rotación de puestos y mentoring individual"],
+      "correct": 1,
+      "explanation": "Los 5 mecanismos de aprendizaje organizacional son: (1) Captura de conocimiento (wikis, AARs, post-mortems); (2) Transferencia de conocimiento (codificación y personalización); (3) Comunidades de práctica (CoPs); (4) Experimentación y prototipado (sprints, hackathons); (5) Benchmarking y aprendizaje externo.",
+      "reference": "Sesión 12, diapositivas 9-10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q11",
+      "text": "¿Cuáles son los 3 componentes de una Comunidad de Práctica (CoP)?",
+      "options": ["Líder, miembros y proyectos","Dominio (área de conocimiento compartida), Comunidad (personas que interactúan) y Práctica (repertorio compartido de recursos)","Horario, agenda y actas","Presupuesto, tecnología y espacio físico"],
+      "correct": 1,
+      "explanation": "Una Comunidad de Práctica tiene 3 componentes: (1) Dominio: el área de conocimiento compartida que le da identidad; (2) Comunidad: las personas que interactúan regularmente; (3) Práctica: el repertorio compartido de recursos, experiencias, herramientas y formas de abordar problemas.",
+      "reference": "Sesión 12, diapositiva 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q12",
+      "text": "¿Cuál es la diferencia entre la estrategia de 'codificación' y 'personalización' en la transferencia de conocimiento?",
+      "options": ["La codificación es más cara que la personalización","Codificación: documentar en manuales/wikis (escala fácilmente pero pierde conocimiento tácito); Personalización: mentorías y shadowing (transfiere conocimiento tácito pero no escala bien)","La personalización es siempre mejor que la codificación","La codificación solo funciona para conocimiento técnico"],
+      "correct": 1,
+      "explanation": "Codificación: documentar en manuales, wikis, templates y frameworks. Ventaja: escala fácilmente. Desventaja: el conocimiento tácito (el 'cómo se hace realmente') se pierde. Personalización: mentorías, shadowing, pair programming, CoPs. Ventaja: transfiere conocimiento tácito. Desventaja: no escala bien. El balance ideal usa ambas.",
+      "reference": "Sesión 12, diapositiva 9",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q13",
+      "text": "¿Cuáles son los 4 pilares del modelo para construir Cultura de Innovación y Aprendizaje?",
+      "options": ["Presupuesto, tecnología, personas y procesos","Liderazgo, Procesos y Estructuras, Incentivos y Reconocimiento, y Herramientas y Tecnología","Estrategia, táctica, operación y control","Diseño, desarrollo, lanzamiento y revisión"],
+      "correct": 1,
+      "explanation": "El modelo de 4 pilares es: (1) Liderazgo: líderes que modelan experimentación y aprendizaje; (2) Procesos y Estructuras: tiempo y recursos para innovar, equipos cross-funcionales; (3) Incentivos y Reconocimiento: recompensar aprendizaje no solo resultados; (4) Herramientas y Tecnología: plataformas de conocimiento y colaboración.",
+      "reference": "Sesión 12, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q14",
+      "text": "¿Qué significa que los líderes 'celebran fracasos inteligentes' en el Pilar 1 (Liderazgo)?",
+      "options": ["Que festejan cuando los proyectos fracasan independientemente de la razón","Que reconocen y valoran los errores que generaron aprendizaje significativo, aunque el proyecto no haya tenido éxito comercial","Que los líderes nunca asumen responsabilidad por fracasos","Que los fracasos siempre deben ocultarse para proteger la imagen"],
+      "correct": 1,
+      "explanation": "Celebrar 'fracasos inteligentes' significa reconocer y valorar los errores que generaron aprendizaje significativo, incluso si el proyecto no tuvo éxito comercial. El líder admite no saber, pide ayuda e invierte en desarrollo de personas. Esto crea una cultura psicológicamente segura para experimentar.",
+      "reference": "Sesión 12, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q15",
+      "text": "¿Cuál es la tesis central sobre la relación entre innovación y aprendizaje organizacional?",
+      "options": ["La innovación y el aprendizaje son procesos completamente independientes","Innovación sostenida requiere aprendizaje continuo; y aprendizaje sin aplicación innovadora es estéril. Son procesos que se retroalimentan mutuamente","El aprendizaje siempre precede a la innovación en toda organización","La innovación hace innecesario el aprendizaje continuo"],
+      "correct": 1,
+      "explanation": "La tesis central es: 'Innovación sostenida requiere aprendizaje continuo. Aprendizaje sin aplicación innovadora es estéril.' Son procesos complementarios: innovar genera experiencias → experiencias generan aprendizajes → aprendizajes habilitan más innovación.",
+      "reference": "Sesión 12, diapositiva 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q16",
+      "text": "¿Qué tipo de innovación representa Uber según el material?",
+      "options": ["Incremental: mejoró el servicio de taxi tradicional","Disruptiva: eliminó las empresas de taxi del mercado","Arquitectónica: reconfigura componentes existentes (tecnología + transporte)","Radical: creó una categoría completamente nueva"],
+      "correct": 2,
+      "explanation": "Uber representa innovación arquitectónica: reconfigura componentes existentes (tecnología digital + servicio de transporte existente) en una nueva arquitectura de valor. No inventó el transporte ni la tecnología: los recombinó de una manera que ningún taxi tradicional había imaginado.",
+      "reference": "Sesión 12, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q17",
+      "text": "¿Qué son los 'After Action Reviews (AAR)' y 'post-mortems sin culpa' como mecanismo de captura de conocimiento?",
+      "options": ["Reuniones para evaluar el desempeño anual de los empleados","Prácticas para revisar y documentar qué salió bien y qué falló después de proyectos o incidentes, sin buscar culpables sino aprendizajes sistémicos","Procesos de auditoría financiera post-proyecto","Evaluaciones de satisfacción del cliente después de cada entrega"],
+      "correct": 1,
+      "explanation": "Los AARs y post-mortems sin culpa son prácticas de captura de conocimiento: revisiones estructuradas después de proyectos o incidentes para documentar qué salió bien, qué falló y por qué, sin buscar culpables sino aprendizajes sistémicos. El énfasis es en 'sin culpa': el objetivo es aprender, no sancionar.",
+      "reference": "Sesión 12, diapositiva 9",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q18",
+      "text": "¿Qué es un 'hackathon' como mecanismo de experimentación y aprendizaje?",
+      "options": ["Un ataque cibernético a los sistemas de la empresa","Un evento intensivo de innovación donde equipos trabajan en sprints para desarrollar soluciones o prototipos en un tiempo limitado (típicamente 24-48 horas)","Una auditoría de seguridad informática","Un concurso de programación solo para ingenieros de sistemas"],
+      "correct": 1,
+      "explanation": "Un hackathon es un evento intensivo de innovación donde equipos multidisciplinarios trabajan en sprints para desarrollar soluciones o prototipos en un tiempo limitado. Es una práctica de 'aprendizaje haciendo': experimentación rápida, fail fast, y generación de prototipos concretos.",
+      "reference": "Sesión 12, diapositiva 10",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E10Q19",
+      "text": "¿Cuál es el ejemplo de 'Guild' (Gremio) de machine learning en el contexto del aprendizaje organizacional?",
+      "options": ["Un departamento formal de inteligencia artificial","Una comunidad de interés informal y transversal sobre machine learning que cualquier persona de la organización puede unirse, independientemente de su squad o capítulo formal","Un equipo de proyecto específico de ML","Un curso obligatorio de ML para todos los empleados"],
+      "correct": 1,
+      "explanation": "El Gremio de machine learning es una comunidad de interés informal y transversal: cualquier persona de la organización interesada en ML puede unirse, sin importar su rol, squad o nivel jerárquico. No tiene estructura formal ni membresía obligatoria: se basa en el interés compartido.",
+      "reference": "Sesión 10, diapositiva 7 y Sesión 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E10Q20",
+      "text": "¿Cuál es el Pilar 3 del modelo de cultura de innovación y qué implica específicamente?",
+      "options": ["Herramientas y Tecnología: tener los mejores softwares del mercado","Incentivos y Reconocimiento: recompensar el aprendizaje (no solo resultados), celebrar experimentos (no solo éxitos), promover a quienes desarrollan a otros y dar bonos por compartir conocimiento","Procesos y Estructuras: tener manuales claros de innovación","Liderazgo: nombrar al mejor innovador como CEO"],
+      "correct": 1,
+      "explanation": "El Pilar 3 (Incentivos y Reconocimiento) implica: recompensar el aprendizaje y no solo los resultados finales; celebrar los experimentos bien ejecutados y no solo los éxitos; promover a quienes desarrollan y enseñan a otros; y dar bonos por compartir conocimiento con los colegas.",
+      "reference": "Sesión 12, diapositiva 12",
+      "difficulty": "intermediate"
+    }
+  ]
+}

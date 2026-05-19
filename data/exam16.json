@@ -1,0 +1,187 @@
+{
+  "id": 16,
+  "title": "Examen 16 - Integración y Casos Aplicados I",
+  "session": "Todas las sesiones",
+  "questions": [
+    {
+      "id": "E16Q01",
+      "text": "Si una empresa tiene una estrategia de innovación constante, con un entorno turbulento y tecnología compleja, ¿qué estructura y mecanismo de coordinación debería adoptar?",
+      "options": ["Funcional y normalización de procesos", "Orgánica (matricial o en red) y ajuste mutuo", "Divisional y estandarización de resultados", "Burocrática y supervisión directa"],
+      "correct": 1,
+      "explanation": "La combinación de estrategia de innovación, entorno turbulento y tecnología compleja (factores de contingencia) requiere flexibilidad máxima. La estructura adecuada es orgánica (matricial o en red) y el mecanismo de coordinación debe ser el ajuste mutuo (comunicación directa e informal entre especialistas), según Burns & Stalker y Mintzberg.",
+      "reference": "Sesión 8, diapositivas 6 y 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q02",
+      "text": "En una estructura matricial balanceada como la de Procter & Gamble, cuando el Brand Manager y el Gerente Funcional tienen un desacuerdo estratégico sobre el presupuesto, ¿cómo se resuelve idealmente según la teoría?",
+      "options": ["El CEO debe intervenir siempre", "Lanzando una moneda", "Mediante confrontación constructiva y negociación directa entre ambos, asumiendo una cultura de alta madurez organizacional", "El jefe funcional siempre tiene la razón final"],
+      "correct": 2,
+      "explanation": "En una matriz balanceada, ambos ejes tienen igual autoridad. Los conflictos (inherentes al diseño) no deben escalar siempre al CEO (cuello de botella), sino resolverse mediante confrontación constructiva, negociación directa y consenso basado en datos. Esto exige una cultura madura y habilidades blandas.",
+      "reference": "Sesión 9, diapositiva 17",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q03",
+      "text": "Si aplicas el principio de 'la estructura sigue a la estrategia' (Chandler) a una empresa que decide expandirse de Perú hacia todo el continente americano, ¿qué cambio estructural se requiere?",
+      "options": ["Dejar la estructura igual pero contratar más personal", "Cambiar de una estructura funcional centralizada en Perú a una estructura divisional geográfica (por país/región) con directores regionales autónomos", "Cambiar a una estructura matricial funcional", "Eliminar todas las áreas administrativas"],
+      "correct": 1,
+      "explanation": "Si la estrategia cambia a expansión continental (mercados diversos, leyes distintas, competidores locales), mantener la estructura funcional centralizada en Lima causaría un colapso en la coordinación. La estructura DEBE seguir a la estrategia cambiando a un modelo divisional geográfico (como LATAM Airlines).",
+      "reference": "Sesión 8, diapositiva 14 y Sesión 9, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E16Q04",
+      "text": "¿Cómo se conecta el concepto de 'squads' ágiles (Spotify) con el mecanismo de coordinación de Mintzberg?",
+      "options": ["Los squads dependen de la supervisión directa del CEO", "Los squads funcionan principalmente mediante 'ajuste mutuo' (Mintzberg), porque son equipos pequeños (6-12), multidisciplinarios y autónomos que se coordinan informal y continuamente", "Los squads usan exclusivamente la normalización de procesos documentados", "Los squads no usan mecanismos de coordinación porque son anárquicos"],
+      "correct": 1,
+      "explanation": "Los squads del modelo Spotify son la encarnación moderna del mecanismo de 'ajuste mutuo' de Mintzberg. Al ser pequeños, multifuncionales y autónomos, sus miembros se coordinan mediante comunicación directa, transparente e iterativa, sin depender de manuales rígidos (procesos) ni de un jefe tradicional (supervisión).",
+      "reference": "Sesión 8 y Sesión 10",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q05",
+      "text": "Una startup tecnológica de 5 personas que usa 'ajuste mutuo' crece exitosamente y ahora tiene 150 empleados. ¿Qué ocurrirá si intentan seguir coordinándose solo con ajuste mutuo?",
+      "options": ["Serán mucho más eficientes y rápidos", "El ajuste mutuo colapsará por la sobrecarga de comunicación; la organización entrará en caos y requerirá incorporar normalización de procesos y estructura formal para sobrevivir al crecimiento", "La empresa duplicará sus ventas automáticamente", "El CEO tendrá más tiempo libre"],
+      "correct": 1,
+      "explanation": "El ajuste mutuo funciona maravillosamente en equipos pequeños. Pero la complejidad de las comunicaciones crece exponencialmente (N(N-1)/2). Con 150 personas, tratar de que todos hablen con todos sin procesos ni jerarquías genera parálisis y caos. El tamaño exige evolución estructural y nuevos mecanismos (formalización).",
+      "reference": "Sesión 8, diapositivas 6 y 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E16Q06",
+      "text": "¿Qué factor de contingencia justifica que la planta de leche de Gloria S.A. sea 100% presencial y jerárquica, mientras el equipo de marketing de la misma empresa trabaje en modo híbrido?",
+      "options": ["Solo el presupuesto del departamento", "El jefe de marketing es mejor líder que el jefe de planta", "La 'Tecnología de Producción' (Woodward) y la naturaleza de la tarea: la operación industrial física requiere presencia y estandarización mecánica; el trabajo de conocimiento permite flexibilidad digital", "Es una política ilegal de la empresa"],
+      "correct": 2,
+      "explanation": "Esta es la aplicación de contingencia intra-organizacional. La tecnología de producción industrial de la planta exige estandarización mecanicista y presencia física (no se envasa leche por Zoom). El diseño y la estrategia de marketing son trabajo de conocimiento digital, lo que permite modos híbridos orgánicos.",
+      "reference": "Sesión 8 y Sesión 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E16Q07",
+      "text": "Si una organización líquida se basa en la flexibilidad extrema, ¿cómo se evita que se convierta en una anarquía inoperante?",
+      "options": ["Poniendo guardias de seguridad en cada puerta", "Pagando salarios muy bajos para mantener control", "A través de documentación sistemática rigurosa (ej. manual de Gitlab), plataformas tecnológicas transparentes que orquesten el trabajo, y una cultura de alta confianza y accountability", "Despidiendo al 50% del personal cada mes"],
+      "correct": 2,
+      "explanation": "La paradoja de la liquidez es que requiere estructuras profundas (tecnológicas y culturales) para no disolverse en caos. Como no hay jerarquía rígida que dicte órdenes, la coordinación se logra mediante documentación extrema, procesos asíncronos rigurosos y software de gestión transparente.",
+      "reference": "Sesión 11, diapositivas 12-13",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q08",
+      "text": "¿Cómo se relaciona el 'Corporate Venture Capital' (Sesión 12) con la 'Organización en Red' (Sesión 9)?",
+      "options": ["No tienen ninguna relación", "El CVC es un mecanismo financiero; la organización en red es un tipo de software de TI", "Ambos son conceptos exclusivos del sector bancario peruano", "El CVC es el brazo de inversión con el que una corporación adquiere o financia los 'nodos' (startups tecnológicas) que compondrán su organización en red extendida (ecosistema)"],
+      "correct": 3,
+      "explanation": "El CVC es un mecanismo clave para construir redes y ecosistemas. En lugar de crear tecnología internamente (estructura cerrada), la corporación invierte en startups externas (CVC) integrándolas como nodos estratégicos a su organización en red. Ej: Credicorp usa Krealo para financiar fintechs que se conectan a la red del banco.",
+      "reference": "Sesión 9 y Sesión 12",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q09",
+      "text": "Al evaluar el desempeño de la estructura funcional, McKinsey destaca la 'Eficiencia de costos' pero puntúa bajo en 'Velocidad de respuesta al mercado'. ¿Por qué?",
+      "options": ["Porque los empleados funcionales son perezosos", "Porque la eficiencia técnica de juntar especialistas en silos crea altos muros burocráticos; cualquier innovación que cruce departamentos debe subir hasta el CEO para coordinarse, lo que toma meses", "Porque el software que usan es muy antiguo", "Porque la estructura funcional es un invento fallido"],
+      "correct": 1,
+      "explanation": "El trade-off fundamental de la estructura funcional. Agrupar expertos genera economía de escala y eficiencia técnica (bajos costos). Pero la especialización crea 'silos'. Cuando el entorno cambia (ej. lanzamiento de nuevo producto que requiere Marketing+Producción+TI), la coordinación lateral es pésima y requiere la intervención del CEO, causando lentitud.",
+      "reference": "Sesión 9, diapositivas 6-7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E16Q10",
+      "text": "Si Alicorp tiene 3 divisiones (Consumo, Nutrición Animal, Acuicultura) con P&L propio. ¿Qué riesgo enfrentaría si intenta obligarlas a usar una misma estrategia de marketing global estandarizada?",
+      "options": ["El riesgo de perder su marca corporativa", "Aumentaría enormemente su eficiencia y rentabilidad de inmediato", "Perdería la ventaja principal de la divisional: la adaptación específica al mercado. Vender aceite de cocina masivo no es igual que vender alimento técnico para camarones en Ecuador. Forzar estandarización destruiría valor", "Los empleados renunciarían por aburrimiento"],
+      "correct": 2,
+      "explanation": "El propósito de la estructura divisional por producto es permitir que cada división diseñe estrategias adaptadas a las lógicas radicalmente distintas de sus clientes. Obligar a la división de Acuicultura B2B a usar la estrategia de marketing B2C de fideos Don Vittorio sería un error estratégico grave. Destruye la agilidad divisional.",
+      "reference": "Sesión 9, diapositivas 11 y 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q11",
+      "text": "En el contexto de 'Trabajo Remoto' (Sesión 10), si un gerente intenta aplicar 'Supervisión Directa' (Mintzberg) pidiendo a su equipo que tenga la cámara web encendida 8 horas al día, ¿qué ocurrirá?",
+      "options": ["Mejorará la comunicación entre el equipo", "Aumentará la productividad de la empresa", "La tecnología fallará por exceso de uso de ancho de banda", "Generará micro-management virtual, fatiga (Zoom fatigue), pérdida de confianza, burnout y alta rotación; el liderazgo remoto exige cambiar a 'normalización de resultados' (OKRs)"],
+      "correct": 3,
+      "explanation": "Intentar aplicar el mecanismo de coordinación de 'supervisión directa' (típico presencial) al entorno remoto forzando herramientas tecnológicas es una patología gerencial. El entorno remoto exige transitar hacia la 'normalización de resultados' (evaluar por entregables y OKRs) combinada con alta autonomía y confianza.",
+      "reference": "Sesión 8 y Sesión 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E16Q12",
+      "text": "¿Cómo se complementan la 'Innovación Incremental' y la 'Innovación Radical' en el modelo híbrido 'Ambidiestro'?",
+      "options": ["Son enemigas y la empresa debe elegir solo una", "En la organización ambidiestra, la estructura funcional permanente se encarga de la innovación incremental (mejorar lo existente para financiar la empresa), mientras equipos de proyecto ágiles temporales persiguen la innovación radical (explorar el futuro)", "La incremental la hacen los jefes y la radical los analistas", "Ambas son realizadas por el departamento de recursos humanos"],
+      "correct": 1,
+      "explanation": "La organización ambidiestra (Galbraith) resuelve el dilema estructural de la innovación: explota el presente con su estructura jerárquica (logrando eficiencia e innovación incremental) y explora el futuro con células de innovación separadas (startups internas, squads) buscando innovación radical sin asfixiarse por la burocracia del core business.",
+      "reference": "Sesión 11 y Sesión 12",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q13",
+      "text": "¿Qué analogía arquitectónica utiliza el curso para explicar el rol de la Estructura en el Diseño Organizacional?",
+      "options": ["Es la pintura decorativa del edificio", "Es la fachada y los vidrios que todos ven", "Es el sistema eléctrico", "Es el esqueleto o los cimientos de la organización: reparte el peso, define cómo fluye la energía (información) y sostiene todo el cuerpo. Sin estructura adecuada, la estrategia colapsa bajo su propio peso"],
+      "correct": 3,
+      "explanation": "La analogía constante del curso es que la estructura es el 'esqueleto' de la organización (Daft, 2010). Así como un elefante requiere un esqueleto distinto a un ágil guepardo, una corporación masiva y eficiente requiere una estructura distinta a una startup innovadora y rápida.",
+      "reference": "Sesión 8, diapositiva 4",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E16Q14",
+      "text": "¿Qué ilustra el caso de 'LogiTrans Cargo' sobre los límites estructurales?",
+      "options": ["Que las empresas logísticas no necesitan estructura formal", "Que una estructura funcional exitosa puede convertirse en el principal obstáculo para el crecimiento cuando la empresa diversifica sus líneas de servicio y el mercado se vuelve más complejo", "Que la contabilidad es el área más importante de una empresa", "Que la única solución a los problemas de servicio es contratar más camiones"],
+      "correct": 1,
+      "explanation": "LogiTrans es el caso de estudio que muestra cómo la estructura funcional que hizo exitosa a la empresa (cuando solo transportaba carga seca), se rompió y generó cuello de botella en el CEO cuando agregaron servicios radicalmente distintos (refrigerado y e-commerce). Demuestra la teoría de ciclo de vida estructural.",
+      "reference": "Sesión 8, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E16Q15",
+      "text": "Si una universidad decidiera organizarse usando el modelo de la Organización en Red (Apple, Airbnb), ¿cómo operaría?",
+      "options": ["La universidad sería solo una plataforma digital (marca, acreditación, algoritmo); los profesores serían freelancers autónomos globales y los estudiantes consumidores; la universidad no tendría campus físico ni planilla docente", "Contrataría a más profesores a tiempo completo y construiría más aulas", "Obligaría a todos los estudiantes a estudiar ingeniería de sistemas", "Sería una organización matriz funcional"],
+      "correct": 0,
+      "explanation": "Aplicando la lógica de red (Gig economy + Plataforma) a la educación: la universidad se desmaterializa. Mantiene el activo estratégico (la marca, la plataforma tecnológica, la validación/título), pero no posee la infraestructura (aulas físicas) ni tiene a los proveedores en planilla (profesores como gig workers). Es el modelo de Coursera o edX.",
+      "reference": "Sesión 9 y Sesión 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q16",
+      "text": "En el contexto peruano, ¿por qué la 'Cultura de Control' (Sesión 11) choca con el 'Liderazgo por Resultados' (Sesión 10)?",
+      "options": ["Porque los gerentes peruanos usan mal el software", "Porque la cultura de control tradicional asocia la productividad con 'horas en la silla' (presencialidad), mientras el liderazgo por resultados exige dar autonomía al empleado basándose exclusivamente en sus OKRs y entregables", "Porque los resultados en Perú son imposibles de medir", "No chocan, son perfectamente complementarios"],
+      "correct": 1,
+      "explanation": "Existe un choque paradigmático. La cultura gerencial peruana tradicional premia la presencialidad (el empleado que se queda hasta tarde es 'comprometido'). El liderazgo remoto/ágil destruye esto: no importa dónde ni a qué hora trabajes, importa si entregas el valor comprometido en los OKRs. Esto exige un nivel de confianza que incomoda al gerente tradicional.",
+      "reference": "Sesión 10 y Sesión 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E16Q17",
+      "text": "¿Qué elemento del modelo de Mintzberg (Mecanismos de Coordinación) es el MÁS difícil de escalar al internacionalizar una empresa y por qué?",
+      "options": ["La supervisión directa", "El ajuste mutuo y la cultura informal: porque dependen de la proximidad física, la confianza tácita y el contexto cultural compartido, los cuales se rompen al abrir oficinas en otros continentes y zonas horarias", "La normalización de resultados", "La normalización de procesos"],
+      "correct": 1,
+      "explanation": "El ajuste mutuo es el más difícil de escalar globalmente. Mientras que un manual (proceso) o un P&L (resultados) se pueden exportar a China o Brasil en un PDF, la coordinación basada en comunicación informal y confianza táctil (ajuste mutuo) se pierde inmediatamente con la barrera del idioma, la cultura y la distancia asíncrona.",
+      "reference": "Sesión 8, diapositiva 6",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q18",
+      "text": "En el caso del modelo de Spotify, ¿qué problema estructural previene la existencia de los 'Capítulos' (Chapters)?",
+      "options": ["El problema del pago de planillas", "La creación de 'silos funcionales', ya que los capítulos obligan a agrupar", "El riesgo de que los especialistas aislados en distintos squads (ej. un programador backend en cada squad) pierdan su profundidad técnica, sus estándares de calidad y su sentido de comunidad profesional", "La falta de oficinas físicas para reunirse"],
+      "correct": 2,
+      "explanation": "El diseño cruzado de Spotify (Matricial Ágil). Si pones a un QA en un squad multidisciplinario, gana autonomía y foco en el producto, pero pierde contacto con otros QA. El 'Capítulo' agrupa a todos los QA de la tribu para que compartan buenas prácticas, mantengan estándares de ingeniería y eviten la obsolescencia técnica. Combina agilidad con especialización.",
+      "reference": "Sesión 10, diapositiva 7",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E16Q19",
+      "text": "¿Qué lección de 'Cultura de Innovación' (Sesión 12) explica por qué Kodak quebró a pesar de tener la tecnología del sensor digital (Sesión 14)?",
+      "options": ["Kodak no tenía suficientes ingenieros graduados", "Que la innovación tecnológica (hardware) es inútil si la organización sufre de 'enfoque a corto plazo' y carece de liderazgo valiente capaz de canibalizar el modelo de negocio actual (venta de rollos) para abrazar el futuro disruptivo", "Kodak no tenía capital financiero para invertir", "El software de las cámaras digitales era demasiado difícil de programar"],
+      "correct": 1,
+      "explanation": "El caso Kodak es la intersección perfecta entre Sesión 12 (Barreras a la Innovación) y Sesión 14 (Obsolescencia Tecnológica). Kodak inventó el sensor, pero su cultura y liderazgo estaban anclados en maximizar las ganancias a corto plazo de su producto estrella (el rollo de película). La ceguera estratégica (barrera cultural) anuló la innovación tecnológica.",
+      "reference": "Sesión 12 y Sesión 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E16Q20",
+      "text": "En resumen, ¿cuál es el objetivo último del Diseño Organizacional Moderno según las lecciones integradas del curso?",
+      "options": ["Minimizar los impuestos que paga la corporación", "Crear el organigrama más bonito para colgar en la pared", "Configurar estratégicamente la estructura, procesos, tecnología y cultura para crear una organización resiliente, capaz de ejecutar la estrategia actual con eficiencia y de mutar rápidamente para sobrevivir en un entorno VUCA", "Despedir a la mayor cantidad de trabajadores posible mediante IA"],
+      "correct": 2,
+      "explanation": "El diseño organizacional no es hacer organigramas. Es la disciplina estratégica de configurar arquitectura, talento, cultura y tecnología para lograr dos cosas que están en constante tensión: ser eficiente hoy (explotación) y ser adaptable para sobrevivir mañana (exploración) en entornos altamente volátiles e inciertos (VUCA).",
+      "reference": "Sesiones 8, 11 y 14",
+      "difficulty": "intermediate"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 8,
+  "title": "Examen 8 - Modelos Híbridos Organizacionales",
+  "session": "Sesión 11",
+  "questions": [
+    {
+      "id": "E08Q01",
+      "text": "¿Cuál es la diferencia fundamental entre 'trabajo híbrido' y 'modelo híbrido organizacional'?",
+      "options": ["Son exactamente lo mismo, solo términos diferentes","El trabajo híbrido combina días presenciales y remotos; el modelo híbrido organizacional combina distintos tipos de estructura, formas de contratación y modos de coordinación dentro de una misma organización","El trabajo híbrido es para toda la empresa y el modelo híbrido solo para un departamento","El modelo híbrido es solo para empresas tecnológicas"],
+      "correct": 1,
+      "explanation": "La sesión 11 hace esta distinción explícita: el trabajo híbrido (sesión 10) combina días presenciales y remotos. El modelo híbrido organizacional combina intencionalmente dos o más lógicas estructurales distintas (funcional+ágil, divisional+red, etc.) dentro de la misma organización.",
+      "reference": "Sesión 11, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q02",
+      "text": "¿Por qué surge el modelo híbrido organizacional?",
+      "options": ["Porque ninguna estructura pura satisface todas las necesidades simultáneas de una organización compleja","Porque es más barato que cualquier estructura pura","Porque las regulaciones gubernamentales lo exigen","Porque los empleados prefieren estructuras complicadas"],
+      "correct": 0,
+      "explanation": "El modelo híbrido surge cuando ninguna estructura pura satisface todas las necesidades. Una empresa puede necesitar eficiencia funcional en producción, orientación al cliente en ventas, flexibilidad de proyecto en innovación y velocidad de red en su ecosistema digital, todo al mismo tiempo.",
+      "reference": "Sesión 11, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q03",
+      "text": "¿Cuáles son las 4 dimensiones de la hibridación organizacional?",
+      "options": ["Tamaño, tecnología, mercado y cultura","Hibridación estructural, contractual, geográfica y temporal","Funcional, divisional, matricial y en red","Estrategia, estructura, procesos y personas"],
+      "correct": 1,
+      "explanation": "Las 4 dimensiones de la hibridación son: (1) Estructural: combinar tipos de estructura; (2) Contractual: mezclar empleados fijos, freelancers, consultores y socios; (3) Geográfica: equipos distribuidos coordinados por tecnología; (4) Temporal: alternar entre modos de trabajo intensivo (sprints) y de bajo ritmo.",
+      "reference": "Sesión 11, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q04",
+      "text": "¿Cuáles son los 4 tipos de modelos híbridos más frecuentes según el material?",
+      "options": ["Simple, Doble, Triple y Cuádruple","Funcional+Ágil (Bimodal), Divisional+Red (Ecosistema), Matricial+Proyecto (Ambidiestra) y Plataforma+Comunidad (Líquida)","Orgánica, Mecanicista, Adaptativa y Dinámica","Vertical, Horizontal, Diagonal y Circular"],
+      "correct": 1,
+      "explanation": "Los 4 tipos de modelos híbridos frecuentes son: (1) Funcional+Ágil (Bimodal): parte funcional, parte ágil; (2) Divisional+Red (Ecosistema): divisiones con red de socios; (3) Matricial+Proyecto (Ambidiestra): explota y explora simultáneamente; (4) Plataforma+Comunidad (Líquida): orquesta participantes autónomos.",
+      "reference": "Sesión 11, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q05",
+      "text": "¿Cómo describe el modelo híbrido de Backus (AB InBev) el material de la sesión 11?",
+      "options": ["Solo usa estructura funcional para toda la empresa","Tiene 4 capas: Funcional (finanzas, legal, RRHH centralizados), Divisional (3 líneas de negocio con P&L propio), Ágil (marketing digital e innovación en sprints) y Red (1,200 distribuidores y agricultores)","Opera como organización en red sin empleados propios","Usa exclusivamente estructura divisional por producto"],
+      "correct": 1,
+      "explanation": "Backus tiene 4 capas: Capa 1 Funcional (finanzas, legal, RRHH centralizados para eficiencia y cumplimiento); Capa 2 Divisional (3 líneas: premium, masiva, no alcohólica, con P&L propio); Capa 3 Ágil (marketing digital e innovación en sprints); Capa 4 Red (1,200 distribuidores y agricultores de cebada).",
+      "reference": "Sesión 11, diapositiva 7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q06",
+      "text": "¿Qué empresa combina estructura funcional, divisional, de red y ágil simultáneamente según el material?",
+      "options": ["Rappi Perú","Gloria S.A.","McKinsey & Company (practice areas, industrias, alianzas con universidades y equipos de proyecto por cliente)","BCP con sus squads de Yape"],
+      "correct": 2,
+      "explanation": "McKinsey & Company es el ejemplo de máxima hibridación: combina estructura funcional (practice areas), divisional (industrias), de red (alianzas con universidades y consultores independientes) y ágil (equipos de proyecto por cliente), todo en simultáneo.",
+      "reference": "Sesión 11, diapositiva 5",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E08Q07",
+      "text": "¿Cuál es el primer principio de Galbraith para diseñar organizaciones híbridas eficaces?",
+      "options": ["Comenzar por el organigrama","Comenzar por la estrategia, no por la estructura: primero definir qué resultados necesita la organización para ejecutar su estrategia","Comenzar por contratar al personal adecuado","Comenzar por elegir la tecnología correcta"],
+      "correct": 1,
+      "explanation": "El primer principio de Galbraith (2014) es: Comenzar por la estrategia, no por la estructura. Primero definir qué resultados necesita la organización para ejecutar su estrategia. La estructura es el medio, no el fin. Pregunta clave: ¿qué necesitamos lograr que la estructura actual no nos permite?",
+      "reference": "Sesión 11, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q08",
+      "text": "¿En qué consiste el principio de Galbraith de 'diseñar en capas' (layered design)?",
+      "options": ["Crear múltiples organigramas para cada situación","Las organizaciones complejas necesitan al menos 3 capas de diseño: estructura formal, procesos de coordinación horizontal y sistemas de gestión del talento. Diseñar solo la estructura formal es diseñar solo un tercio del sistema","Organizar la empresa en niveles jerárquicos desde CEO hasta operario","Diseñar primero para mercados locales y luego para mercados internacionales"],
+      "correct": 1,
+      "explanation": "El principio de diseño en capas establece que las organizaciones complejas necesitan al menos 3 capas: (1) estructura formal (quién reporta a quién); (2) procesos de coordinación horizontal (cómo se trabaja entre áreas); (3) sistemas de gestión del talento (cómo se desarrolla y retiene a las personas). Solo diseñar la estructura formal es diseñar 1/3 del sistema.",
+      "reference": "Sesión 11, diapositiva 8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E08Q09",
+      "text": "¿Por qué es crítico 'gestionar las interfaces entre capas' en un modelo híbrido?",
+      "options": ["Porque las interfaces tecnológicas son difíciles de programar","El mayor riesgo de los modelos híbridos es que las distintas estructuras no se entiendan entre sí; deben diseñarse explícitamente los puntos de contacto, reglas de escalamiento y mecanismos de resolución de conflictos","Porque los empleados no saben comunicarse entre departamentos","Porque los softwares de gestión no son compatibles entre sí"],
+      "correct": 1,
+      "explanation": "El mayor riesgo de los modelos híbridos es que las diferentes estructuras coexistentes no se entiendan entre sí. Galbraith propone diseñar explícitamente los puntos de contacto, las reglas de escalamiento y los mecanismos de resolución de conflictos entre las distintas 'capas' del modelo.",
+      "reference": "Sesión 11, diapositiva 8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E08Q10",
+      "text": "¿Qué sucede cuando el sistema de recompensas contradice el modelo híbrido de la organización?",
+      "options": ["Los empleados ignoran el sistema de recompensas","Las personas elegirán el bono individual sobre la colaboración que pide la estructura: si el bono premia resultados divisionales pero la estructura pide colaboración interdivisional, ganará el bono","La organización funciona mejor porque hay más motivación individual","Los líderes deben cambiar el modelo híbrido para adaptarlo al sistema de bonos"],
+      "correct": 1,
+      "explanation": "Galbraith señala: si la estructura dice 'colabora entre divisiones' pero el sistema de bonos premia solo los resultados de la división propia, las personas elegirán el bono. Los incentivos deben reforzar, no contradecir, el modelo híbrido. La incoherencia entre estructura e incentivos es un error fatal.",
+      "reference": "Sesión 11, diapositiva 8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E08Q11",
+      "text": "¿Qué son los distribuidores en el modelo híbrido de Backus?",
+      "options": ["Empleados directos de la empresa contratados en planilla","Parte de la red (Capa 4): los 1,200 distribuidores no son empleados de Backus, son socios externos que forman parte de la cadena de valor multiplicando el alcance sin aumentar la planilla","Subsidiarias que Backus controla al 100%","Clientes especiales con descuentos por volumen"],
+      "correct": 1,
+      "explanation": "En el modelo de Backus, los 1,200 distribuidores y los agricultores de cebada son parte de la Capa 4 (Red): no son empleados de Backus sino socios externos que multiplican el alcance sin aumentar la planilla. Son parte de la cadena de valor pero no de la planilla.",
+      "reference": "Sesión 11, diapositiva 7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q12",
+      "text": "¿Cuántos principios de diseño organizacional para organizaciones híbridas propone Jay Galbraith?",
+      "options": ["3 principios","4 principios","5 principios","7 principios"],
+      "correct": 2,
+      "explanation": "Jay Galbraith propone 5 principios para diseñar organizaciones híbridas eficaces: (1) Comenzar por la estrategia; (2) Diseñar en capas; (3) Gestionar las interfaces entre capas; (4) Alinear los sistemas de recompensa con el modelo; (5) Iterar y ajustar continuamente.",
+      "reference": "Sesión 11, diapositiva 8",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E08Q13",
+      "text": "¿Quién es el principal teórico del diseño organizacional del siglo XXI según el material?",
+      "options": ["Henry Mintzberg","Alfred Chandler","Jay Galbraith","Richard Daft"],
+      "correct": 2,
+      "explanation": "Jay Galbraith es identificado en el material como 'el principal teórico del diseño organizacional del siglo XXI'. Su obra 'Designing Organizations' (2014) propone los 5 principios para diseñar organizaciones híbridas eficaces.",
+      "reference": "Sesión 11, diapositiva 8",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E08Q14",
+      "text": "¿Qué es un modelo 'Bimodal' en el contexto de los modelos híbridos?",
+      "options": ["Una empresa con dos directores generales","Una organización donde una parte opera de forma funcional tradicional (contabilidad, legal, producción estandarizada) y otra parte opera en modo ágil con squads (innovación, producto digital)","Una empresa con oficinas en dos países","Un modelo con dos turnos de trabajo"],
+      "correct": 1,
+      "explanation": "El modelo Bimodal (Funcional+Ágil) es cuando una parte de la organización opera de forma funcional tradicional (contabilidad, legal, producción estandarizada) para mantener la eficiencia operativa, y otra parte opera en modo ágil con squads para innovación, producto digital y experiencia de cliente.",
+      "reference": "Sesión 11, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q15",
+      "text": "¿Qué es una organización 'Ambidiestra' según el modelo híbrido Matricial+Proyecto?",
+      "options": ["Una organización que usa ambas manos igualmente bien en términos metafóricos","Una organización que mantiene funciones permanentes para explotar el negocio actual Y equipos de proyecto temporales de alta intensidad para explorar nuevos negocios: dos velocidades coexisten","Una organización que opera en dos países simultáneamente","Una organización que tiene dos CEO trabajando en paralelo"],
+      "correct": 1,
+      "explanation": "La organización Ambidiestra (Matricial+Proyecto) mantiene funciones permanentes para explotar el negocio actual con eficiencia, Y equipos de proyecto temporales de alta intensidad para explorar nuevos negocios. Dos velocidades coexisten en la misma organización.",
+      "reference": "Sesión 11, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q16",
+      "text": "¿Por qué los modelos híbridos no son 'imperfección ni transición' según el material?",
+      "options": ["Porque son temporales y se usarán hasta encontrar la estructura perfecta","Porque son una decisión estratégica deliberada: ninguna estructura pura satisface todas las necesidades de una organización compleja en el siglo XXI","Porque son más baratos que las estructuras puras","Porque los reguladores exigen estructuras híbridas"],
+      "correct": 1,
+      "explanation": "El material es claro: los modelos híbridos no son imperfección ni transición, son una decisión estratégica deliberada. Las organizaciones más efectivas del siglo XXI diseñan arquitecturas que les permiten ser eficientes donde el trabajo es predecible y flexibles donde requiere innovación.",
+      "reference": "Sesión 11, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q17",
+      "text": "¿Qué tiene en el centro de la cadena de valor el modelo Plataforma+Comunidad (Líquida)?",
+      "options": ["Un equipo directivo centralizado","Una plataforma tecnológica que orquesta una comunidad de participantes autónomos (creadores, proveedores, consumidores) sin jerarquía: solo reglas de participación","Un grupo de empleados fijos muy calificados","Una estructura matricial balanceada"],
+      "correct": 1,
+      "explanation": "En el modelo Plataforma+Comunidad (Líquida), la 'organización' es una plataforma tecnológica que orquesta una comunidad de participantes autónomos: creadores, proveedores, consumidores. No hay jerarquía formal: solo reglas de participación. Ejemplos: mercados digitales, plataformas de gig economy.",
+      "reference": "Sesión 11, diapositiva 6",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E08Q18",
+      "text": "¿Cuál es el 5to principio de Galbraith para el diseño híbrido?",
+      "options": ["Asegurarse de copiar el modelo de la competencia","Iterar y ajustar continuamente: los modelos híbridos no se diseñan una sola vez sino que se ajustan conforme la estrategia evoluciona y el aprendizaje organizacional acumula","Elegir siempre la estructura más simple posible","Nunca mezclar más de dos tipos de estructura"],
+      "correct": 1,
+      "explanation": "El 5to principio de Galbraith es: Iterar y ajustar continuamente. Los modelos híbridos no se diseñan una sola vez. Se ajustan conforme la estrategia evoluciona, el entorno cambia y el aprendizaje organizacional acumula. La rigidez estructural es el mayor enemigo del modelo híbrido.",
+      "reference": "Sesión 11, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E08Q19",
+      "text": "En NorteTech Consultores S.A.C. (caso del material), ¿cuántos consultores senior fijos y cuántos freelancers tiene?",
+      "options": ["3 senior fijos y 10 freelancers","5 consultores senior fijos y 18 freelancers especializados","8 senior fijos y 25 freelancers","10 senior fijos y 30 freelancers"],
+      "correct": 1,
+      "explanation": "NorteTech Consultores tiene 5 consultores senior fijos (socios fundadores y 2 empleados de confianza) que diseñan soluciones y gestionan relaciones con clientes, y 18 freelancers especializados (desarrolladores web, diseñadores UX, especialistas en ciberseguridad, analistas de datos y expertos en ERP).",
+      "reference": "Sesión 11, diapositiva 19",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E08Q20",
+      "text": "¿Cuándo fue fundada NorteTech Consultores S.A.C. y por quiénes?",
+      "options": ["En 2015, por egresados de la UNI","En 2019 en Chiclayo, por tres ingenieros de sistemas egresados de la USAT","En 2021 en Lima, por un grupo de ejecutivos de banca","En 2010 en Trujillo, por egresados de la UCV"],
+      "correct": 1,
+      "explanation": "NorteTech Consultores S.A.C. fue fundada en 2019 en Chiclayo por tres ingenieros de sistemas egresados de la USAT. Es el caso de estudio de la sesión 11 para analizar modelos híbridos y organizaciones líquidas en el contexto peruano.",
+      "reference": "Sesión 11, diapositiva 19",
+      "difficulty": "basic"
+    }
+  ]
+}

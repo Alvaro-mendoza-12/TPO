@@ -1,0 +1,187 @@
+{
+  "id": 17,
+  "title": "Examen 17 - Integración y Casos Aplicados II",
+  "session": "Todas las sesiones",
+  "questions": [
+    {
+      "id": "E17Q01",
+      "text": "Si una empresa tradicional aplica la 'Estructura Divisional por Región Geográfica', ¿qué mecanismo de coordinación de Mintzberg utilizará prioritariamente la sede central para controlar a esas divisiones?",
+      "options": ["Ajuste mutuo, llamando todos los días a cada país", "Normalización de resultados (P&L), fijando objetivos de rentabilidad claros y dando autonomía a cada región sobre el 'cómo' lograrlos", "Normalización de habilidades", "Supervisión directa de cada empleado en cada país"],
+      "correct": 1,
+      "explanation": "Las corporaciones divisionales (como LATAM Airlines o corporaciones globales) no pueden supervisar directamente ni estandarizar los procesos porque las leyes y mercados de cada país cambian. Por ende, la sede central usa la 'normalización de resultados': asigna un objetivo de Profit & Loss (P&L) al gerente regional y le da autonomía operativa.",
+      "reference": "Sesión 8 y Sesión 9",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E17Q02",
+      "text": "¿Cómo se resuelve el problema de la 'responsabilidad difusa' típica de la estructura funcional?",
+      "options": ["Contratando más abogados para la empresa", "Migrando a una estructura divisional o creando equipos de proyecto (squads) donde un gerente o Product Owner tenga responsabilidad de punta a punta (end-to-end) sobre el producto y el cliente", "Despidiendo al gerente general", "Aumentando el número de niveles jerárquicos"],
+      "correct": 1,
+      "explanation": "La responsabilidad difusa ocurre cuando el trabajo pasa por muchos silos funcionales (marketing echa la culpa a ventas, ventas a producción). Para resolverlo, se cambia el diseño: la estructura divisional o la creación de squads ágiles ponen la responsabilidad de todo el flujo de valor (end-to-end) en un solo líder o equipo multidisciplinario.",
+      "reference": "Sesión 9 y Sesión 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q03",
+      "text": "Desde la perspectiva de la 'Modernidad Líquida' (Bauman), ¿por qué las descripciones de puesto tradicionales (Job Descriptions) de 5 páginas se consideran obsoletas?",
+      "options": ["Porque los empleados ya no saben leer documentos largos", "Porque en entornos volátiles, el rol de la persona cambia más rápido de lo que RRHH puede actualizar el documento; se requieren 'roles porosos y renegociables', no cajas rígidas", "Porque ocupan mucho espacio en los servidores de la empresa", "Porque el gobierno prohibió los contratos escritos largos"],
+      "correct": 1,
+      "explanation": "En organizaciones líquidas, la rigidez del 'job description' detallado es un obstáculo. Si el entorno cambia cada mes (tecnología, mercado), la persona debe adaptar su aporte de valor constantemente. Las organizaciones ágiles definen misiones o OKRs, no tareas repetitivas estáticas.",
+      "reference": "Sesión 11, diapositivas 10-11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q04",
+      "text": "¿Cuál es la contradicción estructural entre la 'Cultura del Miedo al Error' y la 'Innovación Disruptiva'?",
+      "options": ["El miedo al error hace que las empresas sean más rentables", "La innovación disruptiva REQUIERE experimentación continua y fracasos controlados; si la cultura castiga el error, los empleados solo propondrán ideas seguras e incrementales que no transformarán a la empresa", "La innovación disruptiva solo funciona si no hay errores nunca", "No hay ninguna contradicción, ambas funcionan bien juntas"],
+      "correct": 1,
+      "explanation": "Es la tensión central de la Sesión 12. La innovación no es un proceso lineal, es exploratorio. Si RRHH o el CEO castigan los experimentos que fallan, los colaboradores priorizarán la seguridad laboral y dejarán de proponer ideas audaces (disruptivas). El resultado final es la parálisis innovadora.",
+      "reference": "Sesión 12, diapositiva 7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q05",
+      "text": "Analizando el caso BCP Yape: ¿Por qué Yape no fue desarrollado por el departamento tradicional de TI del banco?",
+      "options": ["Porque el área de TI estaba en huelga", "Porque el banco no tenía dinero para pagar horas extras", "Porque las estructuras mecanicistas tradicionales ahogan la agilidad. Se necesitaba crear una 'unidad digital autónoma' separada física y culturalmente del banco para poder innovar a la velocidad de una startup", "Porque el área de TI del banco no sabía programar apps"],
+      "correct": 2,
+      "explanation": "La 'unidad digital autónoma' es un patrón estructural clave. Si a Yape lo desarrollaba el TI del BCP, habría heredado toda la burocracia, procesos de aprobación de 6 meses y aversión al riesgo del banco tradicional (el 'anticuerpo' corporativo). Separarlo permitió crear una cultura ágil desde cero.",
+      "reference": "Sesión 10 y Sesión 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E17Q06",
+      "text": "¿Cómo transforma el 'Crowdsourcing' los límites formales de la organización?",
+      "options": ["Vuelve a la organización completamente secreta y aislada", "Vuelve porosos los límites de la empresa: el talento que resuelve el problema central ya no está en la planilla (dentro), sino en la multitud global (afuera), desafiando la noción de 'empleado'", "Cierra las puertas de la empresa a proveedores externos", "Obliga a la empresa a despedir a todos sus gerentes"],
+      "correct": 1,
+      "explanation": "El crowdsourcing erosiona los límites de la empresa de la era industrial. Tradicionalmente, tus problemas los resolvía tu departamento interno. Con crowdsourcing y plataformas de conocimiento, el mejor experto del mundo puede resolver tu problema desde otro país sin nunca ser contratado formalmente por RRHH.",
+      "reference": "Sesión 11 y Sesión 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q07",
+      "text": "Si una empresa peruana adopta el modelo '100% Remoto Total', ¿qué mecanismo de comunicación DEBE dominar para no fracasar?",
+      "options": ["Las llamadas telefónicas sorpresa a cualquier hora", "La comunicación asíncrona documentada intensamente (Notion, wikis, herramientas de gestión). No se puede depender del 'pasillo' ni de estar todos conectados al mismo tiempo", "Hacer videoconferencias obligatorias de 8 horas diarias", "El uso exclusivo del correo electrónico corporativo tradicional"],
+      "correct": 1,
+      "explanation": "El trabajo remoto no es 'hacer la oficina por Zoom'. Si las personas no están en el mismo espacio (ni a veces en la misma zona horaria), la única forma de coordinar sin micro-management es mediante plataformas asíncronas donde todo queda documentado y transparente para el equipo. Es el principio de Gitlab.",
+      "reference": "Sesión 10, diapositivas 14-15",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E17Q08",
+      "text": "¿Qué lección deja la 'Paradoja de la Automatización' (Bainbridge) respecto a las estrategias de 'Reskilling'?",
+      "options": ["Que no vale la pena capacitar a los empleados porque las máquinas lo harán todo", "Dado que las máquinas tomarán lo rutinario, el reskilling debe enfocarse urgentemente en desarrollar en los humanos pensamiento crítico, resolución de problemas atípicos y creatividad, no en habilidades repetitivas", "Que el reskilling debe enseñar a los humanos a actuar más como robots rápidos", "Que solo deben contratarse filósofos en el futuro"],
+      "correct": 1,
+      "explanation": "Si la paradoja es cierta (la máquina hace lo rutinario y el humano debe manejar las excepciones complejas), entonces capacitar a los empleados en tareas mecánicas es una pérdida de dinero. El reskilling corporativo debe elevar las habilidades cognitivas superiores y emocionales del equipo.",
+      "reference": "Sesión 14, diapositivas 11 y 13",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E17Q09",
+      "text": "¿Cómo mitiga el modelo de 'Aceleradora Corporativa' (ej. Wayra) el riesgo inherente de la innovación radical para una empresa tradicional?",
+      "options": ["Prohibiendo que las startups inventen cosas nuevas", "Externaliza el riesgo de exploración. En lugar de gastar millones intentando inventar la tecnología (que puede fallar), deja que miles de startups asuman el riesgo, y luego acelera/compra solo a la que demuestre que funciona", "Contratando seguros contra fracasos para la corporación", "Obligando a los empleados a financiar a las startups con sus propios salarios"],
+      "correct": 1,
+      "explanation": "La corporación delega la exploración riesgosa (la fase inicial de alta tasa de mortalidad) al mercado de emprendedores. Cuando una startup ya validó la idea de forma independiente, la corporación usa su Aceleradora para inyectarle recursos y escalar la solución, reduciendo su propio riesgo financiero y estructural.",
+      "reference": "Sesión 12, diapositiva 16",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E17Q10",
+      "text": "En una 'Estructura Divisional por Cliente' (como el BCP: Banca PYME y Banca Privada), ¿qué función principal cumple la 'Centralización de Servicios' (RRHH, Legal, TI Corporativo)?",
+      "options": ["Controlar a los gerentes divisionales para que no tomen decisiones", "Aportar economía de escala y estándares de control corporativo. No tiene sentido que cada división pague su propio departamento contable independiente; compartir esas funciones 'funcionales' mejora la rentabilidad general", "Proveer servicios de cafetería a los clientes del banco", "Ninguna, la centralización de servicios es un error en este modelo"],
+      "correct": 1,
+      "explanation": "Toda estructura divisional requiere cierto grado de centralización en funciones de soporte. Si bien el negocio de PYME y Privada es distinto (y justifican divisiones separadas), ambos necesitan contabilidad, pago de planillas e infraestructura de red seguras. Centralizar el back-office aporta eficiencia económica (factor funcional).",
+      "reference": "Sesión 9 y Sesión 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q11",
+      "text": "¿Cuál es la diferencia entre un 'Comité Burocrático' tradicional y una 'Comunidad de Práctica (CoP)' en el contexto del aprendizaje organizacional?",
+      "options": ["El comité burocrático se reúne los martes y la CoP los viernes", "El comité es jerárquico, obligatorio, toma decisiones formales y busca control; la CoP es voluntaria, transversal, informal y busca transferir conocimiento tácito y mejorar las prácticas de la profesión", "La CoP es exclusiva para gerentes de alto nivel, el comité para operarios", "Son exactamente lo mismo con diferente nombre"],
+      "correct": 1,
+      "explanation": "Los comités son parte de la estructura formal mecanicista. Las Comunidades de Práctica (CoP) son parte de la estructura orgánica e informal: los miembros (ej. todos los programadores Python de la empresa) se juntan por pasión a la disciplina para compartir hacks y resolver problemas mutuos, independientemente de la jerarquía.",
+      "reference": "Sesión 12, diapositiva 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q12",
+      "text": "Si una empresa manufacturera despide al 30% de sus operadores de almacén porque implementó robots (IoT), pero paralelamente debe contratar a 15 ingenieros de software para mantener los sistemas, ¿qué fenómeno socio-tecnológico está ocurriendo?",
+      "options": ["Destrucción total del mercado laboral", "Destrucción creativa y sustitución de perfiles. La tecnología elimina tareas manuales rutinarias pero crea nuevos roles de supervisión analítica de esos sistemas automatizados", "Un error del departamento de recursos humanos", "Un boicot sindical contra la empresa"],
+      "correct": 1,
+      "explanation": "Este es el impacto clásico de la 4ta Revolución Industrial en la estructura. No es que el 'trabajo' desaparezca totalmente, sino que cambia de naturaleza. Desaparecen roles físicos estandarizados y aparecen roles de supervisión cognitiva de sistemas automatizados. El reto es el desfase de habilidades (skills gap).",
+      "reference": "Sesión 14, diapositivas 11-13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q13",
+      "text": "Al diseñar un modelo híbrido según Galbraith, ¿por qué es tan importante diseñar 'las reglas de escalamiento y resolución de conflictos' entre las capas?",
+      "options": ["Porque los abogados de la empresa necesitan justificar su salario", "Porque en un modelo híbrido (ej. matricial), los conflictos de prioridades son inevitables por diseño; si no hay un mecanismo formal para resolverlos rápidamente, los proyectos se paralizarán en disputas de poder", "Para que los empleados tengan miedo de equivocarse", "Para evitar que la prensa se entere de los problemas de la empresa"],
+      "correct": 1,
+      "explanation": "Galbraith enfatiza que los modelos híbridos (especialmente los matriciales o ambidiestros) crean tensión deliberada. La innovación peleará por presupuesto con la operación tradicional. Si no predefines cómo, cuándo y quién resuelve esos desacuerdos (escalamiento), la fricción política interna destruirá la organización.",
+      "reference": "Sesión 11, diapositiva 8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E17Q14",
+      "text": "Si aplicamos la teoría de 'Todo depende' (Contingencia de Lawrence & Lorsch), ¿por qué las startups casi nunca comienzan con estructuras departamentales complejas?",
+      "options": ["Porque no saben hacer organigramas", "Por el factor de contingencia 'Tamaño' (son pequeñas, pueden usar ajuste mutuo) y 'Entorno/Estrategia' (necesitan máxima agilidad exploratoria antes de encontrar su modelo de negocio rentable)", "Porque el gobierno prohíbe que las empresas nuevas tengan departamentos", "Porque las estructuras complejas son gratuitas y ellos tienen mucho presupuesto"],
+      "correct": 1,
+      "explanation": "Las startups son pequeñas (baja necesidad de formalización) y operan en entornos de extrema incertidumbre buscando 'product-market fit'. Formalizarlas temprano con departamentos rígidos las volvería mecanicistas, matando su capacidad de pivotar rápido en respuesta a los clientes.",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q15",
+      "text": "¿Qué rol juega el concepto de 'Plataformización' en la obsolescencia de empresas tradicionales que solo producen bienes físicos?",
+      "options": ["Las obliga a pintar sus productos de otros colores", "La plataformización cambia la competencia: ya no se compite producto contra producto, sino ecosistema contra producto. La empresa que orquesta la plataforma (ej. Amazon) captura la data y la relación con el cliente, marginando al fabricante tradicional", "Hace que los productos físicos se vuelvan digitales automáticamente", "No tiene ningún impacto en las empresas manufactureras tradicionales"],
+      "correct": 1,
+      "explanation": "Este es el cambio tectónico en el modelo de negocios. Si produces licuadoras (bienes físicos) y las vendes en Amazon, Amazon (la plataforma) es quien conoce los datos del cliente, controla el ecosistema y determina las reglas. El fabricante tradicional se vuelve un simple 'commodity' intercambiable dentro de la red del orquestador.",
+      "reference": "Sesión 11 y Sesión 14",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E17Q16",
+      "text": "Según el modelo de Spotify, si el 'Squad' define EL QUÉ (qué se va a construir) con alta autonomía, ¿qué componente define EL CÓMO (los estándares técnicos) para asegurar que el código no sea un desastre?",
+      "options": ["La Tribu", "El Capítulo (Chapter), que reúne a los especialistas de una misma disciplina (ej. todos los QA) para establecer metodologías, herramientas y estándares de excelencia que aplicarán en sus respectivos squads", "El Gremio", "El CEO de Spotify"],
+      "correct": 1,
+      "explanation": "Esa es la genialidad de la matriz de Spotify. Da autonomía extrema al Squad sobre el producto, pero usa el 'Capítulo' como mecanismo transversal para garantizar la estandarización técnica, la calidad y el desarrollo profesional de la disciplina funcional.",
+      "reference": "Sesión 10, diapositiva 7",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E17Q17",
+      "text": "Si una empresa corporativa adopta el teletrabajo híbrido (3-2) sin modificar su cultura basada en el presentismo ('horas calentando la silla'), ¿cuál será el resultado más probable en el comportamiento de sus líderes?",
+      "options": ["Los líderes se volverán expertos en tecnología de la noche a la mañana", "Instalarán software espía para medir el tiempo que los empleados mueven el mouse, generarán desconfianza mutua y destruirán la ventaja del modelo híbrido por intentar aplicar control analógico en un entorno digital", "Los líderes trabajarán menos horas felices", "No habrá ningún problema y la productividad se triplicará sola"],
+      "correct": 1,
+      "explanation": "Esta es la colisión entre un modelo estructural moderno (híbrido) y una cultura arcaica (control presencial). La tecnología permite monitorear clics, pero esto es 'liderazgo por actividad' virtual (micromanagement tóxico). El diseño híbrido requiere obligatoriamente evolucionar a 'liderazgo por resultados' (confianza + OKRs).",
+      "reference": "Sesión 10, diapositivas 14 y 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q18",
+      "text": "¿Cómo justifica la 'Teoría de la Contingencia' la creación de modelos organizacionales híbridos (Bimodales)?",
+      "options": ["Establece que todas las empresas deben ser idénticas en todas sus partes", "Postula que dado que distintos departamentos operan con tecnologías y entornos distintos (ej. contabilidad es estable/mecanicista; I+D es turbulento/orgánico), la empresa DEBE tener estructuras híbridas diferenciadas internamente para ser efectiva", "Exige que la empresa use solo un tipo de estructura pura para siempre", "Solo recomienda la estructura divisional"],
+      "correct": 1,
+      "explanation": "Lawrence & Lorsch (contingencia) fueron los primeros en observar que las empresas exitosas no eran uniformes internamente. Producción tenía estructura rígida; Ventas era más flexible; I+D era orgánica. La organización no es monolítica: cada subsistema debe adaptarse a su entorno específico, lo que fundamenta el diseño híbrido moderno.",
+      "reference": "Sesión 8, diapositiva 14 y Sesión 11",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E17Q19",
+      "text": "En el contexto de la 'Gig Economy', si una empresa como Rappi o Uber argumenta que es solo una 'empresa de tecnología' y no una 'empresa de transporte/delivery', ¿qué debate de diseño estructural se está produciendo?",
+      "options": ["El debate sobre qué software de mapas usar en la aplicación móvil", "El debate legal y estructural sobre los límites de la organización: ¿los 'gig workers' son empleados subordinados (pertenecen a la estructura interna) o son micro-empresarios clientes de una plataforma digital neutra?", "Un debate sobre el marketing digital en redes sociales", "Un debate sobre el color corporativo de la empresa"],
+      "correct": 1,
+      "explanation": "El caso paradigmático de la Gig Economy: la empresa rediseña la estructura de la industria al orquestar una plataforma, asumiendo cero responsabilidad laboral tradicional y trasladando los costos operativos (vehículos, seguros, salarios fijos) a la multitud autónoma. Es el uso extremo del modelo en red.",
+      "reference": "Sesión 11, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E17Q20",
+      "text": "Considerando todo el curso, ¿cuál de las siguientes afirmaciones resume mejor la filosofía del diseño organizacional contemporáneo?",
+      "options": ["La clave del éxito está en copiar exactamente el organigrama y cultura de las empresas de Silicon Valley sin adaptarlo al contexto peruano", "El mejor diseño es el que minimiza los costos al máximo, independientemente de la estrategia o el entorno", "El diseño organizacional es un proceso continuo e imperfecto de alinear estrategia, estructura, tecnología, personas y cultura; asumiendo trade-offs conscientes para gestionar la eficiencia actual mientras se construye la innovación futura", "La estructura funcional clásica será siempre superior a cualquier modelo ágil o en red"],
+      "correct": 2,
+      "explanation": "La filosofía del curso es integradora: no hay balas de plata ni estructuras perfectas. Todo diseño tiene limitaciones (trade-offs). El liderazgo estratégico implica entender el propio contexto (tamaño, cultura, disrupción tecnológica) para orquestar los elementos (sólidos, líquidos, híbridos) en un sistema coherente y en constante evolución.",
+      "reference": "Resumen General del Curso",
+      "difficulty": "intermediate"
+    }
+  ]
+}

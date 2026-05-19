@@ -1,0 +1,187 @@
+{
+  "id": 3,
+  "title": "Examen 3 - Estructura Funcional en Profundidad",
+  "session": "Sesiones 8 y 9",
+  "questions": [
+    {
+      "id": "E03Q01",
+      "text": "¿Por qué la estructura funcional es la 'más antigua y más común' según el material de estudio?",
+      "options": ["Porque fue inventada por Taylor en 1911","Porque su lógica es simple: reunir a quienes hacen lo mismo para compartir conocimiento, herramientas y supervisión de pares, generando economías de escala","Porque es la que genera mayores ganancias","Porque fue la primera estructura diseñada por Mintzberg"],
+      "correct": 1,
+      "explanation": "Según Daft (2010), la estructura funcional es la más ampliamente usada porque su lógica es simple y efectiva: reunir a quienes hacen lo mismo para compartir conocimiento, herramientas y supervisión de pares, generando economías de escala en cada especialidad.",
+      "reference": "Sesión 9, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E03Q02",
+      "text": "¿Cuándo se convierte el director general en 'cuello de botella' en una estructura funcional?",
+      "options": ["Siempre, independientemente del tamaño","Cuando la empresa crece, diversifica productos o enfrenta un entorno dinámico","Solo cuando el director es inexperto","Cuando hay más de 3 departamentos funcionales"],
+      "correct": 1,
+      "explanation": "En la estructura funcional, la coordinación horizontal entre funciones solo ocurre en la cima (el director general). Cuando la empresa crece o diversifica, el director se convierte en cuello de botella porque toda coordinación pasa por él y no puede absorber esa complejidad.",
+      "reference": "Sesión 9, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q03",
+      "text": "¿Cuál es la estrategia competitiva que mejor se alinea con la estructura funcional?",
+      "options": ["Diferenciación por innovación continua","Diversificación en múltiples mercados","Liderazgo en costos con alta especialización","Expansión geográfica agresiva"],
+      "correct": 2,
+      "explanation": "La estructura funcional se alinea mejor con la estrategia de liderazgo en costos, porque permite máxima eficiencia en cada función especializada. Gloria S.A. es el ejemplo: su ventaja competitiva es producir al menor costo del sector.",
+      "reference": "Sesión 9, diapositiva 7 y 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q04",
+      "text": "¿Cuántos colaboradores tiene aproximadamente Gloria S.A. y cuáles son sus ventas anuales (2023)?",
+      "options": ["Más de 5,000 colaboradores y S/ 2,000 millones","Más de 8,000 colaboradores y S/ 4,200 millones","Más de 10,000 colaboradores y S/ 6,000 millones","Más de 3,000 colaboradores y S/ 1,500 millones"],
+      "correct": 1,
+      "explanation": "Gloria S.A. tiene más de 8,000 colaboradores y registró ventas de S/ 4,200 millones en 2023. Fue fundada en 1941 y tiene presencia en 9 países de LATAM. Es el caso emblemático de estructura funcional en el material.",
+      "reference": "Sesión 9, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q05",
+      "text": "¿Por qué la estructura funcional de Gloria S.A. funciona bien con sus productos lácteos?",
+      "options": ["Porque Gloria tiene presencia internacional en 20 países","Porque Gloria produce básicamente productos maduros con procesos estandarizados, estrategia de liderazgo en costos y entorno relativamente estable","Porque Gloria tiene múltiples líneas de negocio muy distintas","Porque Gloria compite principalmente por innovación continua de producto"],
+      "correct": 1,
+      "explanation": "Gloria usa estructura funcional porque: (1) produce principalmente leche evaporada, fresca, yogur y derivados – productos maduros; (2) su estrategia es liderazgo en costos; (3) opera en entorno relativamente estable. Estos tres factores hacen óptima la estructura funcional.",
+      "reference": "Sesión 9, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q06",
+      "text": "¿Cuál es la 'lección clave' del caso Gloria S.A. para el diseño organizacional?",
+      "options": ["Las empresas grandes siempre deben usar estructura funcional","La estructura funcional de Gloria funciona porque su estrategia, entorno y producto lo permiten; cambiar de estrategia exigiría cambiar la estructura","Las empresas lácteas siempre prefieren estructuras funcionales","El tamaño de la empresa no influye en la elección de estructura"],
+      "correct": 1,
+      "explanation": "La lección clave es que la estructura funcional de Gloria funciona porque su estrategia (liderazgo en costos), entorno (estable) y producto (maduro, pocos SKUs) lo permiten. Si Gloria cambiara de estrategia (por ejemplo, a diversificación), necesitaría cambiar también su estructura.",
+      "reference": "Sesión 9, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q07",
+      "text": "¿Cuál es la limitación de la estructura funcional respecto a la 'responsabilidad difusa'?",
+      "options": ["Que nadie en la organización sabe cuál es su función","Que el resultado final para el cliente no es responsabilidad específica de ningún departamento","Que los jefes funcionales no tienen autoridad sobre sus equipos","Que los empleados no saben a quién reportar"],
+      "correct": 1,
+      "explanation": "En la estructura funcional, la responsabilidad es 'difusa' porque el resultado para el cliente es el producto de la coordinación de múltiples departamentos. Si algo falla, ningún departamento asume la responsabilidad total: Producción culpa a Logística, Logística a Ventas, etc.",
+      "reference": "Sesión 9, diapositiva 7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q08",
+      "text": "¿Qué empresa global usó estructura funcional pura en sus primeras décadas y tuvo que evolucionar al internacionalizarse?",
+      "options": ["Apple Inc.","Toyota Motor Corporation","McDonald's Corporation","Procter & Gamble"],
+      "correct": 1,
+      "explanation": "Toyota es el ejemplo emblemático mencionado: usó estructura funcional pura en sus primeras décadas. Al internacionalizarse, la complejidad la obligó a evolucionar hacia un modelo híbrido funcional-divisional, ilustrando el principio de Chandler.",
+      "reference": "Sesión 9, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q09",
+      "text": "¿Cuándo se debe EVITAR la estructura funcional según el material?",
+      "options": ["Cuando la empresa tiene más de 100 empleados","Cuando la empresa tiene múltiples productos/clientes/regiones, el entorno es turbulento o la coordinación horizontal es frecuente y urgente","Cuando el director general tiene más de 10 años en el cargo","Cuando la empresa compite en precio y no en diferenciación"],
+      "correct": 1,
+      "explanation": "Se debe evitar la estructura funcional cuando: (1) la empresa tiene múltiples productos, clientes o regiones diversas; (2) el entorno es turbulento y requiere respuesta rápida al mercado; (3) la coordinación horizontal entre áreas es frecuente y urgente.",
+      "reference": "Sesión 9, diapositiva 7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q10",
+      "text": "¿Cuántos países de LATAM tiene presencia Gloria S.A.?",
+      "options": ["5 países","7 países","9 países","12 países"],
+      "correct": 2,
+      "explanation": "Gloria S.A. tiene presencia en 9 países de LATAM. Fue fundada en 1941, tiene más de 8,000 colaboradores y registró ventas de S/ 4,200 millones en 2023.",
+      "reference": "Sesión 9, diapositiva 8",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E03Q11",
+      "text": "En la estructura funcional, ¿cómo se genera la 'economía de escala' en el conocimiento?",
+      "options": ["Comprando tecnología más barata por volumen","Los especialistas de la misma función comparten herramientas, metodologías y supervisión de pares, profundizando su expertise","Contratando consultores externos para capacitar a todos los empleados","Reduciendo el número de departamentos al mínimo"],
+      "correct": 1,
+      "explanation": "La economía de escala en la estructura funcional emerge porque todos los especialistas de una función trabajan juntos: comparten herramientas, metodologías y supervisión técnica de pares. Esto acelera el aprendizaje y reduce el costo unitario de desarrollar expertise.",
+      "reference": "Sesión 9, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q12",
+      "text": "¿Cuál es la 'ventaja' de la carrera profesional en una estructura funcional?",
+      "options": ["Los empleados pueden moverse horizontalmente entre departamentos fácilmente","La carrera es clara: el experto sabe cómo ascender dentro de su función especializada","Los empleados pueden ascender sin demostrar competencias técnicas","La empresa garantiza empleo de por vida a todos los especialistas"],
+      "correct": 1,
+      "explanation": "Una ventaja de la estructura funcional es que la carrera profesional es clara: el experto sabe exactamente cómo ascender dentro de su función (junior → senior → jefe de área → gerente funcional). Esto facilita la motivación y retención de especialistas.",
+      "reference": "Sesión 9, diapositiva 7",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E03Q13",
+      "text": "¿Qué significa que la estructura funcional tiene 'respuesta lenta al mercado'?",
+      "options": ["Que el departamento de marketing trabaja despacio","Que cuando el entorno es dinámico, la coordinación solo ocurre en el nivel del director general, creando lentitud para responder a cambios del mercado","Que los empleados no están motivados para atender clientes","Que los productos de la empresa son de baja calidad"],
+      "correct": 1,
+      "explanation": "La respuesta lenta al mercado ocurre porque en la estructura funcional, la coordinación horizontal entre departamentos solo ocurre en la cima (nivel del director general). En entornos dinámicos, las decisiones que requieren coordinación entre áreas tardan mucho en resolverse.",
+      "reference": "Sesión 9, diapositiva 7",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q14",
+      "text": "Si LogiTrans Cargo S.A.C. (empresa de logística con 180 trabajadores) quiere expandirse a nuevos servicios diferenciados (refrigerados, e-commerce y secos), ¿por qué su estructura funcional actual ya no es adecuada?",
+      "options": ["Porque la estructura funcional no funciona en empresas con más de 100 empleados","Porque los tres servicios tienen lógicas tan distintas que requieren coordinación específica que la estructura funcional no puede proveer eficientemente","Porque la estructura funcional no permite tener almacenes en múltiples ciudades","Porque la estructura funcional prohíbe contratar camiones propios"],
+      "correct": 1,
+      "explanation": "El caso LogiTrans ilustra el límite de la estructura funcional: cuando los tres servicios (refrigerado, seco, e-commerce) tienen lógicas de mercado completamente distintas, el director general se satura tratando de coordinar todo. Es el momento de evolucionar hacia una estructura divisional.",
+      "reference": "Sesión 8, diapositiva 17 - Caso LogiTrans",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E03Q15",
+      "text": "¿Cuál de las siguientes afirmaciones sobre la estructura funcional es CORRECTA?",
+      "options": ["La estructura funcional permite gestionar eficientemente múltiples productos muy diferentes","La estructura funcional genera eficiencia técnica alta pero coordinación horizontal lenta","La estructura funcional es la más adecuada para entornos turbulentos","La estructura funcional elimina los conflictos entre departamentos"],
+      "correct": 1,
+      "explanation": "La afirmación correcta es que la estructura funcional genera eficiencia técnica alta (especialistas juntos, economías de escala) pero coordinación horizontal lenta (toda coordinación sube al director general). Esta es la tensión fundamental del modelo.",
+      "reference": "Sesión 9, diapositiva 7",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E03Q16",
+      "text": "En el caso LogiTrans del material, ¿cuántos trabajadores, camiones y almacenes tiene la empresa?",
+      "options": ["100 trabajadores, 30 camiones y 2 almacenes","180 trabajadores, 45 camiones y 3 almacenes (Chiclayo, Piura y Trujillo)","250 trabajadores, 60 camiones y 4 almacenes","50 trabajadores, 20 camiones y 1 almacén"],
+      "correct": 1,
+      "explanation": "Según el caso del material, LogiTrans Cargo S.A.C. cuenta actualmente con 180 trabajadores, 45 camiones propios y 3 almacenes ubicados en Chiclayo, Piura y Trujillo. Fue fundada en 2005 en Chiclayo.",
+      "reference": "Sesión 8, diapositiva 17 - Caso LogiTrans",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E03Q17",
+      "text": "¿Qué problema específico enfrenta LogiTrans Cargo al mantener su estructura funcional con sus nuevos servicios?",
+      "options": ["Los clientes se quejan de precios muy altos","El equipo de refrigerados y el de productos secos compiten por los mismos camiones y personal, y los clientes de e-commerce deben hablar con tres departamentos distintos","Los empleados no tienen las habilidades necesarias para los nuevos servicios","La empresa no puede conseguir financiamiento bancario"],
+      "correct": 1,
+      "explanation": "LogiTrans enfrenta: (1) el equipo de refrigerados y el de secos compiten por los mismos camiones y personal; (2) el equipo de e-commerce tiene necesidades muy distintas; (3) los clientes de e-commerce deben hablar con tres departamentos diferentes. Todo esto son síntomas clásicos de una estructura funcional que ya no sirve.",
+      "reference": "Sesión 8, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E03Q18",
+      "text": "¿Qué año fue fundada Gloria S.A. y en qué ciudad tiene su sede principal?",
+      "options": ["1956, Arequipa","1941, Lima","1960, Trujillo","1935, Callao"],
+      "correct": 1,
+      "explanation": "Gloria S.A. fue fundada en 1941 y tiene su sede principal en Lima. Es la empresa peruana emblemática de estructura funcional en el material, con productos maduros (lácteos) y estrategia de liderazgo en costos.",
+      "reference": "Sesión 9, diapositiva 8",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E03Q19",
+      "text": "¿Cuál de los siguientes escenarios es el MÁS adecuado para aplicar una estructura funcional?",
+      "options": ["Una empresa de tecnología con 15 líneas de producto en 10 países que cambian constantemente","Una empresa farmacéutica mediana con un solo producto estrella, proceso de producción estandarizado y mercado estable","Una startup de delivery que quiere expandirse rápidamente a nuevas ciudades","Una empresa de consultoría que maneja simultáneamente 50 proyectos diferentes"],
+      "correct": 1,
+      "explanation": "La empresa farmacéutica mediana con un solo producto, proceso estandarizado y mercado estable es el escenario ideal para una estructura funcional: un producto único + entorno estable + procesos repetitivos = máxima eficiencia con estructura funcional.",
+      "reference": "Sesión 9, diapositiva 7",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E03Q20",
+      "text": "¿Cuál es la diferencia fundamental en coordinación entre la estructura funcional y la divisional?",
+      "options": ["En la funcional hay más jerarquías que en la divisional","En la funcional la coordinación es vertical (dentro de cada función) y solo horizontal en la cima; en la divisional la coordinación ocurre dentro de cada división por su director","En la funcional los empleados tienen dos jefes y en la divisional solo uno","En la funcional no hay departamentos y en la divisional sí"],
+      "correct": 1,
+      "explanation": "La diferencia clave: en la funcional, el trabajo fluye verticalmente dentro de cada función y la coordinación horizontal solo ocurre en el nivel del director general (cuello de botella). En la divisional, cada división tiene su propio director que coordina todas las funciones dentro de su dominio.",
+      "reference": "Sesiones 8 y 9",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 4,
+  "title": "Examen 4 - Estructura Divisional",
+  "session": "Sesiones 8 y 9",
+  "questions": [
+    {
+      "id": "E04Q01",
+      "text": "¿Cuál es el problema que resuelve la estructura divisional respecto a la estructura funcional?",
+      "options": ["Elimina todos los costos operativos de la empresa","Permite descentralizar la autoridad cuando la coordinación central se vuelve imposible por el crecimiento y diversificación","Simplifica la estructura reduciendo el número de empleados","Elimina la necesidad de tener un director general"],
+      "correct": 1,
+      "explanation": "La estructura divisional resuelve el problema de la estructura funcional cuando la empresa crece y diversifica: la coordinación ya no puede centralizarse en un solo director. Crea divisiones semiautónomas, cada una con su propio director y responsabilidad de resultado (P&L).",
+      "reference": "Sesión 9, diapositiva 10",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q02",
+      "text": "¿Cuáles son las tres variantes principales de la estructura divisional?",
+      "options": ["Por función, por jerarquía y por proceso","Por producto, por cliente y por región geográfica","Por tamaño, por antigüedad y por rentabilidad","Por tecnología, por mercado y por marca"],
+      "correct": 1,
+      "explanation": "Las tres variantes de la estructura divisional son: (1) Por producto: cada división maneja una línea de producto completa. (2) Por cliente: divisiones para segmentos de cliente diferenciados. (3) Por región: divisiones geográficas que adaptan estrategias al mercado local.",
+      "reference": "Sesiones 8 y 9",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q03",
+      "text": "¿Cuáles son las tres divisiones principales de Alicorp S.A.A. según el material?",
+      "options": ["Lácteos, Bebidas y Snacks","Consumo Masivo, Nutrición Animal y Acuicultura","Alimentos, Limpieza y Cuidado Personal","Perú, LATAM y Exportaciones"],
+      "correct": 1,
+      "explanation": "Alicorp divide sus operaciones en tres divisiones: (1) Consumo Masivo (aceites, fideos, harinas, margarinas - su negocio más grande); (2) Nutrición Animal (alimentos balanceados para aves, cerdos, bovinos y mascotas); (3) Acuicultura (alimentos para camarones y otras especies acuícolas).",
+      "reference": "Sesión 9, diapositiva 11",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q04",
+      "text": "¿Qué producto emblemático de Alicorp lidera la división de Consumo Masivo en el mercado de aceites?",
+      "options": ["Bolarin","Don Vittorio","Primor","Nicovita"],
+      "correct": 2,
+      "explanation": "Primor es el aceite emblemático de Alicorp en la división de Consumo Masivo. Otros productos de esta división incluyen Don Vittorio (fideos), Blanca Flor (harina), Bolarin y Opal.",
+      "reference": "Sesión 9, diapositiva 11",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q05",
+      "text": "¿Por qué el BCP organiza sus operaciones en divisiones por cliente (Personal, PYME, Corporativa, Privada)?",
+      "options": ["Porque es obligatorio por regulación de la SBS","Porque los distintos segmentos de cliente tienen necesidades, comportamientos y rentabilidades tan diferentes que requieren equipos especializados y productos totalmente distintos","Porque fue una decisión de la casa matriz internacional","Porque reduce los costos operativos del banco"],
+      "correct": 1,
+      "explanation": "El BCP usa estructura divisional por cliente porque sus segmentos tienen necesidades radicalmente diferentes: Banca Personal (masivo, digital), PYME (asesores de negocios), Corporativa (grandes financiamientos), Privada (gestión de patrimonio ultra personalizada). Un mismo asesor no puede atender eficientemente a todos.",
+      "reference": "Sesión 9, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E04Q06",
+      "text": "¿Qué hace la Banca Privada del BCP que la diferencia radicalmente de la Banca Personal?",
+      "options": ["Ofrece créditos de consumo a tasas más bajas","Realiza gestión de patrimonio para individuos de alto valor neto con asesores personales, inversiones sofisticadas y máxima confidencialidad","Atiende a más clientes por año que cualquier otra división","Tiene más sucursales en todo el Perú"],
+      "correct": 1,
+      "explanation": "La Banca Privada del BCP se diferencia por: gestión de patrimonio para individuos de alto valor neto, asesores personales dedicados, inversiones sofisticadas y confidencialidad máxima. Es ultra personalizada, mientras la Banca Personal es masiva y digital.",
+      "reference": "Sesión 9, diapositiva 12",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E04Q07",
+      "text": "¿Por qué LATAM Airlines usa una estructura divisional geográfica con aerolíneas casi independientes por país?",
+      "options": ["Para maximizar la eficiencia operativa de su flota de aviones","Porque cada mercado tiene regulaciones, competidores, monedas y demandas de viaje completamente distintas","Para evitar impuestos en cada país donde opera","Porque fue exigido por la IATA (asociación de aerolíneas)"],
+      "correct": 1,
+      "explanation": "LATAM opera con divisiones geográficas porque cada mercado es radicalmente diferente: distintos reguladores (MTC Perú, DGAC Chile, ANAC Brasil), distintas monedas, distintos competidores (SKY en Perú, Gol en Brasil, Avianca en Colombia) y distintas demandas locales de viaje.",
+      "reference": "Sesión 9, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E04Q08",
+      "text": "¿Cuál es la sede corporativa de LATAM Airlines Group y cuál es su hub principal?",
+      "options": ["Lima, Perú","Ciudad de México, México","Santiago de Chile (sede corporativa y hub principal)","Buenos Aires, Argentina"],
+      "correct": 2,
+      "explanation": "La sede corporativa de LATAM Airlines Group está en Santiago de Chile, que también es su principal hub de operaciones. Desde allí controla la marca, estrategia de red, flota y finanzas globales, mientras las divisiones gestionan sus operaciones localmente.",
+      "reference": "Sesión 9, diapositiva 13",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q09",
+      "text": "¿Cuál es la principal LIMITACIÓN de la estructura divisional?",
+      "options": ["Los empleados no saben a quién reportar","Cada división tiende a duplicar funciones (marketing, finanzas, operaciones) que en la estructura funcional serían compartidas","No permite gestionar múltiples productos","El director general no tiene control sobre ninguna división"],
+      "correct": 1,
+      "explanation": "La principal limitación de la estructura divisional es la duplicación de funciones: cada división tiene su propio marketing, finanzas, RRHH, etc. Esto genera mayor costo total comparado con la estructura funcional donde esas funciones son compartidas y centralizadas.",
+      "reference": "Sesión 9, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E04Q10",
+      "text": "¿Cuántos colaboradores tiene Alicorp y cuánto fueron sus ventas en 2023?",
+      "options": ["Más de 5,000 colaboradores y S/ 6,000 millones","Más de 9,000 colaboradores y S/ 9,500 millones","Más de 15,000 colaboradores y S/ 12,000 millones","Más de 4,000 colaboradores y S/ 5,000 millones"],
+      "correct": 1,
+      "explanation": "Alicorp S.A.A. tiene más de 9,000 colaboradores y registró ventas de S/ 9,500 millones en 2023. Opera en 12 países de LATAM y es líder en 5 categorías de consumo masivo.",
+      "reference": "Sesión 9, diapositiva 11",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q11",
+      "text": "¿Qué significa que cada división de Alicorp tiene 'P&L propio'?",
+      "options": ["Que cada división tiene su propia sede física","Que cada división tiene responsabilidad completa sobre sus ganancias y pérdidas (Profit & Loss), funcionando como una empresa semi-autónoma","Que cada división puede cotizar en bolsa de forma independiente","Que cada división maneja su propia contabilidad sin control de la sede central"],
+      "correct": 1,
+      "explanation": "P&L (Profit & Loss) propio significa que cada división tiene responsabilidad completa sobre sus ingresos, costos y resultado financiero. El gerente divisional rinde cuentas por la rentabilidad de su división como si fuera una empresa en miniatura dentro del grupo.",
+      "reference": "Sesión 9, diapositiva 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E04Q12",
+      "text": "¿Cuándo usar la variante divisional 'por producto' según el material?",
+      "options": ["Cuando todos los productos son similares y se venden en el mismo mercado","Cuando los productos son tan distintos entre sí que requieren equipos, procesos y marketing específicos","Cuando la empresa solo tiene presencia en un país","Cuando los clientes son todos iguales en sus necesidades"],
+      "correct": 1,
+      "explanation": "La variante divisional por producto se usa cuando los productos son tan distintos entre sí que requieren equipos dedicados, procesos específicos y marketing diferenciado. Alicorp es el ejemplo: consumo masivo, nutrición animal y acuicultura tienen lógicas de mercado completamente diferentes.",
+      "reference": "Sesión 9, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E04Q13",
+      "text": "¿Qué función cumple la sede central de Alicorp respecto a sus divisiones?",
+      "options": ["Gestiona directamente todas las operaciones de cada división","Controla estrategia corporativa y asignación de capital entre divisiones, mientras las divisiones se encargan de la ejecución","Solo maneja las relaciones públicas del grupo","Solo aprueba los presupuestos anuales"],
+      "correct": 1,
+      "explanation": "En la estructura divisional de Alicorp, la sede central en Lima controla la estrategia corporativa y la asignación de capital entre divisiones. Las divisiones (Consumo Masivo, Nutrición Animal, Acuicultura) se encargan de la ejecución dentro de su dominio con P&L propio.",
+      "reference": "Sesión 9, diapositiva 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E04Q14",
+      "text": "¿Cuál es el producto de Alicorp que lidera el mercado de acuicultura en Ecuador?",
+      "options": ["Primor Acuicultura","Don Vittorio Aqua","Nicovita Acuicultura","Alimaster Aqua"],
+      "correct": 2,
+      "explanation": "Nicovita Acuicultura es el producto de Alicorp que lidera el mercado acuícola en Ecuador. La división de Acuicultura de Alicorp es su negocio de mayor crecimiento y su principal apuesta de expansión en LATAM para 2025-2030.",
+      "reference": "Sesión 9, diapositiva 11",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q15",
+      "text": "¿Por qué no puede un asesor de Banca Privada del BCP atender eficientemente a un cliente PYME?",
+      "options": ["Porque los horarios de atención son diferentes","Porque las necesidades, los productos y la rentabilidad son tan distintas que requieren especialización total","Porque el banco no lo permite por regulación interna","Porque los sistemas informáticos son incompatibles"],
+      "correct": 1,
+      "explanation": "El ejemplo del BCP ilustra por qué la divisional por cliente funciona: la Banca Privada atiende con asesoría ultra personalizada de patrimonio a individuos de alto valor neto, mientras la Banca PYME requiere análisis de negocios específicos. Las necesidades, productos y rentabilidad son radicalmente diferentes.",
+      "reference": "Sesión 9, diapositiva 12",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q16",
+      "text": "¿Cuál es el riesgo de 'competencia interna' en la estructura divisional?",
+      "options": ["Que los empleados compitan por los mismos puestos de trabajo","Que las divisiones compitan entre sí por recursos corporativos (capital, talento, prioridad estratégica) en lugar de colaborar","Que el director general no pueda controlar a los directores divisionales","Que los productos de distintas divisiones se canibalicen en el mercado"],
+      "correct": 1,
+      "explanation": "El riesgo de competencia interna ocurre cuando las divisiones compiten por recursos corporativos (capital de inversión, talento clave, prioridad en la agenda del CEO) en lugar de colaborar. Esto puede crear conflictos internos que reducen la eficiencia del grupo.",
+      "reference": "Sesión 9, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E04Q17",
+      "text": "¿Cuántos países opera LATAM Airlines con divisiones geográficas según el material?",
+      "options": ["4 países","6 países","8 países","10 países"],
+      "correct": 1,
+      "explanation": "Según el material, LATAM Airlines opera en 6 países con divisiones geográficas: Perú (sede Lima), Chile (sede Santiago), Brasil (sede Sao Paulo), Colombia (sede Bogotá), y otros mercados de LATAM. Chile es el hub principal del grupo.",
+      "reference": "Sesión 9, diapositiva 13",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q18",
+      "text": "¿Cuál es el competidor principal de LATAM Airlines en el mercado peruano según el material?",
+      "options": ["Avianca","Gol","SKY","Copa Airlines"],
+      "correct": 2,
+      "explanation": "Según el material, el competidor principal de LATAM Airlines Perú es SKY. En Brasil el competidor es Gol, y en Colombia es Avianca. Cada mercado tiene su propia dinámica competitiva, lo que justifica las divisiones geográficas.",
+      "reference": "Sesión 9, diapositiva 13",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q19",
+      "text": "¿En qué año fue fundada Alicorp S.A.A.?",
+      "options": ["1941","1956","1969","1975"],
+      "correct": 1,
+      "explanation": "Alicorp S.A.A. fue fundada en 1956, en Lima, Perú. Tiene presencia en 12 países de LATAM, más de 9,000 colaboradores y ventas de S/ 9,500 millones (2023).",
+      "reference": "Sesión 9, diapositiva 11",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E04Q20",
+      "text": "¿Cuándo es más adecuado usar la estructura divisional geográfica según el material?",
+      "options": ["Cuando todos los mercados donde opera la empresa son culturalmente similares","Cuando las diferencias regulatorias, culturales o logísticas entre zonas son tan significativas que una sola estructura centralizada no puede gestionarlas eficientemente","Cuando la empresa quiere reducir costos duplicando funciones","Cuando la empresa solo tiene un producto para vender"],
+      "correct": 1,
+      "explanation": "La estructura divisional geográfica es adecuada cuando las diferencias regulatorias, culturales o logísticas entre zonas son significativas. LATAM Airlines es el ejemplo: cada país tiene su propio regulador, moneda, competidores y demanda de viaje.",
+      "reference": "Sesión 9, diapositiva 14",
+      "difficulty": "intermediate"
+    }
+  ]
+}

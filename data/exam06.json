@@ -1,0 +1,187 @@
+{
+  "id": 6,
+  "title": "Examen 6 - Organizaciones Ágiles: Concepto y Principios",
+  "session": "Sesión 10",
+  "questions": [
+    {
+      "id": "E06Q01",
+      "text": "¿Cuál es la definición de organización ágil según McKinsey & Company (2018)?",
+      "options": ["Una organización que usa metodología Scrum en su departamento de TI","Aquella que puede rediseñarse a sí misma continuamente de manera dinámica, ordenada y funcional, en lugar de esperar para reestructurarse como respuesta a grandes disrupciones","Una empresa que trabaja exclusivamente en modalidad remota","Una organización con menos de 50 empleados que puede adaptarse rápidamente"],
+      "correct": 1,
+      "explanation": "McKinsey (2018) define organización ágil como aquella que puede rediseñarse a sí misma continuamente de manera dinámica, ordenada y funcional, en lugar de esperar para reestructurarse de vez en cuando como respuesta a grandes disrupciones del entorno.",
+      "reference": "Sesión 10, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q02",
+      "text": "¿Dónde y cuándo nació el Manifiesto Ágil?",
+      "options": ["En Silicon Valley, California, en 1995","En Snowbird, Utah, en febrero de 2001, cuando 17 desarrolladores de software se reunieron","En Cambridge, Massachusetts, en 1999","En Tokio, Japón, en 2005"],
+      "correct": 1,
+      "explanation": "El Manifiesto Ágil fue redactado en febrero de 2001, cuando 17 desarrolladores de software se reunieron en Snowbird, Utah. Estaban frustrados por proyectos que fallaban porque seguían metodologías rígidas en entornos cambiantes.",
+      "reference": "Sesión 10, diapositivas 5 y 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q03",
+      "text": "¿Cuántos desarrolladores redactaron el Manifiesto Ágil en 2001?",
+      "options": ["7 desarrolladores","12 desarrolladores","17 desarrolladores","25 desarrolladores"],
+      "correct": 2,
+      "explanation": "El Manifiesto Ágil fue redactado por 17 desarrolladores de software que se reunieron en Snowbird, Utah, en febrero de 2001. Transformaron la gestión de proyectos y organizaciones en todo el mundo con sus 4 valores y 12 principios.",
+      "reference": "Sesión 10, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q04",
+      "text": "¿Cuáles son los 4 valores del Manifiesto Ágil?",
+      "options": ["Velocidad, calidad, innovación y colaboración","Individuos e interacciones, software funcionando, colaboración con el cliente, y responder al cambio (sobre procesos, documentación, contratos y plan rígido respectivamente)","Eficiencia, flexibilidad, adaptabilidad y escalabilidad","Autonomía, transparencia, responsabilidad e iteración"],
+      "correct": 1,
+      "explanation": "Los 4 valores del Manifiesto Ágil son: (1) Individuos e interacciones SOBRE procesos y herramientas; (2) Software funcionando SOBRE documentación exhaustiva; (3) Colaboración con el cliente SOBRE negociación de contratos; (4) Responder al cambio SOBRE seguir un plan.",
+      "reference": "Sesión 10, diapositiva 6",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q05",
+      "text": "¿Qué significa el valor ágil 'responder al cambio sobre seguir un plan'?",
+      "options": ["Que las empresas ágiles no planifican nunca","Un plan es una hipótesis sobre el futuro, no una certeza; cuando el entorno cambia, la organización ágil ajusta el rumbo rápidamente en lugar de seguir un plan que ya perdió vigencia","Que el equipo puede cambiar de objetivos en cualquier momento sin justificación","Que los planes son útiles pero nunca se deben ejecutar"],
+      "correct": 1,
+      "explanation": "Este valor ágil reconoce que 'un plan es una hipótesis sobre el futuro, no una certeza'. En entornos VUCA (Volatilidad, Incertidumbre, Complejidad, Ambigüedad), la organización ágil ajusta el rumbo rápidamente cuando el entorno cambia, en lugar de seguir ciegamente un plan obsoleto.",
+      "reference": "Sesión 10, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E06Q06",
+      "text": "¿Qué significa VUCA en el contexto de la agilidad organizacional?",
+      "options": ["Very Unique Complex Architecture","Volatile, Uncertain, Complex, Ambiguous (Volátil, Incierto, Complejo, Ambiguo)","Virtual, Universal, Connected, Automated","Value, Utility, Cost, Agility"],
+      "correct": 1,
+      "explanation": "VUCA significa Volatile (Volátil), Uncertain (Incierto), Complex (Complejo), Ambiguous (Ambiguo). Es el término que describe el entorno actual en el que operan las organizaciones, donde la agilidad organizacional se convierte en una respuesta esencial.",
+      "reference": "Sesión 10, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q07",
+      "text": "¿Cuál es la diferencia fundamental entre una organización tradicional y una ágil en cuanto a toma de decisiones?",
+      "options": ["En la tradicional las decisiones las toma el área de TI; en la ágil las toma el CEO","En la tradicional las decisiones son centralizadas y lentas; en la ágil son descentralizadas y rápidas","En la tradicional las decisiones son informales; en la ágil son formales y documentadas","En la tradicional cualquier empleado decide; en la ágil solo el equipo directivo"],
+      "correct": 1,
+      "explanation": "La diferencia clave: en la organización tradicional las decisiones son centralizadas (solo el jefe decide) y lentas. En la organización ágil son descentralizadas (el equipo decide) y rápidas. Esto permite mayor velocidad de respuesta al mercado.",
+      "reference": "Sesión 10, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q08",
+      "text": "¿Cómo trata el error una organización ágil vs. una organización tradicional?",
+      "options": ["Las ágiles penalizan el error igual que las tradicionales","En la tradicional el error se penaliza y oculta; en la ágil es fuente de aprendizaje","Las ágiles no cometen errores porque planifican mejor","Las ágiles ignoran los errores porque iteran rápidamente"],
+      "correct": 1,
+      "explanation": "En la organización tradicional, el error se penaliza y oculta (cultura del miedo). En la organización ágil, el error es una fuente de aprendizaje que permite mejorar en las siguientes iteraciones. Este cambio cultural es fundamental para la agilidad.",
+      "reference": "Sesión 10, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E06Q09",
+      "text": "¿Cuál fue el resultado de la transformación ágil de Yape (BCP) en términos de usuarios?",
+      "options": ["Yape alcanzó 1 millón de usuarios en 2023","Yape superó 12 millones de usuarios en 2023 y tiene el NPS número 1 del sector bancario peruano","Yape alcanzó 5 millones de usuarios en 2023","Yape tiene 8 millones de usuarios en toda América Latina"],
+      "correct": 1,
+      "explanation": "El BCP adoptó squads y tribus para Yape, con más de 200 squads multifuncionales, reduciendo el tiempo de lanzamiento de nuevas funciones de 6 meses a 2 semanas. Resultado: Yape superó 12 millones de usuarios en 2023 y tiene el NPS número 1 del sector bancario peruano.",
+      "reference": "Sesión 10, diapositiva 9",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E06Q10",
+      "text": "¿Cuánto se redujo el tiempo de apertura de cuentas digitales en Interbank con su transformación ágil?",
+      "options": ["Reducción del 20%","Reducción del 40%","Reducción del 60%","Reducción del 80%"],
+      "correct": 1,
+      "explanation": "Interbank transformó su estructura en squads autónomos por 'journeys' del cliente. Resultado: reducción del 40% en tiempo de apertura de cuentas digitales, y su app fue calificada como la mejor experiencia bancaria digital del Perú en 2022-2023.",
+      "reference": "Sesión 10, diapositiva 9",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E06Q11",
+      "text": "¿Cuál fue el resultado de la transformación ágil de Rimac Seguros en la resolución de siniestros?",
+      "options": ["Reducción del 20% en tiempo de resolución e índice de satisfacción del 75%","Reducción del 35% en tiempo de resolución de siniestros e índice de satisfacción subió de 72% a 89% en 18 meses","Reducción del 50% en tiempo y satisfacción del 95%","Reducción del 15% en tiempo y satisfacción del 80%"],
+      "correct": 1,
+      "explanation": "Rimac Seguros implementó Scrum en equipos de tecnología y servicio al cliente (sprints de 2 semanas con retrospectivas obligatorias, equipos de 8 personas con Scrum Master dedicado). Resultado: reducción del 35% en tiempo de resolución de siniestros e índice de satisfacción subió de 72% a 89% en 18 meses.",
+      "reference": "Sesión 10, diapositiva 9",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E06Q12",
+      "text": "¿Cuál es el 'dato revelador' sobre las tres empresas peruanas que lideraron la transformación ágil (BCP, Interbank, Rimac)?",
+      "options": ["Las tres empresas contrataron a consultoras extranjeras para liderar el proceso","Las tres comparten un patrón común: la transformación ágil la lideró el CEO personalmente, no el área de TI","Las tres comenzaron su transformación ágil en el mismo año","Las tres usaron exactamente el mismo modelo de squads"],
+      "correct": 1,
+      "explanation": "El 'dato revelador' del material es que BCP, Interbank y Rimac comparten un patrón: la transformación ágil la lideró el CEO personalmente, no el área de TI. Esto demuestra que la agilidad es una decisión estratégica, no tecnológica.",
+      "reference": "Sesión 10, diapositiva 9",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E06Q13",
+      "text": "¿Qué porcentaje de empresas del mundo son completamente remotas según Owl Labs (2023)?",
+      "options": ["5%","8%","16%","25%"],
+      "correct": 2,
+      "explanation": "Según Owl Labs (2023), el 16% de las empresas del mundo son completamente remotas. Hace 5 años esa cifra era menos del 1%. El trabajo remoto pasó de excepción marginal a modelo organizacional completo en pocos años.",
+      "reference": "Sesión 10, diapositiva 3",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q14",
+      "text": "¿Cuál es el costo anual estimado de rotación laboral en Perú atribuido a la falta de flexibilidad según IPSOS Perú (2023)?",
+      "options": ["S/ 500 millones","S/ 1,000 millones","S/ 2,200 millones","S/ 5,000 millones"],
+      "correct": 2,
+      "explanation": "Según IPSOS Perú (2023), el costo anual estimado de rotación laboral en Perú atribuido a la falta de flexibilidad es de S/ 2,200 millones. Esto subraya la importancia económica de las políticas de trabajo flexible para las empresas peruanas.",
+      "reference": "Sesión 10, diapositiva 3",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q15",
+      "text": "¿Cuántos minutos adicionales al día trabajan en promedio los empleados remotos según Harvard (2021)?",
+      "options": ["15 minutos más","30 minutos más","48 minutos más","90 minutos más"],
+      "correct": 2,
+      "explanation": "Según Harvard (2021), los empleados remotos trabajan en promedio 48 minutos más al día. Esto se debe a la presión de estar siempre disponibles y la dificultad de separar el trabajo de la vida personal en el entorno doméstico.",
+      "reference": "Sesión 10, diapositiva 17",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E06Q16",
+      "text": "¿Cuál fue el principio central que motivó la creación del Manifiesto Ágil en lugar del modelo 'waterfall'?",
+      "options": ["El modelo waterfall era demasiado costoso económicamente","En lugar de planificar todo al principio y entregar al final, mejor entregar algo funcional cada 2 semanas, recibir retroalimentación y ajustar: iteración sobre planificación","El modelo waterfall no podía usarse en proyectos de software","El modelo waterfall requería demasiados empleados"],
+      "correct": 1,
+      "explanation": "El Manifiesto Ágil surgió como respuesta al modelo waterfall (cascada), que planificaba todo al inicio y entregaba el producto al final. El principio central: entregar algo funcional cada 2 semanas (sprints), recibir retroalimentación y ajustar. Iteración sobre planificación rígida.",
+      "reference": "Sesión 10, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E06Q17",
+      "text": "¿Qué significa el principio ágil 'individuos e interacciones sobre procesos y herramientas'?",
+      "options": ["Que los procesos y herramientas no son importantes en ninguna circunstancia","Las personas y sus conversaciones generan más valor que seguir un manual al pie de la letra; el juicio humano supera al procedimiento en contextos complejos","Que las herramientas tecnológicas son el único factor de éxito","Que los procesos formales deben eliminarse completamente"],
+      "correct": 1,
+      "explanation": "Este valor ágil establece que las personas y sus conversaciones generan más valor que seguir un manual al pie de la letra. Las herramientas sirven a las personas, no al revés. En contextos complejos, el juicio humano supera al procedimiento estandarizado.",
+      "reference": "Sesión 10, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E06Q18",
+      "text": "¿Cuántos squads multifuncionales tiene BCP para el desarrollo de Yape?",
+      "options": ["Más de 50 squads","Más de 100 squads","Más de 200 squads","Más de 500 squads"],
+      "correct": 2,
+      "explanation": "BCP tiene más de 200 squads multifuncionales trabajando en Yape y en su transformación digital. Con esta estructura, redujo el tiempo de lanzamiento de nuevas funciones de 6 meses a 2 semanas.",
+      "reference": "Sesión 10, diapositiva 9",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q19",
+      "text": "¿Qué porcentaje de trabajadores remotos reporta mayor productividad en casa que en la oficina según Stanford University (Bloom et al., 2022)?",
+      "options": ["45%","60%","77%","90%"],
+      "correct": 2,
+      "explanation": "Según la investigación de Stanford University (Bloom et al., 2022), el 77% de los trabajadores remotos reportan mayor productividad en casa que en la oficina. Este dato contradice el miedo gerencial a que el trabajo remoto reduce la productividad.",
+      "reference": "Sesión 10, diapositiva 3",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E06Q20",
+      "text": "¿Cuál es el porcentaje de empleados de conocimiento que puede trabajar de forma híbrida según McKinsey (2023)?",
+      "options": ["35%","45%","58%","72%"],
+      "correct": 2,
+      "explanation": "Según McKinsey (2023), el 58% de empleados de conocimiento puede trabajar de forma híbrida. El debate ya no es si hacerlo, sino cómo hacerlo bien. El trabajo híbrido se ha consolidado como el nuevo estándar para trabajos de conocimiento.",
+      "reference": "Sesión 10, diapositiva 11",
+      "difficulty": "basic"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "id": 12,
+  "title": "Examen 12 - Contingencia y Factores de Diseño Organizacional",
+  "session": "Sesión 8",
+  "questions": [
+    {
+      "id": "E12Q01",
+      "text": "¿Cuáles son los 5 factores de contingencia que determinan la estructura óptima?",
+      "options": ["Precio, producto, plaza, promoción y personas","Estrategia, tamaño, entorno/turbulencia, tecnología de producción y cultura organizacional","Rentabilidad, liquidez, solvencia, eficiencia y crecimiento","Solo tamaño y tecnología según Lawrence & Lorsch"],
+      "correct": 1,
+      "explanation": "Los 5 factores de contingencia son: (1) Estrategia organizacional (Chandler: estructura sigue a estrategia); (2) Tamaño (mayor tamaño → mayor formalización); (3) Entorno y turbulencia (Burns & Stalker: estable→mecanicista, turbulento→orgánica); (4) Tecnología de producción (Woodward); (5) Cultura organizacional.",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q02",
+      "text": "Según Burns & Stalker (1961), ¿qué tipo de estructura corresponde a un entorno estable y predecible?",
+      "options": ["Estructura orgánica, flexible y descentralizada","Estructura mecanicista: funcional, formalizada y centralizada","Estructura matricial con doble cadena de mando","Estructura en red con socios externos"],
+      "correct": 1,
+      "explanation": "Burns & Stalker (1961) encontraron: entorno estable → estructura mecanicista (funcional, formalizada, centralizada, con reglas claras). Entorno turbulento → estructura orgánica (flexible, descentralizada, como matricial o en red). La adecuación entre entorno y estructura determina el desempeño.",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q03",
+      "text": "¿Qué implica el factor de contingencia 'tamaño' en el diseño organizacional?",
+      "options": ["A mayor tamaño, siempre menos niveles jerárquicos","A mayor tamaño, mayor necesidad de formalización y especialización; una startup de 5 personas se coordina informalmente, una empresa de 5,000 necesita procedimientos escritos y jerarquías claras","El tamaño no influye en la estructura organizacional","A mayor tamaño, siempre se debe usar estructura matricial"],
+      "correct": 1,
+      "explanation": "El factor tamaño implica: a mayor tamaño, mayor necesidad de formalización y especialización. Una startup de 5 personas puede coordinarse con ajuste mutuo informal; una empresa de 5,000 necesita procedimientos escritos, roles claros y jerarquías formales para funcionar.",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E12Q04",
+      "text": "¿Por qué la cultura organizacional es un factor de contingencia crítico para el diseño estructural?",
+      "options": ["Porque la cultura determina los salarios de los empleados","Una cultura fuertemente jerárquica resistirá estructuras planas o matriciales; la estructura debe ser culturalmente compatible para funcionar, no se puede imponer sin cambio cultural paralelo","Porque la cultura solo importa en empresas familiares","Porque la cultura determina qué tecnología puede usar la empresa"],
+      "correct": 1,
+      "explanation": "La cultura es un factor crítico porque una estructura que choca con la cultura organizacional simplemente no funciona en la práctica. Una cultura fuertemente jerárquica resistirá activamente estructuras planas o matriciales. Por eso, el cambio estructural siempre debe ir acompañado de gestión del cambio cultural.",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q05",
+      "text": "¿Qué estudió Woodward (1965) y cuál fue su contribución a la teoría de la contingencia?",
+      "options": ["Estudió 500 empresas japonesas y descubrió que la cultura es el único factor que importa","Estudió 100 empresas británicas y descubrió que el tipo de tecnología de producción determina la estructura óptima: producción unitaria→orgánica, masiva→mecanicista, continua→orgánica","Estudió 1,000 empresas americanas y concluyó que el tamaño es el único factor relevante","Estudió 50 empresas alemanas y demostró que la estrategia no importa"],
+      "correct": 1,
+      "explanation": "Woodward (1965) estudió 100 empresas británicas y descubrió que la tecnología de producción determina la estructura óptima: producción unitaria (artesanal) → estructura orgánica; producción masiva (estandarizada) → estructura mecanicista; producción continua (refinerías) → estructura orgánica nuevamente.",
+      "reference": "Sesión 8 y Sesión 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q06",
+      "text": "Aplicando la teoría de contingencia: ¿qué estructura sería más adecuada para una empresa de consultoría de TI con 50 ingenieros especializados que trabajan en múltiples proyectos simultáneos para distintos clientes?",
+      "options": ["Funcional pura: todos los ingenieros en un solo departamento","Matricial: combina la especialización funcional (tipos de tecnología) con la orientación al proyecto/cliente, ideal para proyectos complejos con alta especialización","Divisional geográfica: dividir por regiones del Perú","En red: subcontratar a todos los ingenieros"],
+      "correct": 1,
+      "explanation": "Aplicando la teoría de contingencia: empresa de consultoría TI con múltiples proyectos simultáneos, alta especialización y orientación al cliente → estructura matricial. Necesita la eficiencia de especialistas juntos (funcional) Y la coordinación por proyecto/cliente (divisional). La matricial resuelve exactamente esta tensión.",
+      "reference": "Sesión 8 y Sesión 9",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E12Q07",
+      "text": "¿Cuál es la evolución estructural de Interbank descrita en el material de la sesión 8?",
+      "options": ["Siempre ha tenido la misma estructura funcional desde su fundación","Antes de 2015: funcional clásica; 2015-2019: divisional por cliente (Personal, PYME, Corporativa); 2020 en adelante: híbrida + ágil con squads para productos digitales","Empezó como empresa en red y evolucionó a funcional","Solo ha tenido estructura matricial desde 1990"],
+      "correct": 1,
+      "explanation": "La evolución de Interbank según el material: Antes de 2015: funcional clásica (departamentos reportando al CEO, lenta respuesta). 2015-2019: divisional por cliente (Personal, PYME, Corporativa). 2020 en adelante: híbrida + ágil (squads multifuncionales para productos digitales como Yape, APP Interbank).",
+      "reference": "Sesión 8, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q08",
+      "text": "¿Por qué Interbank cambió su estructura en 2020 según el material?",
+      "options": ["Por una fusión con un banco internacional","Porque la pandemia obligó a todos los bancos a cambiar","Porque su estrategia de diferenciación digital exigía una estructura capaz de innovar rápido: la estructura debe acompañar a la estrategia (Chandler)","Por una nueva regulación de la SBS"],
+      "correct": 2,
+      "explanation": "El material explica que Interbank no cambió su estructura por moda sino porque su estrategia de diferenciación digital exigía una estructura capaz de innovar rápido. Esto ilustra el principio de Chandler: la estructura debe acompañar a la estrategia. La nueva estructura de squads permite innovar en semanas, no en meses.",
+      "reference": "Sesión 8, diapositiva 15",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q09",
+      "text": "¿Qué es una estructura 'orgánica' según la teoría de Burns & Stalker?",
+      "options": ["Una organización que produce productos orgánicos o ecológicos","Una estructura flexible, descentralizada, con comunicación lateral, roles adaptables y baja formalización; adecuada para entornos turbulentos e innovadores","Una estructura con muchos niveles jerárquicos y alta formalización","Una organización sin fines de lucro"],
+      "correct": 1,
+      "explanation": "Una estructura orgánica (Burns & Stalker) es: flexible, descentralizada, con comunicación lateral y vertical, roles que se adaptan según las necesidades, baja formalización y alta autonomía. Es adecuada para entornos turbulentos donde la innovación y la adaptación rápida son críticas.",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q10",
+      "text": "¿Qué es una estructura 'mecanicista' y en qué entorno es adecuada?",
+      "options": ["Una estructura que usa maquinaria industrial avanzada","Una estructura con alta formalización, centralización, especialización y muchos niveles jerárquicos; adecuada para entornos estables donde la eficiencia operativa es prioritaria","Una estructura sin ningún procedimiento escrito","Una estructura solo para empresas manufactureras"],
+      "correct": 1,
+      "explanation": "Una estructura mecanicista: alta formalización (muchos procedimientos escritos), centralización (decisiones en la cima), alta especialización, muchos niveles jerárquicos. Es adecuada para entornos estables donde la eficiencia operativa es prioridad (ej: McDonald's, SUNAT, Gloria S.A.).",
+      "reference": "Sesión 8, diapositiva 14",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q11",
+      "text": "¿Por qué 'la estructura es el esqueleto que sostiene a la organización' es importante para Ingeniería de Sistemas?",
+      "options": ["Porque los ingenieros diseñan organigramas para las empresas","Porque define cómo se organizan los proyectos tecnológicos, cómo se integran los equipos de desarrollo y cómo se gobierna la información: factores críticos para el trabajo en TI","Porque los ingenieros de sistemas solo trabajan en departamentos de TI","Porque la estructura determina los salarios de los profesionales de TI"],
+      "correct": 1,
+      "explanation": "Para los estudiantes de Ingeniería de Sistemas, la estructura es especialmente relevante porque define: cómo se organizan los proyectos tecnológicos (¿funcional? ¿matricial? ¿ágil?), cómo se integran los equipos de desarrollo (¿squads? ¿silos funcionales?), y cómo se gobierna la información.",
+      "reference": "Sesión 8, diapositiva 4",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E12Q12",
+      "text": "¿Qué concluye la investigación de McKinsey & Company (2023) sobre la estructura Divisional en comparación con las demás?",
+      "options": ["La divisional es la mejor en todos los indicadores de desempeño","La divisional equilibra velocidad de respuesta y eficiencia de costos: no lidera en ningún criterio pero tampoco falla en ninguno; es la opción más 'segura' para organizaciones grandes y diversificadas","La divisional es la peor en todos los indicadores","La divisional solo funciona para empresas de más de 10,000 empleados"],
+      "correct": 1,
+      "explanation": "McKinsey (2023) encontró que la estructura Divisional equilibra ambos criterios: no lidera en velocidad de respuesta al cliente ni en eficiencia de costos, pero tampoco falla en ninguno. Es la opción más 'segura' para organizaciones grandes y diversificadas que necesitan balance.",
+      "reference": "Sesión 8, diapositiva 16",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q13",
+      "text": "En el caso de LogiTrans, ¿qué factores de contingencia justifican cambiar de estructura funcional a divisional?",
+      "options": ["Solo el tamaño de la empresa","Estrategia (diversificación a nuevos servicios: refrigerados, e-commerce, secos), tecnología (cadena de frío requiere procesos distintos) y entorno (nuevos clientes con necesidades muy diferentes)","Solo la presión de la competencia","Solo la regulación del gobierno sobre transporte"],
+      "correct": 1,
+      "explanation": "LogiTrans debe cambiar porque múltiples factores de contingencia lo exigen: (1) Estrategia: se diversificó de productos secos a refrigerados y e-commerce; (2) Tecnología: la cadena de frío requiere equipos y procesos distintos; (3) Entorno: clientes de e-commerce tienen necesidades completamente distintas a los clientes tradicionales.",
+      "reference": "Sesión 8, diapositivas 17-18",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E12Q14",
+      "text": "¿Qué es la 'organización ambidiestra' según los tipos de estructura emergentes?",
+      "options": ["Una organización dirigida por dos CEOs simultáneamente","Mantiene operaciones eficientes (explotación del negocio actual) mientras innova radicalmente (exploración de nuevos negocios); dos lógicas coexisten en tensión productiva","Una organización que trabaja en dos turnos diferentes","Una empresa que tiene sede en dos países"],
+      "correct": 1,
+      "explanation": "La organización ambidiestra mantiene dos modos simultáneos: explotación (operaciones eficientes del negocio actual, maximizando lo que ya funciona) y exploración (innovación radical, desarrollando los negocios del futuro). Estas dos lógicas coexisten en tensión productiva dentro de la misma organización.",
+      "reference": "Sesión 8, diapositiva 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q15",
+      "text": "¿Qué es una 'organización modular' según las formas organizacionales del siglo XXI?",
+      "options": ["Una organización dividida en módulos de software","Subcontrata componentes clave y solo ensambla el producto final; ejemplo clásico: Apple fabrica con Foxconn","Una organización con múltiples oficinas separadas","Una organización que produce por módulos o partes intercambiables"],
+      "correct": 1,
+      "explanation": "La organización modular subcontrata componentes clave y solo ensambla el producto final. El ejemplo clásico del material es Apple: Foxconn fabrica el hardware, Qualcomm hace los chips, agencias crean publicidad, FedEx distribuye. Apple solo diseña, gestiona la cadena y vende.",
+      "reference": "Sesión 8, diapositiva 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q16",
+      "text": "¿Por qué el organigrama es 'la herramienta de diagnóstico más rápida' para entender una organización?",
+      "options": ["Porque contiene toda la información financiera de la empresa","Muestra gráficamente de manera inmediata: unidades organizacionales, niveles jerárquicos, relaciones de autoridad y canales formales de comunicación, permitiendo un diagnóstico visual instantáneo","Porque es el único documento oficial de la empresa","Porque incluye los sueldos de todos los empleados"],
+      "correct": 1,
+      "explanation": "El organigrama es la herramienta de diagnóstico más rápida porque muestra gráficamente y de manera inmediata: las unidades organizacionales, los niveles jerárquicos, las relaciones de autoridad y los canales formales de comunicación. Permite entender la estructura básica de una organización en segundos.",
+      "reference": "Sesión 8, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E12Q17",
+      "text": "¿Cuáles son los 5 elementos que revela el organigrama según el material?",
+      "options": ["Misión, visión, valores, objetivos y estrategia","Jerarquía, departamentalización, tramo de control, centralización y canales formales de comunicación","Salarios, beneficios, evaluaciones, promociones y bajas","Presupuesto, inversiones, costos, ingresos y rentabilidad"],
+      "correct": 1,
+      "explanation": "El organigrama revela 5 elementos: (1) Jerarquía: niveles verticales de autoridad; (2) Departamentalización: criterio de agrupación (función, producto, cliente, zona); (3) Tramo de control: cuántos subordinados gestiona cada jefe; (4) Centralización: dónde se toman las decisiones; (5) Canales formales: por dónde fluye la comunicación oficial.",
+      "reference": "Sesión 8, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q18",
+      "text": "¿Qué es la 'organización virtual' según las formas emergentes del siglo XXI?",
+      "options": ["Una organización que solo existe en videojuegos o realidad virtual","Sin sede física fija; equipos distribuidos globalmente coordinados por tecnología; opera completamente en el espacio digital sin necesidad de presencia física centralizada","Una organización que vende productos virtuales o digitales","Una organización con oficinas pequeñas o 'virtuales'"],
+      "correct": 1,
+      "explanation": "La organización virtual es aquella sin sede física fija donde los equipos están distribuidos globalmente y se coordinan mediante tecnología. No existe una oficina central obligatoria: los empleados trabajan desde cualquier lugar del mundo. Gitlab (2,000 empleados en 65 países) es el ejemplo paradigmático.",
+      "reference": "Sesión 8, diapositiva 11",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E12Q19",
+      "text": "¿Cuáles son los 5 puntos del resumen de la sesión 8 sobre la estructura organizacional?",
+      "options": ["Solo cinco tipos de estructura como resumen","Estructura es el esqueleto; cinco grandes tipos; teoría de contingencia; Chandler sigue vigente; la estructura tiene costos (trade-offs)","Solo Chandler y Mintzberg como conclusiones","La estructura es opcional para las organizaciones modernas"],
+      "correct": 1,
+      "explanation": "El resumen de la sesión 8 tiene 5 puntos: (1) La estructura es el esqueleto: asigna, coordina e integra; (2) Cinco grandes tipos con condiciones específicas; (3) Teoría de contingencia: no existe la perfecta universal; (4) Chandler sigue vigente: estrategia cambia → estructura debe seguir; (5) La estructura tiene costos: todo diseño implica trade-offs.",
+      "reference": "Sesión 8, diapositiva 19",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E12Q20",
+      "text": "¿Qué significa que 'toda estructura implica ventajas y limitaciones' según el resumen de la sesión 8?",
+      "options": ["Que ninguna estructura sirve para ningún propósito","El diseño organizacional es la gestión de ese trade-off: elegir las limitaciones que más puede tolerar la organización según su contexto estratégico; no existe la estructura perfecta, solo la más adecuada","Que la estructura correcta elimina todas las limitaciones","Que las ventajas siempre superan a las limitaciones"],
+      "correct": 1,
+      "explanation": "La última lección de la sesión 8: el diseño organizacional es la gestión del trade-off entre ventajas y limitaciones. No existe estructura perfecta. El arte está en elegir la estructura cuyas limitaciones la organización puede tolerar mejor dado su contexto estratégico, tamaño, entorno y cultura.",
+      "reference": "Sesión 8, diapositiva 19",
+      "difficulty": "intermediate"
+    }
+  ]
+}

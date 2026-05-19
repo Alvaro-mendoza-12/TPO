@@ -1,0 +1,187 @@
+{
+  "id": 11,
+  "title": "Examen 11 - Tecnología y Diseño Organizacional (Sesión 14)",
+  "session": "Sesión 14",
+  "questions": [
+    {
+      "id": "E11Q01",
+      "text": "¿Cuánto tiempo tardó ChatGPT en alcanzar 100 millones de usuarios según la sesión 14?",
+      "options": ["4 años como el internet","13 años como la televisión","75 años como el teléfono","2 meses, más rápido que cualquier tecnología anterior"],
+      "correct": 3,
+      "explanation": "ChatGPT alcanzó 100 millones de usuarios en solo 2 meses (2023). El teléfono tardó 75 años, la televisión 13 años e internet 4 años. Esto ilustra la velocidad exponencial de adopción tecnológica que obliga a las organizaciones a rediseñarse más rápido que nunca.",
+      "reference": "Sesión 14, diapositiva 2",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E11Q02",
+      "text": "¿Cuáles son los 3 fenómenos tecnológicos que están rediseñando las organizaciones según la sesión 14?",
+      "options": ["Redes sociales, cloud computing y big data","Automatización e IA, plataformización e hiperconectividad (IoT, 5G, edge computing)","Inteligencia artificial, robótica y nanotecnología","Smartphones, apps móviles y e-commerce"],
+      "correct": 1,
+      "explanation": "Los 3 fenómenos tecnológicos que redeseñan organizaciones son: (1) Automatización e IA (47% de empleos con alta probabilidad de automatización); (2) Plataformización (Rappi, Airbnb, MercadoLibre desplazan empresas sin sus activos); (3) Hiperconectividad (IoT, 5G y edge computing permiten información en tiempo real).",
+      "reference": "Sesión 14, diapositiva 2",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q03",
+      "text": "¿Qué porcentaje de empleos actuales tiene alta probabilidad de ser automatizados en los próximos 20 años según Oxford Economics (2023)?",
+      "options": ["20% global, 25% en Perú","47% global, 51% de empleos formales en Perú","70% global, 80% en Perú","10% global, 15% en Perú"],
+      "correct": 1,
+      "explanation": "Oxford Economics (2023) estima que el 47% de los empleos actuales tienen alta probabilidad de ser automatizados en los próximos 20 años. En Perú, el impacto estimado es el 51% de empleos formales.",
+      "reference": "Sesión 14, diapositiva 2",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q04",
+      "text": "¿Cuáles son las 4 revoluciones industriales y sus tecnologías características?",
+      "options": ["Agua, carbón, petróleo y energía solar","1ra (Vapor/mecanización 1760-1840), 2da (Electricidad/producción masiva 1870-1914), 3ra (Electrónica/TI 1969-2000), 4ta (IA/IoT/datos masivos 2010-hoy)","Industrial, agrícola, digital y espacial","Manual, mecánica, automática e inteligente"],
+      "correct": 1,
+      "explanation": "Las 4 revoluciones industriales: (1ra) 1760-1840: Vapor y mecanización, nace la fábrica y la supervisión directa; (2da) 1870-1914: Electricidad y producción masiva, Taylor y Ford; (3ra) 1969-2000: Electrónica y TI, estructura matricial y en red; (4ta) 2010-hoy: IA, IoT y datos masivos, organizaciones fluidas.",
+      "reference": "Sesión 14, diapositiva 4",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q05",
+      "text": "¿Qué demostró Joan Woodward (1965) sobre la relación entre tecnología y estructura?",
+      "options": ["Que todas las organizaciones deben usar estructura funcional","Las organizaciones cuya estructura se corresponde con su tecnología de producción tienen desempeño superior; no hay estructura óptima universal: depende del tipo de tecnología","Que la estructura matricial es la mejor para cualquier tipo de tecnología","Que el tamaño es más importante que la tecnología para elegir la estructura"],
+      "correct": 1,
+      "explanation": "Woodward (1965) estudió 100 empresas británicas y demostró: las organizaciones cuya estructura se corresponde con su tecnología de producción tienen desempeño significativamente superior. No existe estructura óptima universal: la estructura óptima depende de la tecnología usada.",
+      "reference": "Sesión 14, diapositiva 6",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q06",
+      "text": "¿Qué estructura organizacional es óptima para la 'producción digital o de plataforma' según la revisión de Woodward en la 4ta Revolución?",
+      "options": ["Mecanicista: muchos niveles, alta formalización","Funcional: agrupación por especialidad","Orgánica: alta especialización técnica con equipos autónomos","Líquida: estructuras mínimas, squads autónomos, algoritmos de coordinación, roles fluidos, red de socios"],
+      "correct": 3,
+      "explanation": "Para la producción digital o de plataforma (nueva categoría de la 4ta Revolución), la estructura óptima según la revisión de Woodward es la Líquida: estructuras mínimas, squads autónomos, algoritmos de coordinación, roles fluidos, red de socios. Ejemplos: Yape, MercadoLibre, Airbnb, Rappi.",
+      "reference": "Sesión 14, diapositiva 6",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E11Q07",
+      "text": "¿Cuáles son las 4 tecnologías clave que están rediseñando las organizaciones hoy?",
+      "options": ["Redes sociales, blockchain, realidad virtual y drones","IA/automatización, cloud/plataformas digitales, IoT/datos en tiempo real y ciberseguridad/gobernanza de datos","Solo inteligencia artificial y robótica","Computación cuántica, nanotecnología, biotecnología e impresión 3D"],
+      "correct": 1,
+      "explanation": "Las 4 tecnologías clave son: (1) IA/automatización: automatiza y crea nuevos roles; (2) Cloud/plataformas digitales: elimina necesidad de infraestructura propia; (3) IoT/datos en tiempo real: decisiones sin reportes manuales; (4) Ciberseguridad/gobernanza de datos: con mayor digitalización, mayor vulnerabilidad.",
+      "reference": "Sesión 14, diapositiva 5",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q08",
+      "text": "¿Qué empresa peruana usa IA para aprobación automática de microcréditos según el material?",
+      "options": ["BCP","Interbank","Banco Pichincha Perú","BBVA Perú"],
+      "correct": 2,
+      "explanation": "Banco Pichincha Perú es el ejemplo citado en el material de uso de IA para aprobación automática de microcréditos. Esta aplicación ilustra cómo la IA no solo automatiza tareas sino que transforma procesos completos y la estructura organizacional.",
+      "reference": "Sesión 14, diapositiva 5",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E11Q09",
+      "text": "¿Cuáles son los 5 patrones de adaptación estructural a la tecnología identificados por McKinsey?",
+      "options": ["Solo digitalizar procesos existentes","Creación de unidades digitales autónomas, integración de CDO al C-suite, conversión de TI a socio estratégico, rediseño de procesos con tecnología y ecosistemas tecnológicos/alianzas","Solo contratar ingenieros de software","Solo implementar ERP y CRM"],
+      "correct": 1,
+      "explanation": "McKinsey identificó 5 patrones: (1) Creación de unidades digitales autónomas (BCP crea Yape); (2) Integración de CDO al C-suite (Interbank: CDO reporta al CEO); (3) TI como socio estratégico (Falabella Tecnología con P&L propio); (4) Rediseño de procesos con tecnología (Rimac: proceso 100% digital); (5) Ecosistemas/alianzas (BCP + Google Cloud + 30 fintechs).",
+      "reference": "Sesión 14, diapositiva 8",
+      "difficulty": "hard"
+    },
+    {
+      "id": "E11Q10",
+      "text": "¿Qué es el CDO (Chief Data Officer) y por qué es relevante para el diseño organizacional?",
+      "options": ["El director de atención al cliente digital","El máximo responsable de la estrategia de datos de la organización, posicionado al nivel del C-suite para integrar datos como activo estratégico en las decisiones","El jefe del departamento de programación","El responsable de ciberseguridad de la empresa"],
+      "correct": 1,
+      "explanation": "El CDO (Chief Data Officer) es el máximo responsable de la estrategia de datos. Su integración al C-suite (nivel de CEO, CFO, COO) representa un patrón de adaptación estructural: los datos pasan de ser un activo técnico a ser un activo estratégico que requiere liderazgo al más alto nivel. Interbank: su CDO reporta directamente al CEO.",
+      "reference": "Sesión 14, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q11",
+      "text": "¿Qué hizo Rimac Seguros como ejemplo del patrón 'rediseño de procesos con tecnología'?",
+      "options": ["Digitalizó sus formularios en papel a PDF","Eliminó el proceso físico de siniestros y creó un proceso 100% digital con app, IA y pago en menos de 24 horas","Contrató más agentes de seguros","Implementó un CRM para gestión de clientes"],
+      "correct": 1,
+      "explanation": "Rimac Seguros eliminó el proceso físico de siniestros (que requería visitas presenciales, papeles y semanas de espera) y lo reemplazó por un proceso 100% digital: app móvil, IA para evaluación, y pago en menos de 24 horas. No digitalizó el proceso antiguo: lo rediseñó desde cero.",
+      "reference": "Sesión 14, diapositiva 8",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q12",
+      "text": "¿Cuáles son las 4 palancas del diseño organizacional en la era digital?",
+      "options": ["Precio, producto, plaza y promoción","Estrategia digital, arquitectura organizacional, procesos y datos, y cultura y talento (las 4 deben moverse simultáneamente)","Solo tecnología y personas","Solo estructura y procesos"],
+      "correct": 1,
+      "explanation": "Las 4 palancas son: (1) Estrategia digital: ¿para qué usamos la tecnología?; (2) Arquitectura organizacional: ¿cómo nos reorganizamos para ejecutarla?; (3) Procesos y datos: ¿cómo fluye el trabajo y la información?; (4) Cultura y talento: ¿cómo acompañamos a las personas? Las 4 deben moverse simultáneamente.",
+      "reference": "Sesión 14, diapositiva 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q13",
+      "text": "¿Por qué 'cambiar solo la tecnología sin cambiar el resto es automatizar el caos'?",
+      "options": ["Porque la tecnología es muy cara para implementar sola","Porque la transformación digital es un proceso de rediseño organizacional profundo que toca simultáneamente estrategia, estructura, procesos, cultura y talento; ignorar las otras dimensiones hace que la tecnología no funcione","Porque los empleados no saben usar la tecnología","Porque la tecnología sin datos no funciona"],
+      "correct": 1,
+      "explanation": "La cita de Ross, Weill & Robertson (MIT, 2006) es clara: 'La transformación digital no es un proyecto de TI. Es un proceso de rediseño organizacional profundo.' Si solo cambias la tecnología sin cambiar la estructura, los procesos y la cultura, la nueva tecnología solo reproduce más rápido los mismos errores del proceso antiguo.",
+      "reference": "Sesión 14, diapositiva 10",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q14",
+      "text": "¿Qué porcentaje de las iniciativas de transformación digital fracasa según McKinsey?",
+      "options": ["30%","50%","70%","90%"],
+      "correct": 2,
+      "explanation": "Según McKinsey, el 70% de las iniciativas de transformación digital fracasan. Pero no por razones técnicas: el fracaso se debe principalmente a resistencia organizacional, personas que no comprenden por qué cambia o no tienen las habilidades para adoptar lo nuevo.",
+      "reference": "Sesión 14, diapositiva 14",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E11Q15",
+      "text": "¿Cuál es el caso emblemático de resistencia institucional al cambio tecnológico mencionado en el material?",
+      "options": ["Nokia que no adoptó smartphones","Blockbuster que no adoptó streaming","Kodak que inventó el sensor digital en 1975 pero lo ocultó por su negocio de rollo fotográfico, quebrando en 2012","Yahoo que no adoptó la búsqueda por IA"],
+      "correct": 2,
+      "explanation": "Kodak es el caso emblemático: inventó el sensor digital en 1975 pero lo ocultó porque su negocio principal era el rollo fotográfico. No fue falta de tecnología sino resistencia institucional al cambio. Resultado: quiebra en 2012. 'No fue falta de tecnología: fue resistencia institucional al cambio.'",
+      "reference": "Sesión 14, diapositiva 14",
+      "difficulty": "basic"
+    },
+    {
+      "id": "E11Q16",
+      "text": "¿Qué es el 'upskilling' en el contexto de la adaptación organizacional al cambio tecnológico?",
+      "options": ["Contratar nuevos empleados con habilidades digitales","Desarrollar nuevas competencias digitales en personas que ya conocen el negocio; es la estrategia más eficiente porque combina conocimiento del contexto con nuevas capacidades","Despedir a empleados con habilidades obsoletas","Subcontratar funciones tecnológicas a empresas externas"],
+      "correct": 1,
+      "explanation": "Upskilling: profundizar habilidades digitales en personas que ya conocen el negocio. Es la estrategia más eficiente porque combina el conocimiento del contexto organizacional con nuevas capacidades tecnológicas. Ejemplo: Interbank lanzó 'Digital Skills for All' para el 100% de sus colaboradores.",
+      "reference": "Sesión 14, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q17",
+      "text": "¿Qué es el 'reskilling' y cómo se diferencia del upskilling?",
+      "options": ["Son sinónimos: ambos significan capacitar a los empleados","Reskilling: preparar a personas para desempeñar roles completamente distintos al actual (generalmente porque el suyo fue automatizado). Upskilling: profundizar habilidades en el mismo rol","Reskilling es para empleados nuevos y upskilling para empleados antiguos","Reskilling solo aplica a ingenieros; upskilling para todos"],
+      "correct": 1,
+      "explanation": "Reskilling: preparar a personas para un rol completamente distinto porque el suyo fue o será automatizado. Es más costoso y largo que el upskilling pero evita la desvinculación masiva. Ejemplo: el cajero bancario que se convierte en asesor digital de inversiones. BCP hizo reskilling para 300 colaboradores afectados por IA.",
+      "reference": "Sesión 14, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q18",
+      "text": "¿Cuántos colaboradores del BCP lograron transicionar a nuevos roles dentro del banco después del programa de reskilling?",
+      "options": ["El 40% en 12 meses","El 60% en 24 meses","El 78% en 18 meses","El 95% en 6 meses"],
+      "correct": 2,
+      "explanation": "El BCP lanzó un programa de reskilling para 300 colaboradores cuyas tareas fueron automatizadas con IA. El 78% logró transicionar a nuevos roles dentro del banco en 18 meses. El 22% restante recibió apoyo para reubicación o retiro.",
+      "reference": "Sesión 14, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q19",
+      "text": "¿Para 2030, qué porcentaje de empleados necesitará reskilling significativo según el World Economic Forum (2023)?",
+      "options": ["20%","35%","50%","75%"],
+      "correct": 2,
+      "explanation": "El World Economic Forum - Future of Jobs Report (2023) estima que para 2030, el 50% de todos los empleados necesitarán reskilling significativo. Las empresas que no inviertan en actualizar las habilidades de su fuerza laboral no tendrán con quién ejecutar su estrategia digital.",
+      "reference": "Sesión 14, diapositiva 13",
+      "difficulty": "intermediate"
+    },
+    {
+      "id": "E11Q20",
+      "text": "¿Qué hizo Falabella Perú como ejemplo del patrón 'conversión de TI a socio estratégico'?",
+      "options": ["Contrató más programadores en su área de TI","Reestructuró su área de TI como 'Falabella Tecnología' con P&L propio y mandato de innovar para todo el grupo","Externalizó toda su área de TI a una empresa india","Fusionó TI con el área de marketing digital"],
+      "correct": 1,
+      "explanation": "Falabella Perú reestructuró su área de TI como 'Falabella Tecnología' con P&L propio y mandato de innovar para todo el grupo. Esto representa la transformación de TI de 'proveedor interno de servicios' a 'co-creadora de la estrategia de negocio' con responsabilidad financiera propia.",
+      "reference": "Sesión 14, diapositiva 8",
+      "difficulty": "intermediate"
+    }
+  ]
+}
