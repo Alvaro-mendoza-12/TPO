@@ -178,12 +178,15 @@
                 <p style="color: var(--text-secondary); margin-top: 0.5rem;">Resuelve basándote en la teoría de los 6 PDFs y la Rúbrica de Evaluación.</p>
                 
                 <!-- TABS NAVIGATION -->
-                <div class="cases-tabs" style="display: flex; gap: 0.5rem; margin-top: 1.5rem; flex-wrap: wrap;">
+                <div class="cases-tabs" style="display: flex; gap: 0.5rem; margin-top: 1.5rem; flex-wrap: wrap; align-items: center; width: 100%;">
                     <button class="btn btn-accent pract-tab-btn active" data-target="pract-exam-1">Examen 1</button>
                     <button class="btn btn-secondary pract-tab-btn" data-target="pract-exam-2">Examen 2</button>
                     <button class="btn btn-secondary pract-tab-btn" data-target="pract-exam-3">Examen 3</button>
                     <button class="btn btn-secondary pract-tab-btn" data-target="pract-exam-4">Examen 4</button>
                     <button class="btn btn-secondary pract-tab-btn" data-target="pract-exam-5">Examen 5</button>
+                    <button id="btn-config-ai" class="btn btn-secondary" style="margin-left: auto; border: 1px dashed var(--accent-primary); color: var(--accent-primary); background: var(--accent-light); padding: 0.5rem 1rem; font-size: 0.9rem;">
+                        <i class="fa-solid fa-robot"></i> Configurar IA
+                    </button>
                 </div>
             </div>
 
@@ -351,7 +354,57 @@
                         <!-- Generado por JS -->
                     </ul>
                 </div>
-                <p style="font-size: 0.85rem; color: var(--text-muted);"><i class="fa-solid fa-info-circle"></i> Nota: Esta es una evaluación automatizada basada en palabras clave, extensión de los argumentos y presencia teórica. Para la nota final oficial, consulta con el docente.</p>
+                <p id="grading-modal-note" style="font-size: 0.85rem; color: var(--text-muted);"><i class="fa-solid fa-info-circle"></i> Nota: Esta es una evaluación automatizada basada en palabras clave, extensión de los argumentos y presencia teórica. Para la nota final oficial, consulta con el docente.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for Configuring AI API Keys -->
+    <div id="ai-modal" class="loading-overlay hidden" style="background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(8px);">
+        <div class="glass-panel" style="max-width: 650px; width: 90%; padding: 2.5rem; text-align: left; position: relative; max-height: 90vh; overflow-y: auto;">
+            <button id="btn-close-ai" class="icon-btn" style="position: absolute; top: 1rem; right: 1rem;"><i class="fa-solid fa-times"></i></button>
+            
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <i class="fa-solid fa-robot fa-3x" style="color: var(--accent-primary); margin-bottom: 1rem;"></i>
+                <h3 style="font-size: 1.75rem; margin-bottom: 0.5rem;">Configuración de Inteligencia Artificial</h3>
+                <p style="color: var(--text-secondary); font-size: 0.95rem;">Configura tus llaves para evaluar y recibir calificaciones inteligentes basadas en la rúbrica y solucionario de TPO.</p>
+            </div>
+
+            <div style="background: var(--success-bg); border: 1px solid var(--success); border-radius: var(--radius-md); padding: 1rem; margin-bottom: 1.5rem; display: flex; gap: 0.75rem; align-items: flex-start;">
+                <i class="fa-solid fa-circle-info" style="color: var(--success); font-size: 1.2rem; margin-top: 0.1rem;"></i>
+                <div style="font-size: 0.85rem; color: var(--text-secondary);">
+                    <strong>Rotación y Estado de Llaves:</strong> Si una llave está agotada o tiene saldo insuficiente, el sistema la marcará de forma visual con un icono rojo de 🔴 <strong>Vencida/Agotada</strong> y pasará a la siguiente de inmediato de forma automatizada.
+                </div>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label for="ai-provider-select"><i class="fa-solid fa-server"></i> Proveedor de IA:</label>
+                <select id="ai-provider-select" class="exam-textarea" style="min-height: 50px; padding: 0.5rem 1rem;">
+                    <option value="gemini">Google Gemini (Máxima velocidad e inteligente)</option>
+                    <option value="openai">OpenAI (ChatGPT oficial)</option>
+                    <option value="groq">Groq Cloud (Calificación instantánea Llama3)</option>
+                    <option value="openrouter">OpenRouter (Multitud de modelos globales)</option>
+                </select>
+            </div>
+
+            <div class="form-group" style="margin-bottom: 1.25rem;">
+                <label for="ai-model-select"><i class="fa-solid fa-brain"></i> Modelo de Inteligencia Artificial:</label>
+                <select id="ai-model-select" class="exam-textarea" style="min-height: 50px; padding: 0.5rem 1rem;">
+                    <!-- Populated dynamically via JS -->
+                </select>
+            </div>
+
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+                <label style="font-weight: 600; color: var(--text-primary); margin: 0;"><i class="fa-solid fa-key"></i> API Keys del Proveedor Seleccionado:</label>
+                <button id="btn-reset-keys" class="btn btn-secondary" style="padding: 0.3rem 0.8rem; font-size: 0.8rem; min-height: auto; display: flex; align-items: center; gap: 0.4rem;"><i class="fa-solid fa-rotate-left"></i> Restablecer Agotadas</button>
+            </div>
+            <div id="api-keys-container" style="display: flex; flex-direction: column; gap: 0.75rem; max-height: 250px; overflow-y: auto; padding: 1rem; border: 1px solid var(--border-glass); border-radius: var(--radius-md); background: rgba(0,0,0,0.15); margin-bottom: 1.5rem;">
+                <!-- Populated dynamically via JS -->
+            </div>
+
+            <div style="display: flex; gap: 1rem; justify-content: flex-end;">
+                <button id="btn-cancel-ai" class="btn btn-secondary">Cancelar</button>
+                <button id="btn-save-ai" class="btn btn-primary"><i class="fa-solid fa-save"></i> Guardar Configuración</button>
             </div>
         </div>
     </div>
