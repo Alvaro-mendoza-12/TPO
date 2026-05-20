@@ -473,37 +473,79 @@ const TPO_SUBNODES = {
         pdfSource: "06-Sesion 08-TPO.pdf",
         keywords: ["daft", "esqueleto", "propósitos", "chandler", "estrategia", "sigue"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-sitemap" style="color:var(--accent-primary);"></i> La Estructura como Esqueleto</h3>
-                <p>La <b>estructura organizacional</b> no es solo un organigrama colgado. Richard Daft (2010) la define como el <b>sistema formal</b> de tareas, relaciones de reporte de autoridad y coordinación que diseña la dirección.</p>
-                <div class="slide-visual-box text-center">
-                    <p style="font-size: 1.1rem; font-style: italic; color: var(--accent-primary); font-weight: 700; margin: 0;">
-                        "La estructura es el esqueleto que sostiene viva a la organización."
-                    </p>
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-sitemap" style="color:var(--accent-primary);"></i> La Estructura como Esqueleto</h3>
+                    <p>Richard Daft (2010) establece que la <b>estructura organizacional</b> no es un simple diagrama formal colgado en una pared. Es el <b>sistema estructurado</b> que define la división del trabajo, las líneas de autoridad formal y los mecanismos de coordinación lateral para cumplir los objetivos estratégicos.</p>
+                    <div class="slide-visual-box text-center" style="margin-top: 1rem;">
+                        <p style="font-size: 1rem; font-style: italic; color: var(--accent-primary); font-weight: 700; margin: 0;">
+                            "La estructura es el esqueleto dinámico que sostiene la vida operativa de la empresa."
+                        </p>
+                    </div>
                 </div>
-                <h4>3 Propósitos Esenciales (Daft):</h4>
-                <ul>
-                    <li><b>Asignar responsabilidades:</b> Quién hace qué, evitando vacíos de poder o duplicaciones.</li>
-                    <li><b>Coordinar esfuerzos:</b> Sincronizar las áreas hacia objetivos comunes.</li>
-                    <li><b>Integrar el aprendizaje:</b> Facilitar el flujo horizontal de conocimiento para innovar.</li>
-                </ul>
-            </div>
-            `,
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-route" style="color:var(--purple);"></i> La Regla de Alfred Chandler (1962)</h3>
-                <p>El célebre historiador industrial Alfred Chandler formuló una de las máximas más importantes del diseño organizacional:</p>
-                <div class="slide-visual-box" style="border-left: 5px solid var(--purple); background: var(--purple-light); padding: 1rem; border-radius: var(--radius-md);">
-                    <h5 style="margin:0 0 0.5rem 0; color:var(--purple); font-weight:800; font-size:1.1rem;">"La estructura sigue a la estrategia"</h5>
-                    <p style="margin:0; font-size:0.9rem; color:var(--text-secondary);">Si la estrategia cambia y la estructura no se adapta rápidamente, la organización entra en una ineludible crisis operativa y fracasa.</p>
+                `,
+                audioText: "La estructura organizacional según el autor Richard Daft es el sistema formal de tareas y reporte de autoridad que sostiene a la empresa. No debes verla como un dibujo estático, sino como el esqueleto dinámico que define cómo opera y se organiza el trabajo en el día a día para lograr el éxito competitivo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-clipboard-list" style="color:var(--purple);"></i> 3 Propósitos Fundamentales (Daft)</h3>
+                    <p>Toda estructura organizacional es diseñada con tres intenciones básicas:</p>
+                    <div class="slide-visual-box">
+                        <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.9rem; line-height: 1.6;">
+                            <li><b>Asignar responsabilidades:</b> Definir con precisión matemática quién hace qué y quién reporta a quién, evitando vacíos de poder o duplicidades.</li>
+                            <li><b>Coordinar esfuerzos:</b> Crear sistemas de enlace horizontal que sincronicen las áreas aisladas para trabajar en equipo.</li>
+                            <li><b>Integrar el aprendizaje:</b> Facilitar que el conocimiento fluya entre los departamentos para innovar continuamente.</li>
+                        </ul>
+                    </div>
                 </div>
-                <h4 style="margin-top: 1rem;"><i class="fa-solid fa-building" style="color: var(--accent-primary);"></i> Ejemplo en el Perú:</h4>
-                <p>Cuando el <b>BCP</b> implementó una estrategia enfocada en la <i>diferenciación digital</i>, tuvo que reestructurar sus áreas funcionales tradicionales en squads de producto para poder innovar ágilmente.</p>
-            </div>
-            `
+                `,
+                audioText: "Daft señala tres propósitos fundamentales del diseño estructural. Primero, asignar responsabilidades claras para evitar que las tareas se dupliquen o queden en el olvido. Segundo, coordinar los esfuerzos dispersos de las áreas. Y tercero, integrar el aprendizaje facilitando los flujos horizontales de información."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-route" style="color:var(--warning);"></i> Alfred Chandler y la Estrategia (1962)</h3>
+                    <p>El historiador de negocios Alfred Chandler enunció una de las verdades fundamentales del diseño organizativo:</p>
+                    <div class="slide-visual-box" style="border-left: 5px solid var(--warning); background: var(--warning-light); padding: 1rem; border-radius: var(--radius-md);">
+                        <h4 style="margin:0 0 0.5rem 0; color:var(--warning); font-weight:800; font-size:1.1rem;">"La estructura sigue a la estrategia"</h4>
+                        <p style="margin:0; font-size:0.85rem; color:var(--text-secondary);">El diseño de las áreas y reportes debe adaptarse para ejecutar los objetivos comerciales. Si la estrategia comercial cambia radicalmente y la estructura interna se mantiene idéntica, la empresa entrará en crisis operativa y fracasará.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El célebre Alfred Chandler descubrió en 1962 que la estructura sigue a la estrategia. Esto significa que si una empresa cambia su rumbo estratégico o decide diversificar sus productos, está obligada a rediseñar su estructura organizativa para soportar ese cambio, de lo contrario colapsará."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-building" style="color:var(--accent-primary);"></i> Caso BCP: Ajustando la Estrategia</h3>
+                    <p>Un claro ejemplo nacional del principio de Chandler ocurrió en el <b>Banco de Crédito del Perú</b>:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p>Cuando el BCP adoptó una estrategia enfocada en la <b>diferenciación digital rápida</b> (con el nacimiento de Yape), su estructura jerárquica y funcional tradicional no le permitía reaccionar rápido.</p>
+                        <p style="margin: 0; color: var(--accent-primary); font-weight: 700;">Solución: Crearon squads autónomos y multifuncionales que operan de forma independiente para lanzar productos en semanas en lugar de meses.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "En el Perú, el Banco de Crédito ilustra perfectamente la máxima de Chandler. Al cambiar su estrategia hacia la banca digital con Yape, tuvo que transformar su estructura jerárquica tradicional y rígida por una estructura ágil de squads multidisciplinarios, logrando entregas rápidas."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-microchip" style="color:var(--purple);"></i> Relevancia para Ingeniería de Sistemas</h3>
+                    <p>¿Por qué el ingeniero de sistemas debe dominar el diseño organizacional?</p>
+                    <div class="slide-visual-box" style="font-size: 0.9rem; line-height: 1.5;">
+                        <ul style="margin:0; padding-left: 1.25rem;">
+                            <li><b>Gobernanza de Información:</b> Define los flujos de datos oficiales de la empresa.</li>
+                            <li><b>Gestión de Proyectos TI:</b> Determina si los equipos de desarrollo reportarán a un gerente funcional o a líderes de proyecto en redes matriciales.</li>
+                            <li><b>Arquitectura de Software:</b> La Ley de Conway establece que el diseño de software de una empresa imita la estructura de comunicación de la organización.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "Para ti como estudiante de Ingeniería de Sistemas, la estructura define cómo se gobierna la información y cómo se organizan tus equipos de proyectos tecnológicos. Además, según la Ley de Conway, los sistemas informáticos que diseñes terminarán copiando la estructura de comunicación de la empresa."
+            }
         ],
-        audioText: "La estructura organizacional según Daft es el sistema formal de tareas y coordinación que sostiene a la empresa. Recuerda la regla fundamental de Alfred Chandler de 1962: La estructura sigue a la estrategia. Si la estrategia comercial cambia y la estructura interna no se adapta, la organización entra en crisis.",
         game: {
             type: "fill",
             instruction: "Arrastra o completa las palabras en la máxima de Chandler:",
@@ -519,34 +561,79 @@ const TPO_SUBNODES = {
         pdfSource: "06-Sesion 08-TPO.pdf",
         keywords: ["organigrama", "jerarquía", "departamentalización", "tramo de control", "revela"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-diagram-project" style="color:var(--accent-primary);"></i> El Organigrama y su Revelación</h3>
-                <p>El organigrama es el <b>mapa formal</b> de la estructura organizacional. Muestra gráficamente unidades, niveles de autoridad y canales oficiales de comunicación.</p>
-                <div class="slide-visual-box">
-                    <h5 style="margin-bottom:0.5rem; color:var(--accent-primary);"><i class="fa-solid fa-eye"></i> Lo que revela a primera vista:</h5>
-                    <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.85rem;">
-                        <li><b>Jerarquía:</b> Los niveles verticales de autoridad.</li>
-                        <li><b>Departamentalización:</b> Criterios de agrupación (funciones, productos, clientes).</li>
-                        <li><b>Tramo de Control:</b> Cuántos empleados supervisa directamente cada jefe (estrecho vs. amplio).</li>
-                        <li><b>Centralización:</b> Dónde reside el poder de toma de decisiones.</li>
-                    </ul>
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-diagram-project" style="color:var(--accent-primary);"></i> ¿Qué es el Organigrama?</h3>
+                    <p>El organigrama es el <b>mapa formal</b> de la estructura organizacional. Muestra gráficamente las unidades de trabajo, los niveles de autoridad, quién reporta a quién y los canales oficiales de comunicación formal.</p>
+                    <div class="slide-visual-box text-center" style="background: var(--accent-light);">
+                        <p style="margin:0; font-weight:700; color:var(--text-primary);">
+                            ¡Atención! Es la herramienta de diagnóstico más rápida para entender la estructura oficial.
+                        </p>
+                    </div>
                 </div>
-            </div>
-            `,
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-triangle-exclamation" style="color:var(--warning);"></i> Lo que NO Captura</h3>
-                <p>El organigrama es una radiografía muy valiosa, pero tiene una limitación fundamental: <b>no captura la organización informal</b> ni los flujos reales de comunicación y poder informal entre colaboradores.</p>
-                <div class="slide-visual-box text-center" style="background: var(--accent-light);">
-                    <p style="margin:0; font-size: 0.9rem; font-weight:700; color: var(--text-primary);">
-                        ¡Recuerda! Es solo la estructura formal de reportes, no la realidad total de las interacciones.
-                    </p>
+                `,
+                audioText: "El organigrama es la representación visual oficial de la estructura de la empresa. Es como una radiografía formal que muestra de forma rápida cómo están ordenadas las unidades de trabajo, las líneas jerárquicas directas y los canales formales de comunicación autorizada."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-sitemap" style="color:var(--purple);"></i> Dimensión 1: Jerarquía y Autoridad</h3>
+                    <p>El organigrama revela de inmediato la **diferenciación vertical** de la empresa:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul>
+                            <li>Muestra el número de niveles jerárquicos desde el CEO hasta los operarios.</li>
+                            <li>Establece la <b>cadena de mando</b> o la línea ininterrumpida de autoridad que une a todos los miembros de la empresa.</li>
+                        </ul>
+                    </div>
                 </div>
-            </div>
-            `
+                `,
+                audioText: "La jerarquía muestra la diferenciación vertical de la organización. Al ver el organigrama, puedes trazar de inmediato la cadena de mando ininterrumpida de la empresa, identificando con claridad los niveles jerárquicos de autoridad y supervisión vertical."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-folder-tree" style="color:var(--warning);"></i> Dimensión 2: Departamentalización</h3>
+                    <p>Es el criterio utilizado para agrupar las actividades individuales en unidades y áreas de negocio:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem;">
+                        <ul style="margin:0; padding-left:1.2rem;">
+                            <li><b>Funcional:</b> Agrupa por especialidades (Finanzas, TI, Ventas).</li>
+                            <li><b>Por Producto:</b> Agrupa por línea comercial (e.g. Alicorp: Consumo Masivo, Acuicultura).</li>
+                            <li><b>Por Cliente:</b> Agrupa por tipo de usuario (e.g. Banca Personal vs. Banca Corporativa).</li>
+                            <li><b>Por Zona Geográfica:</b> Agrupa por territorios (e.g. LATAM: Perú, Chile, Brasil).</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La departamentalización es el criterio de agrupación de tareas. Las empresas pueden agrupar por funciones, por productos como en el caso de Alicorp, por segmentos de clientes como en la banca, o por zonas geográficas cuando operan de forma multinacional."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-users-rectangle" style="color:var(--accent-primary);"></i> Dimensión 3: Tramo de Control</h3>
+                    <p>El **tramo de control** define el número de empleados que reportan de forma directa a un solo gerente o jefe:</p>
+                    <div class="slide-visual-box" style="font-size: 0.9rem;">
+                        <p><b>Tramo Estrecho (Organizaciones Altas):</b> Pocos subordinados por jefe. Permite supervisión minuciosa y cercana, pero genera lentitud burocrática y altos costos gerenciales.</p>
+                        <p style="margin:0;"><b>Tramo Amplio (Organizaciones Planas):</b> Muchos subordinados por jefe. Fomenta la autonomía del empleado y agiliza las decisiones, pero dificulta la supervisión estricta.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El tramo de control indica cuántos colaboradores supervisa directamente cada jefe. Un tramo estrecho da un control muy minucioso pero genera estructuras altas y lentas; mientras que un tramo amplio promueve la autonomía pero exige personal capacitado y maduro."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-triangle-exclamation" style="color:var(--danger);"></i> Lo que el Organigrama NO Muestra</h3>
+                    <p>Es una gran herramienta, pero tiene una limitación conceptual crítica:</p>
+                    <div class="slide-visual-box" style="border-left: 5px solid var(--danger); padding:1rem; font-size:0.9rem;">
+                        <p style="margin:0 0 0.5rem 0; font-weight:700;"><b>La Organización Informal:</b></p>
+                        <p style="margin:0;">No captura las relaciones informales de amistad, las influencias reales de poder ni los canales informales de comunicación entre compañeros. Tampoco refleja el flujo real diario del trabajo operativo.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Debes recordar que el organigrama tiene límites. No captura la organización informal, las relaciones humanas dinámicas ni las redes invisibles de influencia y comunicación real que ocurren diariamente fuera de los canales oficiales."
+            }
         ],
-        audioText: "El organigrama es la representación visual formal de la estructura de la empresa. Revela la jerarquía, departamentalización y el tramo de control de la organización. Sin embargo, no captura la comunicación informal ni las relaciones dinámicas invisibles entre los empleados.",
         game: {
             type: "match",
             instruction: "Relaciona cada concepto con su definición en el organigrama:",
@@ -564,21 +651,73 @@ const TPO_SUBNODES = {
         pdfSource: "06-Sesion 08-TPO.pdf",
         keywords: ["mecanismos", "coordinación", "mintzberg", "ajuste mutuo", "supervisión directa", "normalización"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-arrows-spin" style="color:var(--purple);"></i> Los Mecanismos de Henry Mintzberg</h3>
-                <p>Mintzberg (1979) afirma que coordinar es el problema central del diseño organizativo. Desarrolló 5 mecanismos fundamentales:</p>
-                <ol style="font-size:0.9rem; line-height:1.6;">
-                    <li><b>Ajuste Mutuo:</b> Comunicación informal directa (ej. startup de programadores).</li>
-                    <li><b>Supervisión Directa:</b> Un jefe da órdenes directas y controla (ej. capataz de obra).</li>
-                    <li><b>Normalización de Procesos:</b> Procedimientos escritos estándar (ej. recetas en McDonald's).</li>
-                    <li><b>Normalización de Resultados:</b> Metas claras sobre qué entregar, sin importar el cómo (ej. gerentes con metas de venta).</li>
-                    <li><b>Normalización de Habilidades:</b> Saberes previos certificados (ej. médicos en una cirugía quirúrgica).</li>
-                </ol>
-            </div>
-            `
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-arrows-spin" style="color:var(--purple);"></i> El Enfoque de Henry Mintzberg</h3>
+                    <p>Henry Mintzberg (1979) afirma que coordinar es el problema central del diseño organizativo. Cuanto más se divide el trabajo en especialidades, más silos rígidos se crean. Para unirlos, Mintzberg identificó 5 mecanismos:</p>
+                    <div class="slide-visual-box" style="background:var(--purple-light); padding:1rem;">
+                        <p style="margin:0; font-size:0.9rem; font-style:italic; font-weight:700; color:var(--purple);">
+                            "Sin coordinación adecuada, la especialización en silos destruye más valor del que genera."
+                        </p>
+                    </div>
+                </div>
+                `,
+                audioText: "El gran teórico Henry Mintzberg señala que la coordinación es el corazón del diseño. Si las empresas dividen mucho el trabajo por especialidades sin coordinar horizontalmente, crean silos aislados que arruinan la productividad y la colaboración."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-comments" style="color:var(--accent-primary);"></i> 1. Ajuste Mutuo y 2. Supervisión Directa</h3>
+                    <p>Los dos mecanismos más básicos y directos de comunicación:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Ajuste Mutuo:</b> La coordinación ocurre por comunicación informal directa y horizontal entre compañeros. Ideal para pequeñas startups o equipos altamente innovadores (ej: 3 programadores en una oficina sin jefe formal).</p>
+                        <p style="margin:0;"><b>Supervisión Directa:</b> Un líder o jefe asume la responsabilidad del trabajo de los demás, dándoles órdenes específicas y controlando sus acciones presencialmente (ej: un capataz en una obra de construcción).</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Los mecanismos más directos son el ajuste mutuo y la supervisión directa. El ajuste mutuo coordina mediante comunicación informal directa entre pares; mientras que la supervisión directa introduce a un jefe que da órdenes e instrucciones de forma personal."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-scroll" style="color:var(--warning);"></i> 3. Normalización de Procesos</h3>
+                    <p>La coordinación se diseña antes de empezar a trabajar, estandarizando las acciones diarias mediante documentos escritos:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p>El trabajo se ejecuta siguiendo detallados manuales, flujogramas y políticas escritas oficiales. El contenido de la tarea ya está predefinido.</p>
+                        <p style="margin: 0; font-weight:700; color:var(--warning);">Ejemplos Clásicos: Las recetas paso a paso de McDonald's, los manuales de atención del Banco de la Nación o los protocolos tributarios de la SUNAT.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La normalización de procesos estandariza los procedimientos y tareas diarias por escrito. Las personas siguen manuales y flujogramas estrictos, como ocurre con las recetas precisas en McDonald's o con los procedimientos formales en la SUNAT."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-bullseye" style="color:var(--accent-primary);"></i> 4. Normalización de Resultados</h3>
+                    <p>La coordinación ocurre al estandarizar los **outputs** u objetivos finales del trabajo, dejando total libertad al colaborador sobre cómo lograrlos:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p>No se controlan las horas de conexión ni el método exacto utilizado, sino la entrega conforme de los resultados exigidos (calidad, volúmenes, ganancias).</p>
+                        <p style="margin:0; font-weight:700; color:var(--accent-primary);">Ejemplo Común: Gerentes divisionales con metas de facturación anual o programadores con sprints cerrados de entrega de código.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La normalización de resultados estandariza los objetivos y metas finales del trabajo. Se da total autonomía en el proceso siempre que el colaborador entregue el resultado esperado, como los gerentes comerciales que reportan rentabilidad."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-graduation-cap" style="color:var(--purple);"></i> 5. Normalización de Habilidades</h3>
+                    <p>La coordinación se basa en la **formación previa común** y estandarizada que poseen los profesionales especializados:</p>
+                    <div class="slide-visual-box" style="font-size: 0.9rem;">
+                        <p>Los miembros coordinan de forma natural porque comparten el mismo marco de conocimientos certificados de sus carreras.</p>
+                        <p style="margin:0; font-weight:700; color:var(--purple);">Ejemplo Clásico: Los cirujanos y anestesistas en una sala de operaciones. Saben qué hacer sin necesidad de que el director del hospital les dé un manual paso a paso durante la cirugía.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Finalmente, la normalización de habilidades coordina por los saberes y certificaciones profesionales previos de los empleados. En un quirófano, los cirujanos y médicos saben cómo sincronizarse porque comparten una misma formación universitaria especializada."
+            }
         ],
-        audioText: "Según Henry Mintzberg, la coordinación es fundamental para evitar silos organizacionales. Los cinco mecanismos son ajuste mutuo por comunicación informal, supervisión directa por mandos, y las normalizaciones de procesos, resultados y habilidades profesionales previas.",
         game: {
             type: "sort",
             instruction: "Clasifica cada caso en su mecanismo de coordinación correspondiente:",
@@ -598,27 +737,86 @@ const TPO_SUBNODES = {
         pdfSource: "06-Sesion 08-TPO.pdf",
         keywords: ["funcional", "divisional", "matricial", "red", "estructuras"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-network-wired" style="color:var(--accent-primary);"></i> Formas de Departamentalización</h3>
-                <p>Daft clasifica las estructuras según cómo agrupan a sus miembros:</p>
-                <div class="digest-table-wrapper" style="font-size: 0.8rem; margin:1rem 0;">
-                    <table class="digest-table" style="width:100%;">
-                        <thead>
-                            <tr><th>Estructura</th><th>Condición Ideal</th><th>Ejemplo</th></tr>
-                        </thead>
-                        <tbody>
-                            <tr><td><b>Funcional</b></td><td>1 solo producto, estable</td><td>Gloria S.A.</td></tr>
-                            <tr><td><b>Divisional</b></td><td>Alta variedad de productos o clientes</td><td>Alicorp / BCP</td></tr>
-                            <tr><td><b>Matricial</b></td><td>Proyectos complejos, doble reporte</td><td>Backus / IBM</td></tr>
-                            <tr><td><b>En Red</b></td><td>Servicios digitales, outsourcing</td><td>Rappi Perú</td></tr>
-                        </tbody>
-                    </table>
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-building-user" style="color:var(--accent-primary);"></i> 1. Estructura Funcional</h3>
+                    <p>Agrupa a las personas de acuerdo con las **funciones comunes** que desempeñan en la organización (Ventas, Finanzas, TI, Logística):</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem;">
+                        <p><b>Ventajas:</b> Economías de escala en conocimiento especializado, supervisión efectiva por pares técnicos y uso eficiente de recursos.</p>
+                        <p style="margin:0;"><b>Limitaciones:</b> Genera silos rígidos, respuesta lenta al cliente y la coordinación horizontal se hace lenta, recargando a la Gerencia General.</p>
+                        <p style="margin-top:0.5rem; font-weight:700; color:var(--accent-primary);">Ejemplo Peruano: Gloria S.A. centraliza sus departamentos corporativos en Lima.</p>
+                    </div>
                 </div>
-            </div>
-            `
+                `,
+                audioText: "La estructura funcional agrupa al personal por sus especialidades técnicas. Esto optimiza los costos y profundiza el conocimiento del área, pero genera silos departamentales rígidos con respuestas lentas al mercado. Gloria S.A. es un gran ejemplo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-boxes-stacked" style="color:var(--purple);"></i> 2. Estructura Divisional</h3>
+                    <p>En este diseño, los departamentos se agrupan de acuerdo con productos, servicios, clientes o regiones geográficas:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem;">
+                        <p>Cada división contiene todas las funciones necesarias (operaciones, marketing, ventas) siendo casi autosuficiente.</p>
+                        <p><b>Variante por Producto:</b> Alicorp divide en Consumo Masivo y Nutrición Animal.</p>
+                        <p><b>Variante por Cliente:</b> BCP divide en Banca Corporativa y Banca Personal.</p>
+                        <p style="margin:0;"><b>Variante por Región:</b> LATAM Airlines divide por países (Perú, Chile, Brasil).</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La estructura divisional fragmenta la organización en unidades de negocio casi independientes, divididas por productos, tipos de clientes o zonas geográficas. Es idónea para empresas grandes y diversificadas porque descentraliza el control operativo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-window-restore" style="color:var(--warning);"></i> 3. Estructura Matricial</h3>
+                    <p>Combina simultáneamente dos formas de departamentalización (funcional y de proyecto/producto) creando una **doble cadena de mando**:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem;">
+                        <p>El empleado reporta a dos jefes en simultáneo: un gerente funcional (que le da estabilidad técnica) y un gerente de proyecto (que le da flexibilidad comercial).</p>
+                        <p style="margin:0; color:var(--warning); font-weight:700;">Riesgo Principal: Conflicto continuo de autoridad y poder. Exige alta madurez organizacional.</p>
+                        <p style="margin-top:0.5rem; font-weight:700;">Ejemplo: Procter & Gamble Perú reportando por marcas y funciones.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La estructura matricial cruza la departamentalización funcional con la de proyectos, instaurando una doble cadena de mando en la que los colaboradores tienen dos jefes en paralelo. Aunque maximiza la flexibilidad, su gran talón de Aquiles son los conflictos de poder."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-circle-nodes" style="color:var(--accent-primary);"></i> 4. Estructura en Red (Ecosistema)</h3>
+                    <p>La organización **subcontrata** la mayoría de sus funciones clave a empresas externas separadas y las coordina desde un núcleo central pequeño apoyado en la tecnología:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem;">
+                        <p><b>Ventajas:</b> Máxima flexibilidad operativa, alta agilidad para entornos de gran incertidumbre y nula inversión en activos físicos fijos.</p>
+                        <p><b>Limitaciones:</b> Pérdida de control directo sobre los procesos subcontratados y alta dependencia de contratos contractuales.</p>
+                        <p style="margin:0; font-weight:700; color:var(--accent-primary);">Ejemplo Peruano: Rappi Perú coordina restaurantes, repartidores y usuarios sin poseer activos.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La estructura en red mantiene un núcleo de gestión pequeño y externaliza todo lo demás mediante alianzas y contratos. Ofrece la máxima flexibilidad operativa ante la incertidumbre, pero su riesgo es la pérdida del control total, tal como opera Rappi."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-table-columns" style="color:var(--purple);"></i> Comparativa Estratégica Integral</h3>
+                    <p>No existe el diseño perfecto; toda estructura requiere equilibrar pros y contras:</p>
+                    <div class="digest-table-wrapper" style="font-size:0.75rem; margin-top:0.5rem;">
+                        <table class="digest-table" style="width:100%;">
+                            <thead>
+                                <tr><th>Estructura</th><th>Ventaja Principal</th><th>Riesgo Mayor</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><b>Funcional</b></td><td>Eficiencia técnica y costos</td><td>Silos comunicativos</td></tr>
+                                <tr><td><b>Divisional</b></td><td>Orientación al cliente</td><td>Duplicidad de recursos</td></tr>
+                                <tr><td><b>Matricial</b></td><td>Flexibilidad y balance</td><td>Conflictos de doble reporte</td></tr>
+                                <tr><td><b>En Red</b></td><td>Máxima agilidad de escala</td><td>Pérdida de control</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                `,
+                audioText: "En resumen, no hay una estructura universal. La funcional ofrece alta eficiencia técnica a bajo costo pero genera silos. La divisional se enfoca en el cliente pero duplica recursos. La matricial da flexibilidad pero produce roces gerenciales, y la red escala sin límites pero con menos control."
+            }
         ],
-        audioText: "Las cuatro estructuras tradicionales son la funcional, que agrupa por especialidades como finanzas o ventas; la divisional, que agrupa por productos o clientes; la matricial, que maneja reporte dual; y la estructura en red, para firmas altamente distribuidas como Rappi.",
         game: {
             type: "match",
             instruction: "Relaciona cada tipo de estructura con su ejemplo corporativo representativo:",
@@ -636,35 +834,84 @@ const TPO_SUBNODES = {
         pdfSource: "07-SesiÃ³n 09-TPO.pdf",
         keywords: ["dimensiones", "diferenciación", "formalización", "centralización", "vertical", "horizontal"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-sliders" style="color:var(--purple);"></i> Dimensiones del Diseño Organizacional</h3>
-                <p>Las dimensiones describen la anatomía interna de cualquier estructura. Son 3 las variables clave:</p>
-                <ul>
-                    <li><b>Diferenciación Vertical:</b> Cantidad de niveles jerárquicos de autoridad (organizaciones altas vs. planas).</li>
-                    <li><b>Diferenciación Horizontal:</b> Nivel de especialización y división de puestos en áreas diferentes.</li>
-                    <li><b>Dispersión Física:</b> Nivel de descentralización geográfica de fábricas, oficinas y activos.</li>
-                </ul>
-            </div>
-            `,
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-lock" style="color:var(--accent-primary);"></i> Formalización y Centralización</h3>
-                <p>Son los dos mecanismos de control más extendidos en la teoría:</p>
-                <ul>
-                    <li><b>Formalización:</b> El grado en que las tareas están documentadas por escrito (manuales, reglamentos, códigos).</li>
-                    <li><b>Centralización:</b> Grado en que la toma de decisiones se concentra exclusivamente en la cúpula del ápice estratégico.</li>
-                </ul>
-            </div>
-            `
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-sliders" style="color:var(--purple);"></i> Dimensiones del Diseño Organizacional</h3>
+                    <p>Las dimensiones describen la anatomía interna de cualquier estructura. Son variables que configuran el grado de rigidez y flexibilidad de la organización.</p>
+                    <div class="slide-visual-box text-center">
+                        <p style="font-size:1rem; font-weight:700; color:var(--purple);">
+                            "Diferenciación, Formalización y Centralización son los tres ejes anatómicos de toda empresa."
+                        </p>
+                    </div>
+                </div>
+                `,
+                audioText: "Las dimensiones estructurales describen la anatomía del diseño organizativo. Configurando de forma deliberada el nivel de diferenciación, formalización y centralización, los líderes pueden definir el grado de control y flexibilidad de su organización."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-layer-group" style="color:var(--accent-primary);"></i> Las 3 Formas de Diferenciación</h3>
+                    <p>La diferenciación describe cómo la organización divide y subdivide sus tareas y recursos:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem; line-height: 1.5;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Horizontal:</b> Especialización de funciones. Indica la cantidad de departamentos y tareas especializadas diferentes creadas.</li>
+                            <li><b>Vertical:</b> Jerarquía y altura. Representa el número de niveles y jefaturas intermedias que separan a la gerencia del operario básico.</li>
+                            <li><b>Dispersión Física:</b> Geografía. Muestra qué tan dispersas geográficamente están las plantas, almacenes y oficinas operativas.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La diferenciación se divide en tres formas. La diferenciación horizontal mide la especialización y variedad de departamentos. La vertical cuantifica la cantidad de niveles jerárquicos de autoridad. Y la dispersión física representa la distancia geográfica de los activos corporativos."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-file-signature" style="color:var(--warning);"></i> La Formalización</h3>
+                    <p>La formalización es el grado en que la organización se apoya en reglas, manuales escritos, flujos de procesos y políticas oficiales para dirigir el comportamiento de sus miembros:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Alta Formalización:</b> Puestos rígidos donde el empleado tiene nula discrecionalidad y debe seguir el manual de operaciones al pie de la letra.</p>
+                        <p style="margin:0;"><b>Baja Formalización:</b> Puestos flexibles donde los colaboradores resuelven contingencias usando su propio criterio.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La formalización es la cantidad de documentación y reglas escritas que guían las labores diarias. Una alta formalización limita las decisiones del empleado obligándolo a seguir el protocolo, mientras que una formalización baja fomenta la iniciativa y la solución creativa."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-arrows-to-dot" style="color:var(--accent-primary);"></i> La Centralización de Autoridad</h3>
+                    <p>La centralización describe el **nivel jerárquico** en el que reside el poder y la autoridad para la toma de decisiones finales en la empresa:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Estructura Centralizada:</b> El poder reside estrictamente en el ápice estratégico (alta gerencia). Los gerentes medios y operarios solo ejecutan órdenes.</p>
+                        <p style="margin:0;"><b>Estructura Descentralizada:</b> La toma de decisiones se delega hacia los niveles jerárquicos más bajos, acelerando las respuestas operativas.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La centralización se refiere al lugar jerárquico donde se toman las decisiones. En las estructuras centralizadas el poder recae arriba en el CEO; mientras que en las descentralizadas el poder se distribuye a los niveles inferiores para dar mayor autonomía y rapidez."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-scale-balanced" style="color:var(--purple);"></i> Balance y Relación Dinámica</h3>
+                    <p>Las dimensiones anatómicas no operan aisladas, sino que se condicionan mutuamente de forma lógica:</p>
+                    <div class="slide-visual-box" style="font-size: 0.9rem;">
+                        <p>Un exceso de formalización y reglas escritas suele ir acompañado de alta centralización de decisiones críticas en el ápice.</p>
+                        <p style="margin: 0; color:var(--purple); font-weight:700;">Un diseño moderno equilibra estas variables según la contingencia del mercado.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Las dimensiones anatómicas se condicionan mutuamente. Generalmente, las empresas con una formalización estricta también suelen tener alta centralización, ya que el ápice de la empresa busca controlar cada decisión basándose en el cumplimiento de los manuales."
+            }
         ],
-        audioText: "Las dimensiones definen el diseño de la estructura. La diferenciación vertical mide los niveles jerárquicos. La diferenciación horizontal mide la división del trabajo. La formalización es la cantidad de manuales escritos, y la centralización indica si las decisiones las toma el ápice o se delegan.",
         game: {
-            type: "fill",
-            instruction: "Completa la relación de las diferenciaciones en la organización:",
-            sentence: "La diferenciación _BLANK_ mide los niveles jerárquicos de autoridad, mientras la diferenciación _BLANK_ mide la especialización.",
-            options: ["horizontal", "vertical"],
-            correct: ["vertical", "horizontal"]
+            type: "match",
+            instruction: "Relaciona cada dimensión anatómica con su característica clave:",
+            pairs: [
+                { left: "Diferenciación Vertical", right: "Niveles jerárquicos y altura del organigrama" },
+                { left: "Formalización", right: "Grado de uso de manuales de procesos escritos" },
+                { left: "Centralización", right: "Concentración del poder en el ápice estratégico" }
+            ]
         }
     },
     "2.2": {
@@ -672,61 +919,183 @@ const TPO_SUBNODES = {
         title: "Orgánica vs. Mecanicista",
         module: 2,
         pdfSource: "07-SesiÃ³n 09-TPO.pdf",
-        keywords: ["mecanicista", "orgánica", "burns", "stalker", "vuca", "turbulento", "estable"],
+        keywords: ["mecanicista", "orgánica", "burnout", "estable", "turbulento", "vuca"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-scale-balanced" style="color:var(--accent-primary);"></i> El Modelo de Burns & Stalker (1961)</h3>
-                <p>Burns y Stalker demostraron que la estructura de una empresa debe responder a la estabilidad de su entorno:</p>
-                <div class="slide-grid-2" style="font-size:0.8rem;">
-                    <div class="slide-visual-box" style="border-top:4px solid var(--accent-primary); margin:0;">
-                        <h5 style="color:var(--accent-primary); margin-bottom:0.25rem;">Mecanicista</h5>
-                        <p style="margin:0; color:var(--text-secondary);">Para entornos estables. Rígida, alta formalización, muy centralizada, control estricto.</p>
-                    </div>
-                    <div class="slide-visual-box" style="border-top:4px solid var(--success); margin:0;">
-                        <h5 style="color:var(--success); margin-bottom:0.25rem;">Orgánica</h5>
-                        <p style="margin:0; color:var(--text-secondary);">Para entornos turbulentos / VUCA. Flexible, baja formalización, descentralizada, ajuste mutuo.</p>
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-circle-nodes" style="color:var(--accent-primary);"></i> Burns y Stalker (1961)</h3>
+                    <p>Los investigadores Tom Burns y G.M. Stalker determinaron que no existe una estructura organizativa perfecta de forma universal. Clasificaron a las empresas en dos grandes polos conceptuales según su capacidad de adaptación al entorno:</p>
+                    <div class="slide-visual-box text-center" style="background:var(--accent-light);">
+                        <p style="margin:0; font-weight:700; color:var(--text-primary);">
+                            El diseño mecanicista frente al diseño orgánico.
+                        </p>
                     </div>
                 </div>
-            </div>
-            `
+                `,
+                audioText: "Tom Burns y G.M. Stalker revolucionaron el diseño en 1961 al demostrar que la estructura ideal depende del mercado. Dividieron los diseños en dos polos: las estructuras mecanicistas para la estabilidad, y las orgánicas para la turbulencia."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-gears" style="color:var(--purple);"></i> La Estructura Mecanicista</h3>
+                    <p>Es el diseño ideal para **entornos estables y predecibles** donde la clave competitiva es la eficiencia y la reducción de costos operativos:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem; line-height:1.5;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Alta formalización:</b> Reglas y manuales estrictos que guían todo.</li>
+                            <li><b>Alta centralización:</b> Las decisiones recaen estrictamente en la alta dirección.</li>
+                            <li><b>Comunicación vertical:</b> Las directrices fluyen de arriba hacia abajo formalmente.</li>
+                            <li><b>Tareas especializadas:</b> Roles fijos y muy delimitados.</li>
+                        </ul>
+                        <p style="margin-top:0.5rem; font-weight:700; color:var(--purple);">Ejemplos: Entidades reguladoras del estado, líneas de producción masiva en fábricas.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La estructura mecanicista se caracteriza por una alta formalización y centralización, con canales formales verticales y tareas extremadamente especializadas y rígidas. Es idónea para mercados predecibles y estables donde la eficiencia de costos es la prioridad."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-leaf" style="color:var(--warning);"></i> La Estructura Orgánica</h3>
+                    <p>Es el diseño óptimo para **entornos dinámicos, turbulentos e inciertos** donde la velocidad de adaptación es la mayor ventaja del negocio:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem; line-height:1.5;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Baja formalización:</b> Se prefiere la flexibilidad ante las reglas rígidas.</li>
+                            <li><b>Alta descentralización:</b> El poder de decisión se otorga a los operarios.</li>
+                            <li><b>Comunicación horizontal:</b> La información fluye directamente entre departamentos.</li>
+                            <li><b>Roles fluidos:</b> El personal colabora dinámicamente según la necesidad.</li>
+                        </ul>
+                        <p style="margin-top:0.5rem; font-weight:700; color:var(--warning);">Ejemplos: Consultoras estratégicas de TI, agencias de publicidad creativa.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La estructura orgánica destaca por ser altamente flexible, descentralizada y colaborativa, con roles fluidos y comunicación principalmente horizontal. Es la mejor opción ante mercados de alta volatilidad donde reaccionar rápido es vital para sobrevivir."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-hurricane" style="color:var(--danger);"></i> La Incertidumbre del Entorno VUCA</h3>
+                    <p>Los entornos del siglo XXI se describen bajo la sigla militar **VUCA**:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>V</b>olatilidad, <b>U</b>ncertainty (Incertidumbre), <b>C</b>omplejidad y <b>A</b>mbigüedad.</p>
+                        <p style="margin:0; font-weight:700; color:var(--danger);">Bajo un entorno VUCA (ej: crisis sanitarias globales, disrupción por Inteligencia Artificial), los diseños mecanicistas colapsan por su lentitud. La agilidad orgánica se vuelve obligatoria.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "En el siglo veintiuno, las empresas navegan entornos VUCA, caracterizados por la volatilidad, incertidumbre, complejidad y ambigüedad. En este contexto de disrupción constante, los diseños mecanicistas fallan por lentos y las organizaciones requieren organicidad para cambiar de rumbo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-table-cells" style="color:var(--accent-primary);"></i> Resumen de Diferencias Clave</h3>
+                    <p>Contrastemos ambos modelos de diseño según sus dimensiones fundamentales:</p>
+                    <div class="digest-table-wrapper" style="font-size:0.75rem; margin-top:0.5rem;">
+                        <table class="digest-table" style="width:100%;">
+                            <thead>
+                                <tr><th>Dimensión</th><th>Mecanicista</th><th>Orgánica</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td><b>Entorno</b></td><td>Estable, predecible</td><td>Dinámico, turbulento</td></tr>
+                                <tr><td><b>Decisión</b></td><td>Centralizada en CEO</td><td>Descentralizada en equipos</td></tr>
+                                <tr><td><b>Especialización</b></td><td>Alta, tareas fijas</td><td>Baja, roles fluidos</td></tr>
+                                <tr><td><b>Mecanismo</b></td><td>Normalización procesos</td><td>Ajuste mutuo</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                `,
+                audioText: "Para resumir, las estructuras mecanicistas centralizan las decisiones en el CEO y estandarizan tareas para mercados estables; en cambio, las estructuras orgánicas descentralizan la autoridad y usan el ajuste mutuo informal para adaptarse dinámicamente a la turbulencia."
+            }
         ],
-        audioText: "Burns y Stalker identificaron que en entornos estables funciona una estructura mecanicista, con alta centralización y manuales rígidos. Pero en entornos inciertos y turbulentos, se requiere una estructura orgánica, flexible y altamente descentralizada basada en ajuste mutuo.",
         game: {
             type: "sort",
-            instruction: "Clasifica los atributos estructurales en Mecanicista u Orgánica:",
-            columns: ["Mecanicista", "Orgánica"],
+            instruction: "Clasifica cada característica según corresponda al diseño Mecanicista u Orgánico:",
+            columns: ["Diseño Mecanicista", "Diseño Orgánico"],
             items: [
-                { name: "Alta Formalización y Reglas Escritas", category: "Mecanicista" },
-                { name: "Equipos de Trabajo Autónomos y Colaboración", category: "Orgánica" },
-                { name: "Poder de Decisión Concentrado en el Ápice", category: "Mecanicista" },
-                { name: "Comunicación Horizontal y Ajuste Mutuo", category: "Orgánica" }
+                { name: "Alta centralización de decisiones en el CEO", category: "Diseño Mecanicista" },
+                { name: "Roles fluidos y adaptables por proyectos", category: "Diseño Orgánico" },
+                { name: "Canales formales de comunicación vertical", category: "Diseño Mecanicista" },
+                { name: "Coordinación basada en el Ajuste Mutuo", category: "Diseño Orgánico" }
             ]
         }
     },
     "2.3": {
         id: "2.3",
-        title: "Contingencia y Tamaño",
+        title: "Contingencia Tecnológica y Tamaño",
         module: 2,
         pdfSource: "07-SesiÃ³n 09-TPO.pdf",
-        keywords: ["woodward", "tecnología", "masiva", "lotes", "proceso continuo", "tamaño"],
+        keywords: ["woodward", "contingencia", "tecnología", "lotes", "masiva", "continua", "tamaño"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-industry" style="color:var(--purple);"></i> Tecnología de Woodward (1965)</h3>
-                <p>Joan Woodward estudió cómo la tecnología industrial impacta el diseño estructural de la organización:</p>
-                <ul>
-                    <li><b>Producción Unitaria / Lotes Pequeños:</b> Hecho a medida. Requiere estructura <b>orgánica</b> adaptable.</li>
-                    <li><b>Producción Masiva / Lotes Grandes:</b> Líneas de montaje estándar. Requiere estructura <b>mecanicista</b> muy formalizada (ej. autos).</li>
-                    <li><b>Proceso Continuo:</b> Altamente automatizada (ej. refinería). Requiere estructura <b>orgánica</b> ágil con supervisión técnica.</li>
-                </ul>
-            </div>
-            `
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-arrows-to-eye" style="color:var(--accent-primary);"></i> Joan Woodward (1965)</h3>
+                    <p>La investigadora Joan Woodward estudió 100 empresas manufactureras británicas y demostró científicamente que **la tecnología de producción determina la estructura óptima**:</p>
+                    <div class="slide-visual-box text-center">
+                        <p style="font-size:1rem; font-style:italic; font-weight:700; color:var(--accent-primary);">
+                            "Las empresas con mejor desempeño tenían estructuras perfectamente alineadas con su tipo de tecnología."
+                        </p>
+                    </div>
+                </div>
+                `,
+                audioText: "Joan Woodward demostró en 1965 que no existe una estructura óptima universal. Su investigación con cien empresas británicas evidenció que el tipo de tecnología utilizada en la producción de bienes determina de forma contingente cuál es el mejor diseño organizativo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-palette" style="color:var(--purple);"></i> 1. Producción Unitaria o Lotes Pequeños</h3>
+                    <p>Los productos se fabrican **a pedido del cliente o de forma artesanal**, por lo que cada unidad es diferente y única:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Estructura Óptima:</b> Orgánica. Requiere pocos niveles jerárquicos, baja formalización y una alta comunicación informal (Ajuste Mutuo) entre operarios altamente calificados.</p>
+                        <p style="margin: 0; font-weight:700; color:var(--purple);">Ejemplos actuales: Estudios de arquitectura, desarrollo de software a medida, talleres de sastrería fina.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La producción unitaria o por lotes pequeños manufactura productos personalizados y a medida del cliente. Su estructura óptima es orgánica, debido a que requiere una alta comunicación informal y una gran flexibilidad técnica para responder a los requerimientos cambiantes."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-industry" style="color:var(--warning);"></i> 2. Producción Masiva o en Serie</h3>
+                    <p>Se fabrican **grandes volúmenes de productos estandarizados** en líneas de ensamblaje masivas:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Estructura Óptima:</b> Mecanicista. Para maximizar la velocidad y reducir costos, se requiere alta división del trabajo, gran cantidad de manuales escritos y centralización estricta.</p>
+                        <p style="margin:0; font-weight:700; color:var(--warning);">Ejemplos actuales: Fábricas automotrices, líneas de producción láctea (Gloria S.A.), ensambladoras de electrodomésticos.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La producción masiva genera grandes volúmenes de artículos totalmente idénticos. Su diseño ideal es mecanicista, ya que depende de una rígida división del trabajo y de manuales estandarizados detallados que garanticen la máxima velocidad con menores costos."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-filter" style="color:var(--accent-primary);"></i> 3. Producción Continua</h3>
+                    <p>El proceso de producción es **ininterrumpido (las 24 horas)**, automatizado y gestionado por ingenieros desde salas de control digital:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Estructura Óptima:</b> Orgánica. Al automatizarse el trabajo rutinario, los operarios son especialistas técnicos que gestionan excepciones complejas mediante la coordinación horizontal por resultados.</p>
+                        <p style="margin:0; font-weight:700; color:var(--accent-primary);">Ejemplos actuales: Refinerías de petróleo, plantas industriales de tratamiento de agua potable, data centers corporativos.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La producción de proceso continuo opera de forma automatizada las veinticuatro horas. Curiosamente, su estructura óptima vuelve a ser orgánica, ya que las tareas rutinarias son hechas por máquinas, y los operarios son técnicos dedicados a resolver emergencias en equipo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-minimize" style="color:var(--purple);"></i> El Impacto del Tamaño y Ciclo de Vida</h3>
+                    <p>Además de la tecnología, el **tamaño** de la empresa es una contingencia crucial en el diseño:</p>
+                    <div class="slide-visual-box" style="font-size: 0.9rem;">
+                        <p><b>Startups Pequeñas:</b> Baja formalización y centralizadas en el fundador.</p>
+                        <p style="margin:0;"><b>Corporaciones Grandes:</b> Al crecer en personal, se ven obligadas a formalizarse, definir manuales y descentralizar responsabilidades para evitar cuellos de botella en la toma de decisiones.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El tamaño de la organización también impacta el diseño. Las empresas pequeñas inician con poca formalización y mucha comunicación directa, pero al expandirse, se ven obligadas a documentar reglas escritas y descentralizar decisiones para evitar atascos operativos."
+            }
         ],
-        audioText: "Joan Woodward descubrió que la tecnología empleada determina la estructura. Las empresas de producción masiva necesitan controles rígidos y mecanicistas, mientras que las firmas de lotes pequeños o de procesos altamente automatizados operan mejor de forma orgánica.",
         game: {
             type: "match",
-            instruction: "Relaciona la tecnología industrial con la estructura contingente recomendada:",
+            instruction: "Relaciona cada tecnología de Woodward con su estructura óptima:",
             pairs: [
                 { left: "Producción por Lotes Pequeños", right: "Estructura Orgánica para alta flexibilidad" },
                 { left: "Producción Masiva estándar", right: "Estructura Mecanicista para máxima eficiencia" },
@@ -741,23 +1110,72 @@ const TPO_SUBNODES = {
         pdfSource: "08-SesiÃ³n 10-TPO.pdf",
         keywords: ["estrella", "galbraith", "vértices", "alineamiento", "diseño", "dimensiones"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-star" style="color:var(--warning);"></i> Modelo Estrella de Jay Galbraith</h3>
-                <p>El diseño de una organización es exitoso únicamente cuando existe un <b>alineamiento armonioso</b> entre 5 vértices de diseño estratégico:</p>
-                <div class="slide-visual-box" style="font-size:0.85rem; padding:0.75rem;">
-                    <ul style="margin:0; padding-left:1.25rem;">
-                        <li><b>Estrategia:</b> Visión, metas comerciales y ventajas competitivas.</li>
-                        <li><b>Estructura:</b> Ubicación del poder de decisión y departamentalización.</li>
-                        <li><b>Procesos:</b> Canales de información y mecanismos de flujo horizontal.</li>
-                        <li><b>Recompensas:</b> Incentivos, OKRs y motivadores económicos/sociales.</li>
-                        <li><b>Personal:</b> Selección, cultura y desarrollo de talento.</li>
-                    </ul>
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-star" style="color:var(--warning);"></i> Modelo Estrella de Jay Galbraith</h3>
+                    <p>Jay Galbraith enseña en su teoría del diseño que una organización exitosa no depende únicamente de su organigrama. El diseño organizativo consta de **5 vértices interconectados** que forman una estrella y deben estar alineados:</p>
+                    <div class="slide-visual-box text-center" style="background:var(--warning-light);">
+                        <p style="margin:0; font-weight:700; color:var(--warning);">
+                            Estrategia, Estructura, Procesos, Recompensas y Personal.
+                        </p>
+                    </div>
                 </div>
-            </div>
-            `
+                `,
+                audioText: "El Modelo Estrella de Jay Galbraith establece que la efectividad no radica solo en el organigrama. Un diseño bien balanceado exige un alineamiento armonioso entre cinco vértices estratégicos. Si descuidas uno de ellos, se sabotea el éxito de toda la empresa."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-bullseye" style="color:var(--accent-primary);"></i> 1. Estrategia y 2. Estructura</h3>
+                    <p>Los dos primeros pilares que definen el rumbo y el poder en la organización:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Estrategia:</b> Es el pilar de inicio. Define la visión de la empresa, las metas a largo plazo y las ventajas competitivas en el mercado.</p>
+                        <p style="margin:0;"><b>Estructura:</b> Determina dónde reside la autoridad formal de decisión y cómo se agrupan las áreas operativas (criterio de departamentalización).</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Los dos primeros vértices son la estrategia y la estructura. La estrategia establece el rumbo y objetivos comerciales que guiarán la ventaja competitiva. La estructura materializa el poder, definiendo los canales formales y dónde residen las decisiones operativas."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-arrows-split-up-and-left" style="color:var(--purple);"></i> 3. Procesos (Información Horizontal)</h3>
+                    <p>Los **procesos** determinan el flujo de datos e información a través de toda la estructura de la empresa:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p>Son los mecanismos de control e información lateral que rompen las barreras departamentales tradicionales, garantizando que el trabajo fluya de forma horizontal sin atascarse.</p>
+                        <p style="margin:0; font-weight:700; color:var(--purple);">Ejemplo: Flujos integrados por ERPs SAP, reuniones de sincronización entre áreas o comités de desarrollo.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El tercer vértice son los procesos, que definen cómo fluyen los datos y la información a lo largo de la estructura. Son los canales de comunicación y control lateral que permiten romper los silos departamentales, agilizando el flujo diario del trabajo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-award" style="color:var(--accent-primary);"></i> 4. Recompensas (Los Incentivos)</h3>
+                    <p>El pilar que define los motivadores económicos y de reconocimiento en la organización:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p>Mide el desempeño a través de indicadores clave, bonos anuales, metas y ascensos profesionales.</p>
+                        <p style="margin:0; font-weight:700; color:var(--accent-primary);">Principio: Los incentivos deben premiar las conductas que la estrategia exige. Si la estrategia requiere colaboración pero las recompensas premian solo metas individuales de silo, el diseño fallará por incoherencia.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El cuarto vértice, las recompensas, gestiona los incentivos y métricas de desempeño del personal. Estos deben recompensar las conductas deseadas. Si premias únicamente los logros individuales de silos pero tu estrategia pide trabajo colaborativo, las personas elegirán su beneficio individual."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-users" style="color:var(--purple);"></i> 5. Personal (Talento y Cultura)</h3>
+                    <p>Este vértice define las políticas de selección de personal, la formación corporativa, el desarrollo del talento y la cultura organizacional:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p>Alinea los conocimientos y competencias de las personas con el modelo operativo. Un gran diseño organizativo es inútil si la empresa no selecciona personal compatible con esa cultura de trabajo.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El quinto vértice es el personal. Representa la selección de talento, la capacitación técnica y la compatibilidad cultural. Ninguna estructura, por más inteligente que sea, funcionará de manera efectiva si carece del talento humano y competencias adecuadas para operarla."
+            }
         ],
-        audioText: "El Modelo Estrella de Jay Galbraith enseña que el diseño exitoso requiere el alineamiento armonioso de cinco vértices estratégicos: Estrategia, Estructura, Procesos, Recompensas y Personal. Si uno falla, sabotea los objetivos de toda la empresa.",
         game: {
             type: "match",
             instruction: "Relaciona cada vértice de la Estrella de Galbraith con su definición técnica:",
@@ -775,18 +1193,78 @@ const TPO_SUBNODES = {
         pdfSource: "08-SesiÃ³n 10-TPO.pdf",
         keywords: ["disonancia", "coherencia", "alineamiento", "incoherencia", "sabotea"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-link-slash" style="color:var(--danger);"></i> La Disonancia de Diseño</h3>
-                <p>La disonancia ocurre cuando los componentes de la Estrella se contradicen entre sí. Esto sabotea silenciosamente la estrategia comercial de la empresa.</p>
-                <div class="slide-visual-box" style="border-left: 5px solid var(--danger); background: var(--danger-bg); padding:1rem;">
-                    <h5 style="color:var(--danger); margin:0 0 0.5rem 0;">Ejemplo Crítico de Disonancia:</h5>
-                    <p style="margin:0; font-size:0.9rem;">Exigir que las áreas operen en equipos ágiles multidisciplinarios (Estructura) pero recompensar a los empleados únicamente por su desempeño individual y aislado por silos (Recompensas).</p>
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-link-slash" style="color:var(--danger);"></i> ¿Qué es la Disonancia de Diseño?</h3>
+                    <p>La **disonancia de diseño** ocurre cuando las variables o vértices de la Estrella de Galbraith se contradicen abiertamente entre sí en el día a día:</p>
+                    <div class="slide-visual-box" style="border-left: 5px solid var(--danger); background: var(--danger-bg); padding:1rem; font-size:0.9rem;">
+                        <p style="margin:0 0 0.5rem 0; font-weight:700; color:var(--danger);">Ejemplo de Incoherencia Crítica:</p>
+                        <p style="margin:0;">Exigir que las áreas comerciales operen en equipos ágiles multidisciplinarios y colaboren de forma horizontal (Estructura y Procesos), pero recompensar y dar bonos a los empleados únicamente por su desempeño individual (Recompensas).</p>
+                    </div>
                 </div>
-            </div>
-            `
+                `,
+                audioText: "La disonancia de diseño ocurre cuando los vértices se contradicen directamente. Un ejemplo típico es exigirle agilidad lateral a tus empleados pero seguir evaluando y entregándoles bonificaciones en base a su desempeño aislado por silos funcionales."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-triangle-exclamation" style="color:var(--warning);"></i> Consecuencias de la Disonancia</h3>
+                    <p>Cuando la disonancia se instala en la organización, sabotea silenciosamente la ejecución de la estrategia competitiva:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Frustración y Confusión:</b> El empleado no comprende a qué comportamiento darle prioridad.</li>
+                            <li><b>Lentitud de Respuesta:</b> El trabajo horizontal se sabotea por las peleas de poder internas.</li>
+                            <li><b>Pérdida de Dinero:</b> Procesos ineficientes con silos refractarios al cambio.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "Las consecuencias de la disonancia son sumamente destructivas. Generan frustración y confusión en tus colaboradores, lentitud ante las necesidades de tus clientes, y graves pérdidas de rentabilidad debido a guerras internas por objetivos departamentales opuestos."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-layer-group" style="color:var(--purple);"></i> Diseño en Capas (Layered Design)</h3>
+                    <p>Galbraith propone superar la disonancia mediante un diseño estructurado en capas. No basta con dibujar un nuevo organigrama, debes diseñar a la par:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem; line-height:1.5;">
+                        <ol style="margin:0; padding-left:1.25rem;">
+                            <li><b>La Estructura Formal:</b> El reparto oficial del poder de decisión.</li>
+                            <li><b>Los Procesos Horizontales:</b> Cómo se comunicarán las distintas divisiones.</li>
+                            <li><b>Los Sistemas de Gestión del Talento:</b> Cómo seleccionamos y recompensamos conductas colaborativas.</li>
+                        </ol>
+                    </div>
+                </div>
+                `,
+                audioText: "Para superar la disonancia, Galbraith propone diseñar en capas. No te limites a cambiar los puestos y reportes del organigrama formal; debes definir al mismo tiempo los procesos horizontales de comunicación y los incentivos para tu personal."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-arrows-rotate" style="color:var(--accent-primary);"></i> Principio de Iteración Continua</h3>
+                    <p>El diseño organizacional no es un evento administrativo único que se realiza cada cinco años. Es un **proceso vivo y continuo**:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p>Los modelos híbridos y complejos deben iterarse y ajustarse constantemente a medida que el negocio acumula aprendizaje, la competencia lanza innovaciones y el entorno cambia de rumbo.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El diseño organizativo no es una tarea de una sola vez. Es un proceso continuo e iterativo. A medida que el entorno cambia y que la empresa acumula experiencia práctica, la estructura debe irse adaptando y optimizando de forma constante."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-check-double" style="color:var(--purple);"></i> El Veredicto de Galbraith</h3>
+                    <p>El mensaje central que debes recordar para tu examen sobre Jay Galbraith:</p>
+                    <div class="slide-visual-box text-center" style="background:var(--purple-light);">
+                        <p style="margin:0; font-size:0.95rem; font-weight:700; color:var(--purple);">
+                            "El diseño organizacional exitoso reside en la coherencia de todo el sistema."
+                        </p>
+                    </div>
+                </div>
+                `,
+                audioText: "El mensaje central que debes recordar es que la coherencia integral del sistema de diseño es el verdadero factor crítico. Los cinco vértices de tu estrella organizativa deben mirar y tirar hacia el mismo objetivo estratégico."
+            }
         ],
-        audioText: "La disonancia de diseño ocurre cuando los vértices se contradicen. Por ejemplo, si se exige agilidad y trabajo en equipo pero el sistema de incentivos evalúa de forma individual y por silos tradicionales, se genera una incoherencia destructiva.",
         game: {
             type: "fill",
             instruction: "Completa la idea de Galbraith sobre las contradicciones de diseño:",
@@ -802,21 +1280,72 @@ const TPO_SUBNODES = {
         pdfSource: "09-Sesion11-TPO.pdf",
         keywords: ["ápice", "línea media", "núcleo", "tecnoestructura", "staff", "pilares", "partes"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-cubes" style="color:var(--purple);"></i> Los 5 Componentes Clave (1979)</h3>
-                <p>Henry Mintzberg establece que toda organización compleja consta de cinco componentes clave:</p>
-                <ul>
-                    <li><b>Ápice Estratégico:</b> Alta dirección, CEO y Directorio encargados de la visión global.</li>
-                    <li><b>Línea Media:</b> Gerentes de enlace entre el ápice y las operaciones.</li>
-                    <li><b>Núcleo de Operaciones:</b> Empleados que ejecutan el trabajo básico de producción.</li>
-                    <li><b>Tecnoestructura:</b> Analistas que diseñan reglas y estandarizan procesos.</li>
-                    <li><b>Staff de Apoyo:</b> Soporte indirecto a las actividades de la empresa (TI, legal, limpieza).</li>
-                </ul>
-            </div>
-            `
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-cubes" style="color:var(--purple);"></i> La Estructura de Mintzberg (1979)</h3>
+                    <p>Henry Mintzberg establece que toda organización compleja consta de **cinco componentes o pilares básicos** que actúan interconectados:</p>
+                    <div class="slide-visual-box text-center" style="background:var(--purple-light);">
+                        <p style="margin:0; font-weight:700; color:var(--purple);">
+                            Ápice, Línea Media, Núcleo de Operaciones, Tecnoestructura y Staff de Apoyo.
+                        </p>
+                    </div>
+                </div>
+                `,
+                audioText: "Henry Mintzberg postuló en 1979 que toda organización, sin importar su industria, está conformada por cinco pilares anatómicos principales que colaboran entre sí. Entender estas cinco partes te permitirá diagnosticar la estructura."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-shield-halved" style="color:var(--accent-primary);"></i> Ápice Estratégico y Núcleo Operativo</h3>
+                    <p>Los dos extremos de la jerarquía de una organización:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Ápice Estratégico:</b> La alta dirección (Directorio, Gerente General, CEO). Su rol principal es garantizar que la empresa cumpla su misión, diseñando la visión y estrategia global.</p>
+                        <p style="margin:0;"><b>Núcleo de Operaciones:</b> Los trabajadores que realizan el trabajo básico de producción de bienes o entrega de servicios directos a los clientes.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "En los extremos de la organización se ubican el ápice estratégico y el núcleo operativo. El ápice está constituido por la alta dirección responsable del rumbo global, mientras que el núcleo lo conforman quienes producen directamente los bienes o servicios."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-grip-lines-vertical" style="color:var(--warning);"></i> La Línea Media</h3>
+                    <p>Es la cadena de **gerentes intermedios** que une al ápice estratégico con el núcleo de operaciones:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p>Su función es servir de enlace vertical, transmitiendo las metas y directivas del ápice corporativo hacia abajo, supervisando directamente a los jefes de equipo de primera línea e informando sobre el avance diario de las operaciones.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La línea media está conformada por las gerencias intermedias. Sirven como un canal de enlace e información bidireccional, traduciendo las visiones y planes estratégicos del ápice a metas concretas para el núcleo de operaciones."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-calculator" style="color:var(--accent-primary);"></i> La Tecnoestructura</h3>
+                    <p>Los analistas y profesionales encargados de diseñar y proponer mejoras en los métodos de trabajo de los demás:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Su Rol Dominante:</b> Estandarizan los procesos de la empresa (normalización). No ejecutan ni supervisan directamente la producción, sino que diseñan las reglas del juego.</p>
+                        <p style="margin:0; font-weight:700; color:var(--accent-primary);">Ejemplos: Analistas de procesos, auditores contables, ingenieros de calidad, estandarizadores de TI.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La tecnoestructura está compuesta por analistas especializados que no fabrican nada directamente, sino que diseñan los manuales y procesos operativos. Son los responsables de la normalización del trabajo en la organización."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-handshake-angle" style="color:var(--purple);"></i> El Staff de Apoyo</h3>
+                    <p>Las unidades especializadas destinadas a proporcionar un **soporte indirecto** a las actividades esenciales de la empresa:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p>No forman parte del núcleo productivo directo ni estandarizan los procesos de los demás, sino que brindan servicios de asistencia general.</p>
+                        <p style="margin:0; font-weight:700; color:var(--purple);">Ejemplos: El área de Asesoría Legal corporativa, servicios de mantenimiento de oficinas, seguridad de planta o cafetería.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El staff de apoyo son unidades que brindan asistencia indirecta a la empresa. No forman parte del flujo de operaciones pero son indispensables, tales como el departamento legal, la seguridad física o el soporte de sistemas."
+            }
         ],
-        audioText: "Mintzberg determinó que las organizaciones complejas tienen cinco partes esenciales: el ápice estratégico o alta dirección; la línea media o gerencias medias; el núcleo operativo; la tecnoestructura que define procesos; y el staff que brinda soporte indirecto.",
         game: {
             type: "sort",
             instruction: "Clasifica cada puesto en la parte de la organización de Mintzberg correcta:",
@@ -831,52 +1360,198 @@ const TPO_SUBNODES = {
     },
     "4.2": {
         id: "4.2",
-        title: "Configuración Simple y Mecánica",
+        title: "Estructura Simple y Burocracia Mecánica",
         module: 4,
         pdfSource: "09-Sesion11-TPO.pdf",
         keywords: ["simple", "maquinal", "mecánica", "burocracia", "ápice", "tecnoestructura"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-cube" style="color:var(--accent-primary);"></i> Las Dos Primeras Configuraciones</h3>
-                <p>Mintzberg agrupó las organizaciones según qué parte predomina y qué mecanismo coordina:</p>
-                <ul>
-                    <li><b>Estructura Simple:</b> Predomina el <b>Ápice Estratégico</b>. Coordinación por <b>Supervisión Directa</b>. Flexible, centralizada en el dueño (ej. pequeña tienda o startup recién nacida).</li>
-                    <li><b>Burocracia Maquinal o Mecánica:</b> Predomina la <b>Tecnoestructura</b>. Coordinación por <b>Normalización de Procesos</b>. Rígida, eficiente, altamente regulada (ej. SUNAT, líneas aéreas).</li>
-                </ul>
-            </div>
-            `
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-cube" style="color:var(--accent-primary);"></i> Configuraciones Estructurales</h3>
+                    <p>Mintzberg agrupó a las organizaciones en configuraciones o modelos puros según **cuál de los cinco pilares predomina** y **qué mecanismo de coordinación domina** en el diseño. Veremos las dos primeras.</p>
+                    <div class="slide-visual-box text-center">
+                        <p style="font-size:1rem; font-weight:700; color:var(--accent-primary);">
+                            Estructura Simple frente a Burocracia Mecánica.
+                        </p>
+                    </div>
+                </div>
+                `,
+                audioText: "Mintzberg descubrió que las partes de una organización se agrupan de formas lógicas. Creó cinco configuraciones puras. La primera es la estructura simple, dominada por el líder, y la segunda es la burocracia maquinal, dominada por las reglas."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-bolt" style="color:var(--purple);"></i> 1. La Estructura Simple</h3>
+                    <p>Es la configuración básica, plana, ágil y altamente centralizada:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem; line-height:1.5;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Parte Dominante:</b> El **Ápice Estratégico** (el fundador o dueño).</li>
+                            <li><b>Mecanismo de Coordinación:</b> **Supervisión Directa**.</li>
+                            <li><b>Características:</b> Nula formalización de procesos, tramos de control muy amplios y flexibilidad extrema.</li>
+                            <li><b>Ejemplos:</b> Startups en fase semilla, bodegas de barrio o consultorías pequeñas.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La estructura simple es la configuración clásica de las empresas nacientes. Está dominada por el ápice estratégico, es decir por el dueño, y coordina a través de supervisión directa personal, careciendo de formalización pero con alta flexibilidad."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-gears" style="color:var(--warning);"></i> 2. La Burocracia Mecánica (Maquinal)</h3>
+                    <p>Es el modelo puro diseñado para la **eficiencia a gran escala**, con puestos de trabajo rígidos y altamente estandarizados:</p>
+                    <div class="slide-visual-box" style="font-size:0.85rem; line-height:1.5;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Parte Dominante:</b> La **Tecnoestructura** (analistas diseñadores de procesos).</li>
+                            <li><b>Mecanismo de Coordinación:</b> **Normalización de Procesos**.</li>
+                            <li><b>Características:</b> Extrema formalización, centralización vertical y tareas muy repetitivas.</li>
+                            <li><b>Ejemplos:</b> SUNAT, Banco de la Nación, fábricas de ensamblaje industrial.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La burocracia maquinal o mecánica busca la eficiencia extrema en tareas predecibles y masivas. Está dominada por la tecnoestructura y se coordina a través de la normalización estricta de procesos, como en la SUNAT o en aerolíneas comerciales."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-triangle-exclamation" style="color:var(--danger);"></i> Patología de la Burocracia Mecánica</h3>
+                    <p>Aunque es altamente eficiente en costos, este diseño puro arrastra importantes limitaciones humanas:</p>
+                    <div class="slide-visual-box" style="border-left: 5px solid var(--danger); padding:1rem; font-size:0.9rem;">
+                        <p style="margin:0 0 0.5rem 0; font-weight:700;"><b>Obsesión por el Control:</b></p>
+                        <p style="margin:0;">Los trabajadores del núcleo operativo se sienten alienados debido a tareas repetitivas y nula autonomía. El área se vuelve refractaria y lenta a los cambios del cliente.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El gran defecto de la burocracia maquinal es su extrema rigidez. La obsesión corporativa por controlar los manuales provoca la alienación del operario y hace que la organización sea lenta e incapaz de adaptarse ante las novedades competitivas."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-road" style="color:var(--purple);"></i> Transición Obligatoria de Crecimiento</h3>
+                    <p>Una startup exitosa que inició como *Estructura Simple* y crece exponencialmente en clientes y personal, se ve **obligada a migrar** hacia la burocracia formal para no colapsar administrativamente.</p>
+                    <div class="slide-visual-box text-center" style="background:var(--purple-light);">
+                        <p style="margin:0; font-size:0.95rem; font-weight:700; color:var(--purple);">
+                            "El crecimiento de volumen exige normalización de procesos."
+                        </p>
+                    </div>
+                </div>
+                `,
+                audioText: "A medida que una pequeña empresa crece en volumen y personal, la coordinación informal inicial colapsa. Esto obliga a los fundadores a transicionar su estructura simple hacia una burocracia formalizada para garantizar la consistencia en gran escala."
+            }
         ],
-        audioText: "La estructura simple está centralizada en el dueño, gobernada por supervisión directa y el ápice estratégico. En contraste, la burocracia maquinal es rígida, eficiente y gobernada por manuales de procesos diseñados por la tecnoestructura.",
         game: {
-            type: "match",
-            instruction: "Relaciona la configuración estructural con su elemento dominante clave:",
-            pairs: [
-                { left: "Estructura Simple", right: "Ápice Estratégico dominando vía Supervisión Directa" },
-                { left: "Burocracia Mecánica", right: "Tecnoestructura estandarizando los Procesos de trabajo" }
-            ]
+            type: "fill",
+            instruction: "Completa las partes clave en la Burocracia Mecánica según Mintzberg:",
+            sentence: "En la burocracia maquinal predomina la _BLANK_ y se coordina mediante la normalización de _BLANK_.",
+            options: ["procesos", "tecnoestructura"],
+            correct: ["tecnoestructura", "procesos"]
         }
     },
     "4.3": {
         id: "4.3",
-        title: "Profesional, Divisional y Adhocracia",
+        title: "Burocracia Profesional, Divisional y Adhocracia",
         module: 4,
         pdfSource: "09-Sesion11-TPO.pdf",
-        keywords: ["burocracia profesional", "divisional", "adhocracia", "núcleo", "línea media", "staff", "habilidades"],
+        keywords: ["profesional", "divisional", "adhocracia", "innovadora", "configuración", "habilidades"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-folder-open" style="color:var(--purple);"></i> Configuraciones Especializadas</h3>
-                <p>Las últimas tres estructuras son más complejas y descentralizadas:</p>
-                <ul>
-                    <li><b>Burocracia Profesional:</b> Predomina el <b>Núcleo de Operaciones</b>. Coordinación por <b>Normalización de Habilidades</b>. Profesionales calificados y autónomos (ej. hospitales, universidades).</li>
-                    <li><b>Forma Divisional:</b> Predomina la <b>Línea Media</b>. Coordinación por <b>Normalización de Resultados</b>. Unidades independientes con reporte de metas a la matriz (ej. Alicorp, BCP).</li>
-                    <li><b>Adhocracia:</b> Predomina el <b>Staff de Apoyo y Núcleo</b>. Coordinación por <b>Ajuste Mutuo</b>. Innovadora y flexible (ej. consultorías creativas, NASA).</li>
-                </ul>
-            </div>
-            `
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-graduation-cap" style="color:var(--accent-primary);"></i> 3. Burocracia Profesional</h3>
+                    <p>Configuración dominada por el <b>núcleo de operaciones</b> integrado por expertos altamente calificados:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Parte Dominante:</b> Núcleo de Operaciones (Profesionales).</li>
+                            <li><b>Mecanismo:</b> <b>Normalización de Habilidades</b> (formación universitaria previa).</li>
+                            <li><b>Características:</b> Alta descentralización, autonomía profesional y baja formalización de procesos.</li>
+                            <li><b>Ejemplos:</b> Hospitales, universidades, estudios jurídicos.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La burocracia profesional está compuesta por expertos altamente formados que ejecutan un trabajo complejo con gran autonomía personal. La coordinación se logra a través de la normalización de habilidades adquiridas en su formación académica previa, no de reglas internas. Ejemplos típicos son hospitales y universidades."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-layer-group" style="color:var(--purple);"></i> 4. La Forma Divisional</h3>
+                    <p>Configuración característica de grandes corporaciones diversificadas en múltiples líneas de negocio:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Parte Dominante:</b> La Línea Media (Gerentes divisionales autónomos).</li>
+                            <li><b>Mecanismo:</b> <b>Normalización de Resultados</b> (cuotas de ganancia y KPIs por división).</li>
+                            <li><b>Características:</b> Cada división opera casi como una empresa autónoma con su propio P&L.</li>
+                            <li><b>Ejemplos:</b> Grupo Gloria, Alicorp, General Motors.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La forma divisional es la configuración preferida por los grandes conglomerados. El poder reside en la línea media, es decir en los gerentes de cada división. La sede central coordina midiendo los resultados financieros de cada unidad a través de la normalización de outputs o resultados esperados."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-rocket" style="color:var(--success);"></i> 5. La Adhocracia (Estructura Innovadora)</h3>
+                    <p>La configuración más orgánica, dinámica y flexible de todas las de Mintzberg:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Parte Dominante:</b> El Staff de Apoyo y el Núcleo Operativo a la vez.</li>
+                            <li><b>Mecanismo:</b> <b>Ajuste Mutuo</b> (coordinación horizontal informal entre profesionales creativos).</li>
+                            <li><b>Características:</b> Alta innovación, equipos temporales por proyecto y nula burocracia.</li>
+                            <li><b>Ejemplos:</b> Agencias de publicidad, productoras de cine, startups tecnológicas.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La adhocracia es la configuración del caos creativo controlado. No tiene reglas rígidas: los equipos multidisciplinarios se forman y disuelven según cada proyecto, coordinándose mediante el ajuste mutuo informal. Agencias de publicidad y startups intensivas en innovación son ejemplos perfectos."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-table-columns" style="color:var(--warning);"></i> Cuadro Comparativo: Las 5 Configuraciones</h3>
+                    <p>Resumen visual para memorizar de forma rápida antes del examen:</p>
+                    <div class="slide-visual-box" style="font-size:0.78rem; overflow-x:auto;">
+                        <table style="width:100%; border-collapse:collapse;">
+                            <thead>
+                                <tr style="background:var(--accent-primary); color:#fff;">
+                                    <th style="padding:4px 6px; text-align:left;">Configuración</th>
+                                    <th style="padding:4px 6px; text-align:left;">Parte Clave</th>
+                                    <th style="padding:4px 6px; text-align:left;">Mecanismo</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr style="border-bottom:1px solid var(--border-glass);"><td style="padding:3px 6px;">Simple</td><td>Ápice</td><td>Supervisión Directa</td></tr>
+                                <tr style="border-bottom:1px solid var(--border-glass); background:rgba(255,255,255,0.04);"><td style="padding:3px 6px;">Maquinal</td><td>Tecnoestructura</td><td>Normaliz. Procesos</td></tr>
+                                <tr style="border-bottom:1px solid var(--border-glass);"><td style="padding:3px 6px;">Profesional</td><td>Núcleo Operativo</td><td>Normaliz. Habilidades</td></tr>
+                                <tr style="border-bottom:1px solid var(--border-glass); background:rgba(255,255,255,0.04);"><td style="padding:3px 6px;">Divisional</td><td>Línea Media</td><td>Normaliz. Resultados</td></tr>
+                                <tr><td style="padding:3px 6px;">Adhocracia</td><td>Staff/Núcleo</td><td>Ajuste Mutuo</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                `,
+                audioText: "Para el examen de mañana, memoriza este cuadro resumen de las cinco configuraciones de Mintzberg. Estructura Simple con supervisión directa, Burocracia Maquinal con normalización de procesos, Burocracia Profesional con normalización de habilidades, Forma Divisional con normalización de resultados, y Adhocracia con ajuste mutuo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-lightbulb" style="color:var(--purple);"></i> ¿Cuál Usar? El Diagnóstico Situacional</h3>
+                    <p>Mintzberg enseña que no hay una configuración perfecta universal. La correcta depende del contexto:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li>¿Entorno <b>estable y simple</b>? → Estructura Simple o Maquinal.</li>
+                            <li>¿Trabajo <b>complejo y especializado</b>? → Burocracia Profesional.</li>
+                            <li>¿Empresa <b>grande y diversificada</b>? → Forma Divisional.</li>
+                            <li>¿Entorno <b>dinámico e incierto</b>? → Adhocracia.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "Mintzberg insiste en que ninguna configuración es la mejor en abstracto. El contexto manda. Un entorno estable pide estructuras simples o maquinales. El trabajo profesional complejo exige una burocracia profesional. Las grandes corporaciones diversificadas necesitan la forma divisional. Y si innovas en mercados dinámicos, la adhocracia es tu aliada."
+            }
         ],
-        audioText: "La burocracia profesional empodera al núcleo de operarios autónomos como médicos o docentes. La forma divisional descentraliza el poder en la línea media fijando metas de resultados, y la adhocracia fomenta proyectos innovadores gobernados por ajuste mutuo.",
         game: {
             type: "match",
             instruction: "Asocia cada configuración compleja con su mecanismo de coordinación central:",
@@ -891,20 +1566,90 @@ const TPO_SUBNODES = {
         id: "5.1",
         title: "Sociedades y Organizaciones Líquidas",
         module: 5,
-        pdfSource: "SesiÃ³n 12-.pdf",
+        pdfSource: "Sesión 12-.pdf",
         keywords: ["bauman", "líquido", "líquida", "modernidad", "sólida", "flexibilidad"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-water" style="color:var(--accent-primary);"></i> Modernidad Líquida (Zygmunt Bauman)</h3>
-                <p>Zygmunt Bauman define nuestra era como una <b>"modernidad líquida"</b>: los mercados, tecnologías y preferencias son volátiles, cambiantes e inestables, disolviendo las certezas sólidas de antaño.</p>
-                <div class="slide-visual-box" style="border-left: 5px solid var(--accent-primary); background: var(--accent-light);">
-                    <p style="margin:0; font-size:0.9rem; color:var(--text-secondary);">Las organizaciones "sólidas" (burocracias rígidas tradicionales) tienden a fracturarse ante el oleaje del mercado. Las organizaciones "líquidas" deben ser flexibles, mutables y adaptables.</p>
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-water" style="color:var(--accent-primary);"></i> Modernidad Líquida: Zygmunt Bauman</h3>
+                    <p>El sociólogo polaco <b>Zygmunt Bauman</b> define nuestra era como una <b>"modernidad líquida"</b>: los mercados, tecnologías y preferencias son volátiles, cambiantes e inestables.</p>
+                    <div class="slide-visual-box" style="border-left: 5px solid var(--accent-primary); background: var(--accent-light);">
+                        <p style="margin:0; font-size:0.9rem;">Las organizaciones <b>"sólidas"</b> (burocracias rígidas tradicionales) tienden a fracturarse ante el oleaje del mercado moderno.</p>
+                    </div>
                 </div>
-            </div>
-            `
+                `,
+                audioText: "Zygmunt Bauman acuñó el concepto de Modernidad Líquida para describir el dinamismo e inestabilidad de nuestra era. Las burocracias sólidas y rígidas tradicionales ya no pueden subsistir; las organizaciones deben fluir y adaptarse como el agua."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-arrows-spin" style="color:var(--purple);"></i> Lo Sólido vs. Lo Líquido</h3>
+                    <p>Bauman contrasta dos eras organizacionales opuestas:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <table style="width:100%; border-collapse:collapse;">
+                            <thead><tr style="background:var(--purple); color:#fff;">
+                                <th style="padding:6px;">Modernidad Sólida</th>
+                                <th style="padding:6px;">Modernidad Líquida</th>
+                            </tr></thead>
+                            <tbody>
+                                <tr style="border-bottom:1px solid var(--border-glass);"><td style="padding:5px;">Empleo estable de por vida</td><td style="padding:5px;">Gig Economy y contratos flexibles</td></tr>
+                                <tr style="border-bottom:1px solid var(--border-glass); background:rgba(255,255,255,0.04);"><td style="padding:5px;">Jerarquías rígidas permanentes</td><td style="padding:5px;">Redes ágiles y equipos efímeros</td></tr>
+                                <tr><td style="padding:5px;">Productos estandarizados</td><td style="padding:5px;">Personalización masiva</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                `,
+                audioText: "Bauman contrasta la modernidad sólida, caracterizada por el empleo de por vida y las jerarquías rígidas, con la modernidad líquida, donde predominan los contratos flexibles, las redes ágiles y la personalización masiva de productos y servicios."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-building-circle-arrow-right" style="color:var(--warning);"></i> La Organización Líquida</h3>
+                    <p>Para sobrevivir en la modernidad líquida, las organizaciones deben adoptar tres atributos críticos:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Adaptabilidad Radical:</b> Capacidad de pivotar modelos de negocio en semanas, no años.</li>
+                            <li><b>Estructura Modular:</b> Equipos que se ensamblan y disuelven según la oportunidad.</li>
+                            <li><b>Aprendizaje Continuo:</b> La organización aprende más rápido que el entorno cambia.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "Para existir en la modernidad líquida, una organización debe desarrollar tres capacidades: adaptabilidad radical para pivotar su modelo de negocio con rapidez, estructura modular con equipos que se forman y disuelven según cada proyecto, y aprendizaje continuo más veloz que el cambio del entorno."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-diagram-next" style="color:var(--success);"></i> Formas Organizacionales Líquidas</h3>
+                    <p>Las organizaciones están adoptando nuevas formas estructurales para responder a la liquidez:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Holocracias:</b> Sin jefes, autogestión total (ej. Zappos).</li>
+                            <li><b>Redes de Talento:</b> Plataformas que conectan freelancers con proyectos en tiempo real.</li>
+                            <li><b>Organizaciones Ambidiestras:</b> Una parte explota el negocio actual y otra explora innovaciones radicales.</li>
+                            <li><b>Ecosistemas Empresariales:</b> Alianzas dinámicas entre empresas independientes con un objetivo común.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "Las nuevas formas organizacionales líquidas incluyen las holocracias sin jerarquía como Zappos, las redes de talento freelance, las organizaciones ambidiestras que exploran y explotan a la vez, y los ecosistemas empresariales de alianzas dinámicas multi-empresa."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-flag-checkered" style="color:var(--accent-primary);"></i> Impacto en el Diseño Organizacional</h3>
+                    <p>La modernidad líquida obliga a repensar los principios clásicos del diseño organizacional:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem; border-left:5px solid var(--accent-primary);">
+                        <p><b>Antes (Sólido):</b> Optimizar la eficiencia de procesos predecibles y repetitivos.</p>
+                        <p style="margin:0;"><b>Ahora (Líquido):</b> Diseñar capacidad de absorber incertidumbre, explorar oportunidades y combinar recursos de forma dinámica y no planificada.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La gran consecuencia de la modernidad líquida es que el diseño organizacional ya no busca solo la eficiencia en procesos predecibles. Ahora debe construir la capacidad de absorber incertidumbre, explorar mercados emergentes y recombinar recursos de forma dinámica ante lo desconocido."
+            }
         ],
-        audioText: "Zygmunt Bauman acuñó el concepto de Modernidad Líquida para referirse a la inestabilidad de los mercados. Ante este dinamismo, las burocracias sólidas y rígidas tradicionales se rompen, y se requiere que las empresas sean adaptables y líquidas.",
         game: {
             type: "fill",
             instruction: "Rellena el espacio en blanco de la teoría sociológica de Bauman:",
@@ -915,25 +1660,85 @@ const TPO_SUBNODES = {
     },
     "5.2": {
         id: "5.2",
-        title: "Modelo Spotify",
+        title: "Modelo Spotify: La Empresa Ágil",
         module: 5,
-        pdfSource: "SesiÃ³n 12-.pdf",
-        keywords: ["spotify", "squads", "tribus", "chapters", "guilds", "ágil"],
+        pdfSource: "Sesión 12-.pdf",
+        keywords: ["spotify", "squads", "tribus", "chapters", "guilds", "ágil", "autónomo"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-bolt" style="color:var(--success);"></i> El Modelo Spotify en Detalle</h3>
-                <p>Spotify reemplazó los silos tradicionales de reporte con una red de equipos autónomos altamente adaptables:</p>
-                <ul>
-                    <li><b>Squads:</b> Células pequeñas multidisciplinarias (6-10 personas) responsables totales de un producto digital.</li>
-                    <li><b>Tribus:</b> Agrupación física y conceptual de squads alineados bajo un mismo flujo de negocio.</li>
-                    <li><b>Chapters:</b> Familias de misma especialidad (ej. desarrolladores front-end de la tribu) liderados por un chapter lead.</li>
-                    <li><b>Guilds:</b> Comunidades voluntarias de interés mutuo en toda la compañía.</li>
-                </ul>
-            </div>
-            `
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-bolt" style="color:var(--success);"></i> ¿Por Qué Nació el Modelo Spotify?</h3>
+                    <p>A medida que Spotify creció de startup a empresa global, los métodos ágiles tradicionales (Scrum) ya no escalaban bien. Necesitaban una nueva arquitectura organizacional:</p>
+                    <div class="slide-visual-box" style="border-left:5px solid var(--success); background:rgba(34,197,94,0.1);">
+                        <p style="margin:0; font-size:0.9rem;">El desafío: ¿Cómo mantener la <b>velocidad y autonomía de una startup</b> cuando tienes miles de ingenieros distribuidos globalmente?</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Spotify inventó su modelo porque el crecimiento masivo de la empresa hacía que Scrum y los métodos ágiles clásicos perdieran eficacia. Necesitaban una estructura que mantuviera la agilidad y autonomía de los equipos pequeños incluso a escala de miles de ingenieros distribuidos en el mundo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-people-group" style="color:var(--accent-primary);"></i> Los Squads: La Unidad Básica</h3>
+                    <p>El <b>Squad</b> es el corazón del modelo. Cada squad es un mini-startup autónomo:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Tamaño:</b> 6 a 10 personas multidisciplinarias (developer, designer, tester, PM).</li>
+                            <li><b>Responsabilidad:</b> Total ownership de una feature o área de producto (ej. el motor de búsqueda de Spotify).</li>
+                            <li><b>Filosofía:</b> "Be Autonomous but Aligned" — toman sus propias decisiones técnicas dentro de la misión global.</li>
+                            <li><b>Metodología:</b> Cada squad elige su propio proceso (Scrum, Kanban, etc.).</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "El squad es la unidad base indivisible del modelo Spotify. Es un equipo de seis a diez personas multidisciplinarias con responsabilidad total sobre una feature de producto. Son autónomos en decisiones técnicas pero alineados con la misión global de la empresa. Cada squad elige su propio método de trabajo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-users-rectangle" style="color:var(--purple);"></i> Tribus, Chapters y Guilds</h3>
+                    <p>Los tres niveles superiores de cohesión y alineamiento:</p>
+                    <div class="slide-visual-box" style="font-size:0.88rem;">
+                        <p><b><i class="fa-solid fa-mountain"></i> Tribus (Tribes):</b> Conjunto de squads relacionados bajo una misma área de negocio (ej. Tribu de Monetización). Límite recomendado: 100 personas (Ley de Dunbar).</p>
+                        <p><b><i class="fa-solid fa-code-branch"></i> Chapters:</b> Hermanos de la misma tribu con la misma especialidad técnica (ej. todos los backend developers de la tribu). Tienen un Chapter Lead formal.</p>
+                        <p style="margin:0;"><b><i class="fa-solid fa-star-of-life"></i> Guilds:</b> Comunidades de práctica voluntaria que cruzan tribus (ej. Guild de Accesibilidad). Sin liderazgo formal.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Sobre los squads se construyen tres estructuras de cohesión. Las tribus agrupan squads relacionados bajo un área de negocio con un límite de cien personas. Los chapters reúnen a la misma especialidad técnica dentro de una tribu. Y los guilds son comunidades voluntarias de práctica que atraviesan toda la empresa sin jerarquía formal."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-diagram-predecessor" style="color:var(--warning);"></i> Ventajas y Límites del Modelo Spotify</h3>
+                    <p>¿Por qué no todas las empresas adoptan este modelo?</p>
+                    <div class="slide-visual-box" style="font-size:0.88rem;">
+                        <p><b style="color:var(--success);">✅ Ventajas:</b> Alta velocidad de innovación, autonomía que aumenta la motivación, escalabilidad del conocimiento y eliminación de silos funcionales.</p>
+                        <p style="margin:0;"><b style="color:var(--danger);">⚠️ Límites:</b> Requiere alta madurez organizacional. Puede generar duplicación de esfuerzos entre squads. Difícil de implementar en empresas con cultura jerárquica fuerte. El propio Spotify ha admitido que no lo sigue al pie de la letra.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El modelo Spotify tiene grandes ventajas: alta velocidad de innovación, mayor motivación por la autonomía y eliminación de silos. Pero también tiene límites importantes: requiere madurez organizacional alta, puede duplicar esfuerzos entre squads y es difícil de implementar en culturas jerárquicas. El mismo Spotify admitió que es un ideal aspiracional."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-globe" style="color:var(--accent-primary);"></i> Spotify en el Contexto TPO</h3>
+                    <p>¿Cómo se conecta el Modelo Spotify con los conceptos del curso?</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li>Los <b>squads</b> = <b>Adhocracia</b> de Mintzberg (ajuste mutuo, equipos por proyecto).</li>
+                            <li>Los <b>chapters</b> = <b>Departamentalización Matricial</b> (doble reporte: al squad y al chapter lead).</li>
+                            <li>La autonomía de squads = principio de <b>descentralización</b> de Daft.</li>
+                            <li>Los guilds = <b>mecanismos de enlace lateral</b> para compartir conocimiento transversal.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "Conectando con el curso: los squads de Spotify son adhocracias de Mintzberg. Los chapters reflejan la departamentalización matricial con doble reporte. La autonomía de squads encarna la descentralización de Daft. Y los guilds son mecanismos de enlace lateral horizontal para la transferencia transversal de conocimiento."
+            }
         ],
-        audioText: "El Modelo Spotify es la respuesta ágil de una empresa líquida. Se organiza en squads de responsabilidad completa de producto, agrupaciones llamadas tribus, chapters de la misma disciplina y guilds voluntarios para intercambiar saberes.",
         game: {
             type: "sort",
             instruction: "Clasifica los componentes de agilidad del modelo Spotify según su alcance:",
@@ -947,26 +1752,86 @@ const TPO_SUBNODES = {
     },
     "5.3": {
         id: "5.3",
-        title: "Economía de Plataformas",
+        title: "Economía de Plataformas y Gig Economy",
         module: 5,
-        pdfSource: "SesiÃ³n 12-.pdf",
-        keywords: ["plataformas", "gig", "rappi", "uber", "algorítmica", "reputación", "red"],
+        pdfSource: "Sesión 12-.pdf",
+        keywords: ["plataformas", "gig", "rappi", "uber", "algorítmica", "reputación", "red", "freelancer"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-mobile-screen" style="color:var(--accent-primary);"></i> Plataformas de la Gig Economy</h3>
-                <p>Empresas como <b>Uber, Rappi y Airbnb</b> operan como <b>organizaciones en red puramente digitales</b>. No poseen activos físicos (camiones, hoteles) ni planillas tradicionales gigantes.</p>
-                <div class="slide-visual-box">
-                    <h5 style="margin-bottom:0.5rem; color:var(--purple);"><i class="fa-solid fa-gears"></i> Dos pilares de control:</h5>
-                    <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.85rem;">
-                        <li><b>Estandarización Algorítmica:</b> Un algoritmo asigna y califica tareas en tiempo real.</li>
-                        <li><b>Control por Reputación Digital:</b> Los clientes y las estrellas califican al prestador, manteniendo el control de calidad sin supervisores tradicionales.</li>
-                    </ul>
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-mobile-screen" style="color:var(--accent-primary);"></i> ¿Qué es la Gig Economy?</h3>
+                    <p>La <b>Gig Economy</b> o economía de trabajos por encargo es un modelo económico donde los servicios se realizan por <b>freelancers o trabajadores independientes</b> en lugar de empleados de planta tradicionales.</p>
+                    <div class="slide-visual-box" style="background:var(--accent-light); border-left:5px solid var(--accent-primary);">
+                        <p style="margin:0; font-size:0.9rem;">La tecnología digital, especialmente las <b>plataformas y apps móviles</b>, es el motor que hace posible coordinar millones de microcontratos en tiempo real.</p>
+                    </div>
                 </div>
-            </div>
-            `
+                `,
+                audioText: "La Gig Economy es la economía de los trabajos por encargo o gigs. En lugar de empleados fijos, las empresas contratan freelancers e independientes para tareas específicas. Las plataformas digitales son el tejido conectivo que hace posible coordinar millones de estos microcontratos de forma simultánea y en tiempo real."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-network-wired" style="color:var(--purple);"></i> Organizaciones en Red Digital</h3>
+                    <p>Empresas como <b>Uber, Rappi y Airbnb</b> son el arquetipo de la organización en red pura:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Sin activos físicos propios:</b> Uber no posee taxis. Airbnb no tiene hoteles. Rappi no tiene almacenes.</li>
+                            <li><b>Sin empleados masivos:</b> Operan con miles de proveedores independientes autónomos.</li>
+                            <li><b>Valor desde la red:</b> Su ventaja competitiva es el volumen de usuarios conectados (Ley de Metcalfe).</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "Las organizaciones en red como Uber, Rappi y Airbnb representan el extremo de la liquidez organizacional. Su genialidad es que crean valor masivo sin poseer los activos físicos del servicio. Uber no tiene taxis, Airbnb no tiene hoteles. Su ventaja competitiva es la red misma y los efectos exponenciales de la Ley de Metcalfe."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-gears" style="color:var(--warning);"></i> Los Dos Pilares del Control en Plataformas</h3>
+                    <p>Sin supervisores tradicionales, ¿cómo controlan la calidad estas plataformas?</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b><i class="fa-solid fa-robot"></i> 1. Estandarización Algorítmica:</b> Un algoritmo de IA asigna tareas, optimiza rutas, calcula precios dinámicos y monitorea el desempeño en tiempo real. Es la tecnoestructura digital.</p>
+                        <p style="margin:0;"><b><i class="fa-solid fa-star"></i> 2. Control por Reputación Digital:</b> Los clientes califican con estrellas al prestador. Las malas calificaciones reducen visibilidad y oportunidades. Es el control social descentralizado.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Las plataformas controlan sin supervisores a través de dos mecanismos ingeniosos. El algoritmo es su tecnoestructura digital: asigna, optimiza y mide el desempeño en tiempo real. Y el sistema de estrellas crea un control social descentralizado donde la reputación digital del prestador determina su acceso a oportunidades de trabajo."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-scale-balanced" style="color:var(--danger);"></i> Controversias y Tensiones</h3>
+                    <p>La Gig Economy genera debates estructurales importantes sobre el diseño del trabajo:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Flexibilidad vs. Seguridad:</b> Los gig workers tienen libertad de horario pero sin beneficios laborales (seguro médico, jubilación).</li>
+                            <li><b>Autonomía vs. Algoritmización:</b> Aparentemente libres, pero sus decisiones son guiadas por el algoritmo.</li>
+                            <li><b>Eficiencia vs. Bienestar:</b> Las plataformas son muy eficientes económicamente pero pueden precarizar el empleo.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La Gig Economy no es perfecta. Genera tensiones críticas entre la flexibilidad aparente del trabajador independiente y su falta de seguridad social. Entre la supuesta autonomía y la realidad de ser guiado por el algoritmo. Y entre la eficiencia del modelo de negocio y la posible precarización de los trabajadores."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-arrow-trend-up" style="color:var(--success);"></i> Futuro: El Trabajo en 2030</h3>
+                    <p>Tendencias que definen cómo trabajaremos en la próxima década según los expertos:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>IA + Automatización:</b> Elimina trabajos repetitivos, crea roles de supervisión y diseño de IA.</li>
+                            <li><b>Trabajo Híbrido Permanente:</b> Combinación de presencial y remoto como estándar global.</li>
+                            <li><b>Portafolios de Carreras:</b> Trabajadores con múltiples clientes y proyectos simultáneos en lugar de un empleador.</li>
+                            <li><b>DAOs:</b> Organizaciones Autónomas Descentralizadas basadas en blockchain sin jerarquía central.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "El futuro del trabajo está siendo moldeado por cuatro tendencias clave. La inteligencia artificial automatiza los roles repetitivos. El trabajo híbrido se consolida como el estándar permanente. Los trabajadores construirán portafolios de carreras con múltiples clientes simultáneos. Y las organizaciones autónomas descentralizadas en blockchain podrían eliminar la jerarquía central."
+            }
         ],
-        audioText: "Las plataformas de la Gig Economy como Uber y Rappi son redes digitales sin activos físicos tradicionales. Coordinan a miles de agentes independientes mediante la estandarización algorítmica y controlan la calidad a través de la reputación digital.",
         game: {
             type: "match",
             instruction: "Relaciona las características de las plataformas con sus mecanismos técnicos:",
@@ -979,24 +1844,104 @@ const TPO_SUBNODES = {
     },
     "6.1": {
         id: "6.1",
-        title: "Consecuencias del Diseño",
+        title: "Consecuencias del Diseño Organizacional",
         module: 6,
-        pdfSource: "11-SesiÃ³n 14-TPO.pdf",
-        keywords: ["consecuencias", "formalización", "estrés", "burnout", "alienación", "tramo", "patologías"],
+        pdfSource: "11-Sesión 14-TPO.pdf",
+        keywords: ["consecuencias", "formalización", "estrés", "burnout", "alienación", "tramo", "patologías", "disfunciones"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-heart-pulse" style="color:var(--danger);"></i> Impacto en las Personas</h3>
-                <p>El diseño de una estructura influye directamente en la salud y el comportamiento laboral. La mala estructuración genera patologías organizacionales:</p>
-                <ul>
-                    <li><b>Exceso de Formalización:</b> Asfixia la iniciativa del trabajador, causando <b>alienación laboral</b> y apatía ante el cliente.</li>
-                    <li><b>Centralización Extrema:</b> Produce una desesperante lentitud en la atención y desmotiva a los mandos inferiores.</li>
-                    <li><b>Tramo de Control Estrecho:</b> Aumenta drásticamente los costos e incentiva la <b>microgestión asfixiante</b> de los jefes sobre sus subordinados.</li>
-                </ul>
-            </div>
-            `
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-heart-pulse" style="color:var(--danger);"></i> El Diseño Tiene Consecuencias Humanas</h3>
+                    <p>El diseño estructural no es neutral. Cada decisión de organigrama impacta directamente en la <b>motivación, salud y desempeño</b> de las personas:</p>
+                    <div class="slide-visual-box" style="border-left:5px solid var(--danger); background:rgba(239,68,68,0.08);">
+                        <p style="margin:0; font-size:0.9rem;">Un mal diseño puede generar desde baja productividad hasta burnout masivo, rotación de talento clave y pérdida de ventaja competitiva.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El diseño organizacional no es una decisión técnica neutral. Cada elección sobre cómo dividir el trabajo, cuántos niveles jerárquicos crear y cuánta autonomía dar a los empleados tiene consecuencias directas y profundas en la motivación, la salud mental y el desempeño de las personas."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-chain" style="color:var(--warning);"></i> Patología 1: Exceso de Formalización</h3>
+                    <p>Cuando las reglas y procedimientos se multiplican descontroladamente:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Alienación Laboral:</b> El trabajador se convierte en autómata sin iniciativa propia.</li>
+                            <li><b>Apatía ante el cliente:</b> "No es mi función" — las reglas bloquean la resolución de problemas reales.</li>
+                            <li><b>Innovación bloqueada:</b> El sistema de reglas castiga implícitamente la experimentación.</li>
+                            <li><b>Ejemplo:</b> Tramitadores en entidades estatales que requieren 15 formularios para una gestión simple.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "El exceso de formalización es una de las patologías más comunes. Cuando las reglas proliferan sin control, el trabajador pierde toda iniciativa y se aliena. Se convierte en un seguidor de manuales que repite lo que dice el procedimiento aunque sea absurdo para el cliente. La innovación queda completamente bloqueada."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-arrows-to-dot" style="color:var(--danger);"></i> Patología 2: Centralización Extrema</h3>
+                    <p>Cuando todas las decisiones deben subir hasta la cima de la jerarquía:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Embudo de Decisiones:</b> El CEO o gerente general se convierte en cuello de botella de todos los procesos.</li>
+                            <li><b>Lentitud Operativa:</b> Las respuestas al mercado se demoran semanas mientras esperan aprobación.</li>
+                            <li><b>Desmotivación de mandos medios:</b> Los gerentes se sienten irrelevantes si no pueden decidir nada.</li>
+                            <li><b>Microgestión Tóxica:</b> Los líderes superiores no confían en los subordinados y los vigilan constantemente.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La centralización extrema convierte al CEO o gerente en un cuello de botella que bloquea toda la operación. Las decisiones se demoran semanas esperando aprobación de la cima. Los mandos medios se sienten irrelevantes porque no pueden decidir nada. Y la microgestión tóxica destruye la confianza y la autonomía en todos los niveles."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-fire-flame-curved" style="color:var(--danger);"></i> Burnout y Tramo de Control</h3>
+                    <p>El tramo de control (número de subordinados por jefe) impacta directamente en la carga de trabajo gerencial:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b style="color:var(--danger);">Tramo Estrecho (2-4 personas):</b> Más niveles jerárquicos, mayor costo, microgestión y sensación de ser vigilado constantemente → burnout del jefe y del subordinado.</p>
+                        <p style="margin:0;"><b style="color:var(--success);">Tramo Amplio (8-15 personas):</b> Menos niveles, mayor autonomía operativa, más costo por coordinación pero estructuras más planas y ágiles.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "El tramo de control es el número de subordinados directos que tiene un jefe. Un tramo estrecho de dos a cuatro personas genera muchos niveles jerárquicos, microgestión y altos costos de supervisión, causando burnout en ambos lados. Un tramo amplio produce estructuras más planas con mayor autonomía pero mayor complejidad de coordinación."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-seedling" style="color:var(--success);"></i> Diseño para el Bienestar y la Alta Performance</h3>
+                    <p>¿Cómo diseñar estructuras que potencien, no destruyan, el talento humano?</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Enriquecimiento del Puesto:</b> Ampliar las responsabilidades verticales del empleado para dar mayor significado al trabajo.</li>
+                            <li><b>Rotación de Puestos:</b> Mover a las personas entre áreas para desarrollar versatilidad y evitar el tedio.</li>
+                            <li><b>Equipos Autogestionados:</b> Dar al equipo control sobre su propia planificación y métodos de trabajo.</li>
+                            <li><b>Descentralización Selectiva:</b> Delegar decisiones operativas al nivel más cercano al cliente.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La solución es diseñar estructuras orientadas al bienestar y la alta performance. Esto implica enriquecer los puestos ampliando responsabilidades, implementar rotación de roles para mantener el compromiso, crear equipos autogestionados con control sobre su propio trabajo y delegar decisiones operativas al nivel más cercano al cliente."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-trophy" style="color:var(--warning);"></i> El Rediseño Organizacional Exitoso</h3>
+                    <p>Tres principios para rediseñar una estructura disfuncional sin destruir la operación:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>1. Diagnóstico Primero:</b> Antes de rediseñar, medir síntomas reales: encuestas de clima, rotación, tiempos de decisión.</li>
+                            <li><b>2. Cambio Gradual:</b> Los cambios bruscos de estructura generan resistencia masiva. Pilotar en una división antes de escalar.</li>
+                            <li><b>3. Alineación Estratégica (Chandler):</b> El rediseño siempre debe servir a la nueva estrategia, no ser un fin en sí mismo.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "Un rediseño organizacional exitoso requiere tres principios. Primero, diagnosticar los síntomas reales con datos antes de actuar. Segundo, implementar cambios de forma gradual en pilotos antes de escalar, porque los cambios bruscos generan resistencia masiva. Y tercero, siempre recordar el principio de Chandler: la estructura debe seguir a la estrategia."
+            }
         ],
-        audioText: "El mal diseño estructural tiene graves consecuencias psicosociales. El exceso de normas y tramos de control estrechos ahogan la autonomía e iniciativa del empleado, provocando desmotivación profunda, estrés continuo y burnout.",
         game: {
             type: "fill",
             instruction: "Completa la patología del diseño organizacional en el trabajador:",
@@ -1007,24 +1952,102 @@ const TPO_SUBNODES = {
     },
     "6.2": {
         id: "6.2",
-        title: "Casos Reales Peruanos",
+        title: "Casos Reales: Empresas Peruanas",
         module: 6,
-        pdfSource: "11-SesiÃ³n 14-TPO.pdf",
-        keywords: ["gloria", "interbank", "danper", "casos", "peruano", "peruanos"],
+        pdfSource: "11-Sesión 14-TPO.pdf",
+        keywords: ["gloria", "interbank", "danper", "casos", "peruano", "peruanos", "bcp", "yape"],
         slides: [
-            `
-            <div class="express-digest-section animate-fade-in">
-                <h3><i class="fa-solid fa-briefcase" style="color:var(--accent-primary);"></i> Análisis Teórico de Casos Locales</h3>
-                <p>Apliquemos los modelos estudiados a grandes corporaciones del mercado nacional:</p>
-                <ul>
-                    <li><b>Agroexportadora Danper:</b> Transicionó de una <i>Estructura Simple</i> (el fundador centralizando todo) a una <i>Estructura Funcional</i> formalizada para estandarizar procesos y lograr exportación a gran escala.</li>
-                    <li><b>Grupo Gloria:</b> Emplea una <i>Estructura Divisional por Producto</i>. Descentraliza las operaciones y el P&L a gerencias regionales de lácteos evitando interferencias.</li>
-                    <li><b>Interbank:</b> Estructura <i>híbrida y ambidiestra</i>. Operación tradicional centralizada y squads ágiles para innovación digital.</li>
-                </ul>
-            </div>
-            `
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-map" style="color:var(--accent-primary);"></i> La Teoría en el Mercado Peruano</h3>
+                    <p>La mejor forma de consolidar los conceptos del curso es verlos aplicados en empresas del mercado local que conoces:</p>
+                    <div class="slide-visual-box" style="background:var(--accent-light); border-left:5px solid var(--accent-primary);">
+                        <p style="margin:0; font-size:0.9rem;">Analizaremos tres casos emblemáticos: <b>Danper, Grupo Gloria e Interbank</b>, identificando qué configuración de Mintzberg y qué principios de Daft y Galbraith aplican en cada uno.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "La mejor forma de afianzar los conceptos del curso es verlos aplicados en empresas reales del mercado peruano. Analizaremos tres casos emblemáticos: Danper, Grupo Gloria e Interbank, aplicando las configuraciones de Mintzberg y los principios de Daft y Galbraith que estudiamos."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-seedling" style="color:var(--success);"></i> Caso 1: Danper — De Simple a Funcional</h3>
+                    <p>La agroexportadora trujillana Danper ilustra la transición más clásica de Mintzberg:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b>Inicio (Estructura Simple):</b> El fundador tomaba todas las decisiones centralizadas. Equipo pequeño, coordinación por supervisión directa personal.</p>
+                        <p><b>Crecimiento:</b> Al expandirse a mercados internacionales (EE.UU., Europa), la complejidad superó la capacidad del fundador.</p>
+                        <p style="margin:0;"><b>Transformación (Burocracia Funcional):</b> Creó gerencias especializadas de Operaciones, Comercio Exterior, Calidad y RRHH con manuales estandarizados de proceso.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Danper comenzó como una estructura simple centrada en su fundador, quien tomaba todas las decisiones. Al crecer y exportar a Europa y Estados Unidos, la complejidad superó lo que una sola persona puede gestionar. Entonces realizó la transición clásica de Mintzberg hacia una burocracia funcional con gerencias especializadas y procesos estandarizados."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-cow" style="color:var(--purple);"></i> Caso 2: Grupo Gloria — Estructura Divisional</h3>
+                    <p>El gigante corporativo peruano emplea la forma divisional de Mintzberg para gestionar su diversificación:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Divisiones autónomas:</b> Lácteos, Cementos (YURA), papeles (GLORIA PAPELES), negocios en Bolivia y Ecuador.</li>
+                            <li><b>Control por resultados:</b> Cada división entrega sus estados financieros propios (P&L) a la sede corporativa.</li>
+                            <li><b>Sede corporativa:</b> Solo define la asignación de capital y los KPIs. No interfiere en la operación diaria.</li>
+                            <li><b>Mintzberg:</b> Línea media (gerentes divisionales) es la parte dominante.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "El Grupo Gloria emplea la forma divisional de Mintzberg para manejar su enorme diversificación en lácteos, cementos, papeles y operaciones en múltiples países. Cada división opera casi como una empresa autónoma con su propio P&L. La sede corporativa solo controla la asignación de capital y los resultados financieros, sin interferir en la gestión operativa diaria."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-building-columns" style="color:var(--warning);"></i> Caso 3: Interbank — Estructura Ambidiestra</h3>
+                    <p>Interbank es el caso más sofisticado: una empresa que coexiste en dos mundos estructurales simultáneamente:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <p><b style="color:var(--warning);">Mano Derecha (Explotar):</b> La banca tradicional con sus sucursales, procesos regulados y jerarquías formales para gestionar el riesgo y la operación masiva de créditos y depósitos.</p>
+                        <p style="margin:0;"><b style="color:var(--success);">Mano Izquierda (Explorar):</b> Los squads ágiles de innovación digital que desarrollan apps, mejoras de UX y nuevos productos financieros con metodología Scrum y ciclos cortos de sprint.</p>
+                    </div>
+                </div>
+                `,
+                audioText: "Interbank es el ejemplo peruano de la organización ambidiestra: convive en dos mundos estructurales al mismo tiempo. Por un lado, la banca tradicional con sucursales, jerarquías y procesos regulados para explotar el negocio actual. Por otro lado, squads ágiles de innovación digital que exploran nuevos productos financieros en sprints cortos, como una startup interna."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-mobile-alt" style="color:var(--accent-primary);"></i> Caso 4: BCP y Yape — Estrategia y Estructura</h3>
+                    <p>El caso Yape del Banco de Crédito del Perú es el ejemplo perfecto del principio de Chandler en acción:</p>
+                    <div class="slide-visual-box" style="font-size:0.9rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Problema:</b> La estructura funcional tradicional del BCP era demasiado lenta para competir en pagos digitales.</li>
+                            <li><b>Solución Estructural:</b> Crearon Yape como una unidad de negocio casi independiente con squads propios y autonomía de decisión.</li>
+                            <li><b>Resultado:</b> Yape alcanzó más de 12 millones de usuarios en Perú, un logro imposible bajo la jerarquía bancaria tradicional.</li>
+                            <li><b>Lección Chandler:</b> "La nueva estrategia digital exigió una nueva estructura ágil".</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "El caso Yape del BCP es Chandler en estado puro. La estructura funcional bancaria tradicional era demasiado lenta para competir en pagos digitales contra Plin y otros competidores. La solución fue crear Yape como una unidad casi independiente con squads autónomos. El resultado fue doce millones de usuarios, un logro imposible bajo la jerarquía tradicional."
+            },
+            {
+                html: `
+                <div class="express-digest-section animate-fade-in">
+                    <h3><i class="fa-solid fa-star" style="color:var(--warning);"></i> Síntesis Final: Integrando el Curso</h3>
+                    <p>Los casos peruanos demuestran que todos los conceptos del curso están interconectados:</p>
+                    <div class="slide-visual-box" style="font-size:0.88rem;">
+                        <ul style="margin:0; padding-left:1.25rem;">
+                            <li><b>Chandler:</b> La estrategia de expansión de Danper obligó a la transición estructural.</li>
+                            <li><b>Mintzberg:</b> Gloria usa la Forma Divisional; Interbank combina Burocracia Maquinal y Adhocracia.</li>
+                            <li><b>Galbraith:</b> La Estrella de Interbank pivotó sus recompensas e incentivos para soportar la innovación digital.</li>
+                            <li><b>Modernidad Líquida:</b> BCP creó Yape para sobrevivir en el mercado líquido de fintech.</li>
+                        </ul>
+                    </div>
+                </div>
+                `,
+                audioText: "La síntesis final del curso: los casos peruanos integran todos los conceptos. Chandler explica la transición de Danper. Mintzberg clasifica las estructuras de Gloria e Interbank. Galbraith muestra cómo el rediseño de recompensas de Interbank apoyó la innovación. Y la modernidad líquida de Bauman explica por qué el BCP creó Yape para sobrevivir en el mundo fintech."
+            }
         ],
-        audioText: "En el Perú, vemos la teoría aplicada. Danper pasó de una estructura simple y centralizada a una funcional formalizada. El Grupo Gloria opera con una estructura divisional descentralizando responsabilidades, e Interbank convive de forma ambidiestra.",
         game: {
             type: "sort",
             instruction: "Clasifica cada empresa peruana según su diseño de estructura característico:",
@@ -1155,11 +2178,11 @@ function initiateSubnodeStudy(subnodeId) {
     AppState.subnodeStudyStages = [];
 
     // Add slides
-    subnode.slides.forEach(slideHtml => {
+    subnode.slides.forEach(slide => {
         AppState.subnodeStudyStages.push({
             type: 'slide',
-            html: slideHtml,
-            audioText: subnode.audioText
+            html: typeof slide === 'string' ? slide : slide.html,
+            audioText: typeof slide === 'string' ? subnode.audioText : (slide.audioText || '')
         });
     });
 
