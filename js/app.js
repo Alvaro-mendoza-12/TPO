@@ -143,6 +143,7 @@ const DOM = {
     modalResultsContainer: document.getElementById('modal-results-container'),
     btnPlayTts: document.getElementById('btn-play-tts'),
     btnStopTts: document.getElementById('btn-stop-tts'),
+    gameInstructionText: document.getElementById('game-instruction-text'),
     gamePlayground: document.getElementById('game-playground'),
     gameFeedback: document.getElementById('game-feedback'),
     gameFeedbackText: document.getElementById('game-feedback-text'),
