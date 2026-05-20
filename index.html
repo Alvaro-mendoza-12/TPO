@@ -66,68 +66,8 @@
                 <p>Estudia rápido completando los 6 nodos conceptuales del curso para aprobar tu examen.</p>
             </div>
             
-            <div class="path-road">
-                <div class="path-line"></div>
-                
-                <!-- Nodo 1 -->
-                <div class="path-node-container active" data-node="1">
-                    <div class="node-wrapper">
-                        <div class="node-circle">
-                            <i class="fa-solid fa-sitemap"></i>
-                        </div>
-                        <div class="node-label">1. Fundamentos de Estructura</div>
-                    </div>
-                </div>
-                
-                <!-- Nodo 2 -->
-                <div class="path-node-container locked" data-node="2">
-                    <div class="node-wrapper">
-                        <div class="node-circle">
-                            <i class="fa-solid fa-puzzle-piece"></i>
-                        </div>
-                        <div class="node-label">2. Dimensiones y Contingencia</div>
-                    </div>
-                </div>
-                
-                <!-- Nodo 3 -->
-                <div class="path-node-container locked" data-node="3">
-                    <div class="node-wrapper">
-                        <div class="node-circle">
-                            <i class="fa-solid fa-star"></i>
-                        </div>
-                        <div class="node-label">3. Estrella de Galbraith</div>
-                    </div>
-                </div>
-                
-                <!-- Nodo 4 -->
-                <div class="path-node-container locked" data-node="4">
-                    <div class="node-wrapper">
-                        <div class="node-circle">
-                            <i class="fa-solid fa-cubes"></i>
-                        </div>
-                        <div class="node-label">4. Mintzberg Clásico</div>
-                    </div>
-                </div>
-                
-                <!-- Nodo 5 -->
-                <div class="path-node-container locked" data-node="5">
-                    <div class="node-wrapper">
-                        <div class="node-circle">
-                            <i class="fa-solid fa-bolt"></i>
-                        </div>
-                        <div class="node-label">5. Agilidad y Modernidad Líquida</div>
-                    </div>
-                </div>
-                
-                <!-- Nodo 6 -->
-                <div class="path-node-container locked" data-node="6">
-                    <div class="node-wrapper">
-                        <div class="node-circle">
-                            <i class="fa-solid fa-graduation-cap"></i>
-                        </div>
-                        <div class="node-label">6. Casos Prácticos</div>
-                    </div>
-                </div>
+            <div class="path-road-dynamic" id="dynamic-path-road">
+                <!-- Se inyectará dinámicamente desde JS en forma de serpentina continua (18 sub-nodos) -->
             </div>
         </section>
 
@@ -516,22 +456,103 @@
 
     </main>
 
-    <!-- Modal: ESTUDIO EXPRESS (Novedad) -->
+    <!-- Modal: ESTUDIO EXPRESS (Duolingo Style) -->
     <div id="express-study-modal" class="modal-overlay hidden">
-        <div class="glass-panel modal-content-glass animate-slide-up">
-            <button id="btn-close-express" class="icon-btn modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
-            <div class="modal-header-express">
-                <span id="express-node-tag">Nodo 1</span>
-                <h3 id="express-node-title">Fundamentos de Estructura</h3>
+        <div class="glass-panel modal-content-glass animate-slide-up" style="max-width: 720px; width: 90%; max-height: 90vh; display: flex; flex-direction: column; overflow: hidden; padding: 2rem;">
+            <!-- Modal Header -->
+            <button id="btn-close-express" class="icon-btn modal-close-btn" style="position: absolute; top: 1.25rem; right: 1.25rem; z-index: 15;"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header-express" style="border-bottom: 2px solid var(--border-glass); padding-bottom: 0.75rem; margin-bottom: 1rem; flex-shrink: 0;">
+                <span id="express-node-tag" style="font-size: 0.8rem; color: var(--purple); font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em;">Sub-nodo 1.1</span>
+                <h3 id="express-node-title" style="font-size: 1.5rem; margin-top: 0.25rem; font-family: 'Outfit';">Fundamentos de Estructura</h3>
             </div>
             
-            <div class="digest-content" id="express-node-digest">
-                <!-- Inyectado dinámicamente -->
+            <!-- Progress Tracker -->
+            <div class="modal-progress-tracker" style="flex-shrink: 0;">
+                <div class="progress-bar-container">
+                    <div class="progress-bar-fill" id="modal-progress-fill"></div>
+                </div>
+                <span id="modal-step-text">Paso 1 de 4</span>
+            </div>
+
+            <!-- Content Area (Slides / Game / Quiz) -->
+            <div class="modal-stage-body" style="flex: 1; overflow-y: auto; padding: 0.5rem 0.25rem; position: relative; margin-bottom: 1rem;">
+                
+                <!-- Slide View -->
+                <div id="modal-slide-container" class="modal-stage-pane">
+                    <div class="digest-content" id="express-node-digest">
+                        <!-- HTML de la diapositiva activa -->
+                    </div>
+                    
+                    <!-- TTS Audio Control Bar -->
+                    <div class="audio-control-bar">
+                        <button class="btn btn-audio" id="btn-play-tts"><i class="fa-solid fa-volume-high"></i> Escuchar Explicación</button>
+                        <button class="btn btn-audio hidden" id="btn-stop-tts"><i class="fa-solid fa-volume-xmark"></i> Detener Voz</button>
+                    </div>
+                </div>
+
+                <!-- Interactive Game View -->
+                <div id="modal-game-container" class="modal-stage-pane hidden">
+                    <div class="game-instruction">
+                        <i class="fa-solid fa-gamepad"></i> <span id="game-instruction-text">Completa la relación o arrastra los elementos.</span>
+                    </div>
+                    <div class="game-playground" id="game-playground">
+                        <!-- Inyectado dinámicamente -->
+                    </div>
+                    <div class="game-feedback hidden" id="game-feedback">
+                        <p id="game-feedback-text">¡Excelente! Has comprendido el concepto perfectamente.</p>
+                    </div>
+                </div>
+
+                <!-- Duolingo Quiz View -->
+                <div id="modal-quiz-container" class="modal-stage-pane hidden">
+                    <div class="quiz-question-card">
+                        <span class="quiz-q-counter" id="quiz-q-counter">Pregunta 1 de 5</span>
+                        <h4 id="quiz-question-text">¿Cuál es el mecanismo de coordinación donde predomina...?</h4>
+                        <div class="quiz-options-grid" id="quiz-options-grid">
+                            <!-- Opciones inyectadas -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Results/Completion View -->
+                <div id="modal-results-container" class="modal-stage-pane hidden">
+                    <div class="completion-card">
+                        <div class="celebration-icon animate-bounce" id="completion-icon">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <h3 id="completion-title">¡Tema Completado!</h3>
+                        <p id="completion-msg">Has aprobado esta lección de TPO de manera interactiva.</p>
+                        
+                        <div class="grade-report">
+                            <span class="grade-label">Calificación Obtenida:</span>
+                            <h2 class="grade-score" id="completion-score">16 / 20</h2>
+                            <span class="grade-badge" id="completion-status-badge">¡Aprobado!</span>
+                        </div>
+                        
+                        <div class="completion-actions" style="margin-top: 1.5rem;">
+                            <button class="btn btn-primary" id="btn-modal-finish-lesson">Continuar en la Ruta</button>
+                            <button class="btn btn-secondary" id="btn-modal-retry-lesson">Repetir Lección</button>
+                        </div>
+                    </div>
+                </div>
             </div>
             
-            <div class="modal-footer-express">
-                <button class="btn btn-secondary" id="btn-modal-practice"><i class="fa-solid fa-graduation-cap"></i> Práctica Expres (Retroalimentación)</button>
-                <button class="btn btn-primary" id="btn-modal-test"><i class="fa-solid fa-stopwatch"></i> Cuestionario de Examen</button>
+            <!-- Instant Quiz Feedback Drawer (Duolingo Banner) -->
+            <div class="duo-feedback-banner hidden" id="duo-feedback-banner">
+                <div class="duo-banner-content">
+                    <i class="fa-solid" id="duo-banner-icon"></i>
+                    <div class="duo-banner-text">
+                        <h5 id="duo-banner-verdict">¡Correcto!</h5>
+                        <p id="duo-banner-explanation">Mintzberg establece que...</p>
+                    </div>
+                </div>
+                <button class="btn btn-success" id="btn-duo-next-q" style="background: var(--success); color: white; border: none; padding: 0.6rem 1.2rem; border-radius: var(--radius-md); font-weight: 700; display: inline-flex; align-items: center; gap: 0.5rem;">Siguiente <i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+            
+            <!-- Modal Navigation Footer (only visible during slides/games) -->
+            <div class="modal-footer-express" id="modal-footer-nav" style="flex-shrink: 0; margin-top: 0.5rem; padding-top: 0.75rem; border-top: 1px solid var(--border-glass);">
+                <button class="btn btn-secondary" id="btn-modal-prev-step" disabled><i class="fa-solid fa-arrow-left"></i> Anterior</button>
+                <button class="btn btn-primary" id="btn-modal-next-step">Siguiente <i class="fa-solid fa-arrow-right"></i></button>
             </div>
         </div>
     </div>

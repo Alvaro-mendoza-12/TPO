@@ -1762,3 +1762,602 @@ button, input, select, textarea {
         color: black !important;
     }
 }
+
+/* ==========================================================================
+   DUOLINGO STYLES FOR LEARNING PATH & STAGE
+   ========================================================================== */
+.path-road-dynamic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3.5rem;
+    position: relative;
+    padding: 3rem 0;
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.subnode-badge {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: var(--purple);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 800;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+    z-index: 3;
+}
+
+.subnode-badge.passed {
+    background: var(--success);
+}
+
+.modal-progress-tracker {
+    margin: 1rem 0 1.5rem 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.progress-bar-container {
+    flex: 1;
+    height: 12px;
+    background: var(--border-glass);
+    border-radius: 6px;
+    overflow: hidden;
+    position: relative;
+}
+
+.progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--accent-primary), var(--purple));
+    border-radius: 6px;
+    width: 0%;
+    transition: width 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+#modal-step-text {
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--text-muted);
+    min-width: 80px;
+    text-align: right;
+}
+
+.modal-stage-body {
+    min-height: 380px;
+    position: relative;
+}
+
+.modal-stage-pane {
+    animation: fadeIn 0.3s ease;
+}
+
+/* Audio Player Controls */
+.audio-control-bar {
+    margin-top: 1.5rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn-audio {
+    background: var(--accent-light);
+    color: var(--accent-primary);
+    border: 1px solid var(--border-glass);
+    padding: 0.6rem 1.2rem;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    box-shadow: 0 4px 0 var(--accent-shadow);
+    transition: all 0.1s ease;
+    cursor: pointer;
+}
+
+.btn-audio:active {
+    transform: translateY(4px);
+    box-shadow: none;
+}
+
+#btn-stop-tts {
+    background: var(--danger-bg);
+    color: var(--danger);
+    box-shadow: 0 4px 0 var(--danger-shadow);
+}
+
+#btn-stop-tts:active {
+    transform: translateY(4px);
+    box-shadow: none;
+}
+
+/* Slide Deck Styling */
+.slide-visual-box {
+    background: var(--bg-secondary);
+    border: 2px solid var(--border-glass);
+    border-radius: var(--radius-md);
+    padding: 1.25rem;
+    margin: 1.25rem 0;
+    box-shadow: var(--shadow-sm);
+}
+
+.slide-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* Mini-game Styling */
+.game-instruction {
+    background: var(--accent-light);
+    border: 1px solid var(--border-glass);
+    color: var(--text-primary);
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.game-playground {
+    background: var(--bg-secondary);
+    border: 2px dashed var(--border-glass);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+}
+
+.game-feedback {
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    text-align: center;
+    font-weight: 700;
+    animation: fadeIn 0.3s ease;
+    width: 100%;
+}
+
+.game-feedback.success {
+    background: var(--success-bg);
+    color: var(--success);
+    border: 1px solid var(--success-border);
+}
+
+.game-feedback.error {
+    background: var(--danger-bg);
+    color: var(--danger);
+    border: 1px solid var(--danger-border);
+}
+
+/* Drag and Drop / Sorting / Match visual styles */
+.game-match-container {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.game-match-col {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 48%;
+}
+
+.game-card-item {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-md);
+    padding: 0.75rem 1rem;
+    font-weight: 700;
+    font-size: 0.85rem;
+    cursor: pointer;
+    text-align: center;
+    box-shadow: 0 3px 0 var(--border-shadow);
+    transition: all 0.15s ease;
+    user-select: none;
+}
+
+.game-card-item:hover {
+    background: var(--accent-light);
+    border-color: var(--accent-primary);
+    color: var(--text-primary);
+}
+
+.game-card-item.selected {
+    background: var(--accent-primary) !important;
+    color: white !important;
+    border-color: var(--accent-hover) !important;
+    box-shadow: 0 3px 0 var(--accent-shadow) !important;
+}
+
+.game-card-item.matched {
+    background: var(--success-bg) !important;
+    color: var(--success) !important;
+    border-color: var(--success) !important;
+    box-shadow: none !important;
+    cursor: default !important;
+    opacity: 0.85;
+}
+
+.game-fill-sentence {
+    font-size: 1.1rem;
+    line-height: 2;
+    text-align: center;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.game-fill-blank {
+    display: inline-block;
+    min-width: 95px;
+    border-bottom: 3px solid var(--accent-primary);
+    margin: 0 0.5rem;
+    color: var(--accent-primary);
+    text-align: center;
+    font-weight: 800;
+}
+
+.game-fill-options {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.game-sort-columns {
+    display: flex;
+    width: 100%;
+    gap: 1rem;
+}
+
+.game-sort-col {
+    width: 50%;
+    background: var(--bg-primary);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-md);
+    padding: 1rem;
+    min-height: 180px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.game-sort-col h5 {
+    text-align: center;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-muted);
+}
+
+.game-draggable-pool {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 1rem;
+    border-top: 1px solid var(--border-glass);
+    padding-top: 1rem;
+    width: 100%;
+}
+
+/* Quiz Style inside Modal (Duolingo Style) */
+.quiz-question-card {
+    background: var(--bg-secondary);
+    border: 2px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    box-shadow: var(--shadow-md);
+}
+
+.quiz-q-counter {
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--purple);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.quiz-question-card h4 {
+    font-size: 1.25rem;
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+}
+
+.quiz-options-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+}
+
+.quiz-opt-btn {
+    background: var(--bg-primary);
+    border: 2px solid var(--border-glass);
+    border-radius: var(--radius-md);
+    padding: 1rem;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-align: left;
+    color: var(--text-primary);
+    cursor: pointer;
+    box-shadow: 0 4px 0 var(--border-shadow);
+    transition: all 0.1s ease;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    width: 100%;
+}
+
+.quiz-opt-btn:hover:not(:disabled) {
+    background: var(--accent-light);
+    border-color: var(--accent-primary);
+}
+
+.quiz-opt-btn:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: none;
+}
+
+.quiz-opt-badge {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--bg-secondary);
+    border: 2px solid var(--border-glass);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    font-weight: 800;
+    color: var(--text-muted);
+    flex-shrink: 0;
+}
+
+.quiz-opt-btn.correct {
+    background: var(--success-bg) !important;
+    border-color: var(--success) !important;
+    color: var(--success) !important;
+    box-shadow: 0 4px 0 var(--success-shadow) !important;
+}
+
+.quiz-opt-btn.correct .quiz-opt-badge {
+    background: var(--success) !important;
+    color: white !important;
+    border-color: var(--success) !important;
+}
+
+.quiz-opt-btn.incorrect {
+    background: var(--danger-bg) !important;
+    border-color: var(--danger) !important;
+    color: var(--danger) !important;
+    box-shadow: 0 4px 0 var(--danger-shadow) !important;
+}
+
+.quiz-opt-btn.incorrect .quiz-opt-badge {
+    background: var(--danger) !important;
+    color: white !important;
+    border-color: var(--danger) !important;
+}
+
+/* Duolingo Feedback Banner (Drawer at bottom of modal content) */
+.duo-feedback-banner {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.5rem 2.25rem;
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: slideUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    z-index: 10;
+}
+
+.duo-feedback-banner.correct {
+    background: #d4edda;
+    border-top: 3px solid var(--success);
+    color: #155724;
+}
+
+.duo-feedback-banner.incorrect {
+    background: #f8d7da;
+    border-top: 3px solid var(--danger);
+    color: #721c24;
+}
+
+[data-theme="dark"] .duo-feedback-banner.correct {
+    background: #1c3c24;
+    color: #d4edda;
+}
+
+[data-theme="dark"] .duo-feedback-banner.incorrect {
+    background: #441c1e;
+    color: #f8d7da;
+}
+
+.duo-banner-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    flex: 1;
+    padding-right: 1rem;
+}
+
+.duo-banner-content i {
+    font-size: 1.75rem;
+    margin-top: 0.15rem;
+}
+
+.duo-banner-text h5 {
+    font-size: 1.1rem;
+    margin-bottom: 0.25rem;
+    font-weight: 800;
+}
+
+.duo-banner-text p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+    font-weight: 500;
+}
+
+.duo-feedback-banner .btn {
+    box-shadow: 0 4px 0 #155724;
+    cursor: pointer;
+}
+
+.duo-feedback-banner.incorrect .btn {
+    box-shadow: 0 4px 0 #721c24;
+    background: var(--danger);
+    color: white;
+}
+
+/* Completion Screen */
+.completion-card {
+    text-align: center;
+    padding: 2rem 1rem;
+    animation: fadeIn 0.4s ease;
+}
+
+.celebration-icon {
+    font-size: 4rem;
+    color: #fbbf24;
+    margin-bottom: 1rem;
+}
+
+.completion-card h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.completion-card p {
+    color: var(--text-secondary);
+    margin-bottom: 1.5rem;
+}
+
+.grade-report {
+    background: var(--bg-primary);
+    border: 1px solid var(--border-glass);
+    border-radius: var(--radius-lg);
+    padding: 1.5rem;
+    max-width: 280px;
+    margin: 0 auto 2rem auto;
+    box-shadow: var(--shadow-sm);
+}
+
+.grade-label {
+    font-size: 0.8rem;
+    font-weight: 800;
+    color: var(--text-muted);
+    text-transform: uppercase;
+}
+
+.grade-score {
+    font-size: 2.5rem;
+    margin: 0.5rem 0;
+    color: var(--accent-primary);
+}
+
+.grade-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 1rem;
+    font-size: 0.8rem;
+    font-weight: 800;
+    background: var(--success-bg);
+    color: var(--success);
+}
+
+.grade-badge.failed {
+    background: var(--danger-bg);
+    color: var(--danger);
+}
+
+.completion-actions {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Serpentine line connects circles vertically */
+.serpentine-connecting-line {
+    position: absolute;
+    width: 6px;
+    background: var(--border-shadow);
+    z-index: 1;
+    border-radius: 3px;
+    top: 50px;
+    bottom: 50px;
+}
+
+[data-theme="dark"] .serpentine-connecting-line {
+    background: #1e294b;
+}
+
+/* Dynamic nodes inside the serpentine path */
+.dynamic-node-item {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Animations */
+@keyframes slideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    .modal-content-glass {
+        padding: 1.5rem;
+        max-height: 95vh;
+    }
+    
+    .modal-footer-express {
+        flex-direction: column;
+    }
+    
+    .modal-footer-express button {
+        width: 100%;
+    }
+    
+    .game-match-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .game-match-col {
+        width: 100%;
+    }
+    
+    .game-sort-columns {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .game-sort-col {
+        width: 100%;
+        min-height: 140px;
+    }
+}
+

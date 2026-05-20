@@ -134,6 +134,36 @@ const DOM = {
     btnModalPractice: document.getElementById('btn-modal-practice'),
     btnModalTest: document.getElementById('btn-modal-test'),
     
+    // DUOLINGO DYNAMIC ELEMENTS
+    modalProgressFill: document.getElementById('modal-progress-fill'),
+    modalStepText: document.getElementById('modal-step-text'),
+    modalSlideContainer: document.getElementById('modal-slide-container'),
+    modalGameContainer: document.getElementById('modal-game-container'),
+    modalQuizContainer: document.getElementById('modal-quiz-container'),
+    modalResultsContainer: document.getElementById('modal-results-container'),
+    btnPlayTts: document.getElementById('btn-play-tts'),
+    btnStopTts: document.getElementById('btn-stop-tts'),
+    gamePlayground: document.getElementById('game-playground'),
+    gameFeedback: document.getElementById('game-feedback'),
+    gameFeedbackText: document.getElementById('game-feedback-text'),
+    quizQCounter: document.getElementById('quiz-q-counter'),
+    quizQuestionText: document.getElementById('quiz-question-text'),
+    quizOptionsGrid: document.getElementById('quiz-options-grid'),
+    duoFeedbackBanner: document.getElementById('duo-feedback-banner'),
+    duoBannerIcon: document.getElementById('duo-banner-icon'),
+    duoBannerVerdict: document.getElementById('duo-banner-verdict'),
+    duoBannerExplanation: document.getElementById('duo-banner-explanation'),
+    btnDuoNextQ: document.getElementById('btn-duo-next-q'),
+    btnModalPrevStep: document.getElementById('btn-modal-prev-step'),
+    btnModalNextStep: document.getElementById('btn-modal-next-step'),
+    btnModalFinishLesson: document.getElementById('btn-modal-finish-lesson'),
+    btnModalRetryLesson: document.getElementById('btn-modal-retry-lesson'),
+    modalFooterNav: document.getElementById('modal-footer-nav'),
+    completionScore: document.getElementById('completion-score'),
+    completionStatusBadge: document.getElementById('completion-status-badge'),
+    completionMsg: document.getElementById('completion-msg'),
+    dynamicPathRoad: document.getElementById('dynamic-path-road'),
+
     btnTogglePractice: document.getElementById('btn-toggle-practice'),
     btnToggleTest: document.getElementById('btn-toggle-test'),
     feedbackHints: document.getElementById('feedback-hints'),
@@ -315,279 +345,1471 @@ function switchView(viewId) {
 
 // --- PATH PROGRESS & LOCK CONTROLLER ---
 function updatePathProgress() {
-    // Sequential unlock logic based on previous completed exams
-    DOM.pathNodes.forEach(node => {
-        const nodeId = parseInt(node.getAttribute('data-node'));
-        node.classList.remove('active', 'locked', 'completed');
-        
-        if (nodeId === 1) {
-            node.classList.add('active');
-            return;
+    if (!DOM.dynamicPathRoad) return;
+
+    // Load grades from localStorage if not already present
+    if (!AppState.subnodeGrades) {
+        AppState.subnodeGrades = JSON.parse(localStorage.getItem('tpo_subnode_grades') || '{}');
+    }
+
+    DOM.dynamicPathRoad.innerHTML = '';
+
+    // Add vertical connecting line
+    const connectingLine = document.createElement('div');
+    connectingLine.className = 'serpentine-connecting-line';
+    DOM.dynamicPathRoad.appendChild(connectingLine);
+
+    let currentModule = null;
+    const order = ["1.1", "1.2", "1.3", "1.4", "2.1", "2.2", "2.3", "3.1", "3.2", "4.1", "4.2", "4.3", "5.1", "5.2", "5.3", "6.1", "6.2"];
+
+    order.forEach((subnodeId, index) => {
+        const subnode = TPO_SUBNODES[subnodeId];
+        if (!subnode) return;
+
+        // Render module header if changed
+        if (subnode.module !== currentModule) {
+            currentModule = subnode.module;
+            const header = document.createElement('div');
+            header.className = 'path-module-header glass-panel animate-fade-in';
+            header.style.cssText = `
+                width: 95%;
+                max-width: 480px;
+                text-align: center;
+                padding: 0.75rem 1.5rem;
+                margin-top: 2rem;
+                margin-bottom: 0.5rem;
+                font-family: 'Outfit';
+                font-weight: 800;
+                color: var(--accent-primary);
+                border-left: 4px solid var(--accent-primary);
+                border-radius: var(--radius-md);
+                font-size: 1.05rem;
+                z-index: 2;
+                box-shadow: var(--shadow-sm);
+                background: rgba(15, 23, 42, 0.45);
+            `;
+            const rawTitle = NodeTitles[subnode.module] || "";
+            const cleanTitle = rawTitle.replace(/^\d+\.\s*/, '');
+            header.innerHTML = `MÓDULO ${subnode.module}: ${cleanTitle}`;
+            DOM.dynamicPathRoad.appendChild(header);
         }
-        
-        // Node is unlocked if previous node has at least one completed exam
-        const prevNodeExams = NodeExamsMapping[nodeId - 1] || [];
-        const isPrevCompleted = prevNodeExams.some(examId => AppState.completedExams.has(examId));
-        
-        const currentNodeExams = NodeExamsMapping[nodeId] || [];
-        const isCurrentCompleted = currentNodeExams.every(examId => AppState.completedExams.has(examId));
-        
-        if (isCurrentCompleted) {
-            node.classList.add('completed');
-        } else if (isPrevCompleted || localStorage.getItem('tpo_emergency_unlocked') === 'true') {
-            node.classList.add('active');
+
+        // Determine node status
+        let status = 'locked';
+        if (subnodeId === "1.1") {
+            status = 'active';
         } else {
-            node.classList.add('locked');
+            const prevSubnodeId = order[index - 1];
+            const prevGrade = AppState.subnodeGrades[prevSubnodeId];
+            const prevCompleted = prevGrade !== undefined && prevGrade >= 14;
+            
+            if (prevCompleted || localStorage.getItem('tpo_emergency_unlocked') === 'true') {
+                status = 'active';
+            }
         }
+
+        // If this subnode itself has been approved (grade >= 14), it is completed
+        const currentGrade = AppState.subnodeGrades[subnodeId];
+        if (currentGrade !== undefined && currentGrade >= 14) {
+            status = 'completed';
+        }
+
+        // Calculate alternating offset using sine wave
+        const offset = Math.sin(index * 1.25) * 80;
+
+        // Create node container
+        const nodeContainer = document.createElement('div');
+        nodeContainer.className = `path-node-container ${status}`;
+        nodeContainer.setAttribute('data-subnode', subnodeId);
+
+        // Icon inside circle
+        let iconHtml = '';
+        if (status === 'completed') {
+            iconHtml = '<i class="fa-solid fa-check"></i>';
+        } else if (status === 'active') {
+            iconHtml = `<span style="font-family:'Outfit'; font-weight:800; font-size:1.6rem;">${subnodeId}</span>`;
+        } else {
+            iconHtml = '<i class="fa-solid fa-lock"></i>';
+        }
+
+        // Badge content for scores
+        let badgeHtml = '';
+        if (currentGrade !== undefined) {
+            const isPassed = currentGrade >= 14;
+            badgeHtml = `<span class="subnode-badge ${isPassed ? 'passed' : 'failed'}">${currentGrade}/20</span>`;
+        }
+
+        nodeContainer.innerHTML = `
+            <div class="node-wrapper" style="transform: translateX(${offset}px); transition: transform 0.3s ease;">
+                <div class="node-circle">
+                    ${iconHtml}
+                    ${badgeHtml}
+                </div>
+                <div class="node-label">Tema ${subnodeId}: ${subnode.title}</div>
+            </div>
+        `;
+
+        // Click handler
+        nodeContainer.querySelector('.node-wrapper').addEventListener('click', () => {
+            handleSubnodeClick(subnodeId, status);
+        });
+
+        DOM.dynamicPathRoad.appendChild(nodeContainer);
     });
+
+    // Update stats total completed nodes
+    const completedSubnodes = Object.values(AppState.subnodeGrades).filter(g => g >= 14).length;
+    if (DOM.statsNodesCompleted) {
+        DOM.statsNodesCompleted.textContent = `${completedSubnodes} / 17`;
+    }
 }
 
-// --- EXPRESS STUDY MODAL DIGESTS ---
-const NodeDigests = {
-    1: `
-        <div class="express-digest-section">
-            <h3><i class="fa-solid fa-sitemap"></i> Esqueleto Organizacional</h3>
-            <p>La estructura es el esqueleto de la organización. Según <b>Chandler (1962)</b>: <i>"La estructura sigue a la estrategia"</i>. Si la estrategia cambia y la estructura no se adapta, la organización entra en crisis.</p>
-            
-            <h4>3 Propósitos Esenciales (Daft, 2010):</h4>
-            <ul>
-                <li><b>Asignar responsabilidades:</b> Define quién hace qué y las relaciones de reporte.</li>
-                <li><b>Coordinar esfuerzos:</b> Sincroniza las unidades de trabajo hacia objetivos comunes.</li>
-                <li><b>Integrar el aprendizaje:</b> Facilita el flujo de información horizontal y el conocimiento.</li>
-            </ul>
-            
-            <h4>Las 4 Estructuras Básicas (Cuadro Comparativo):</h4>
-            <div class="digest-table-wrapper">
-                <table class="digest-table">
-                    <thead>
-                        <tr><th>Estructura</th><th>Condición Ideal</th><th>Mayor Riesgo</th><th>Ejemplo</th></tr>
-                    </thead>
-                    <tbody>
-                        <tr><td><b>Funcional</b></td><td>Estable, 1 producto</td><td>Silos funcionales</td><td>Gloria S.A.</td></tr>
-                        <tr><td><b>Divisional</b></td><td>Diversificación alta</td><td>Duplicación de costos</td><td>Alicorp / BCP</td></tr>
-                        <tr><td><b>Matricial</b></td><td>Proyectos complejos</td><td>Conflicto de autoridad</td><td>P&G / Backus</td></tr>
-                        <tr><td><b>En Red</b></td><td>Entornos dinámicos</td><td>Pérdida de control</td><td>Rappi Perú</td></tr>
-                    </tbody>
-                </table>
+// --- DYNAMIC TPO SUBNODES DATABASE (Duolingo Path Catalog) ---
+const TPO_SUBNODES = {
+    "1.1": {
+        id: "1.1",
+        title: "El Esqueleto y Chandler",
+        module: 1,
+        pdfSource: "06-Sesion 08-TPO.pdf",
+        keywords: ["daft", "esqueleto", "propósitos", "chandler", "estrategia", "sigue"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-sitemap" style="color:var(--accent-primary);"></i> La Estructura como Esqueleto</h3>
+                <p>La <b>estructura organizacional</b> no es solo un organigrama colgado. Richard Daft (2010) la define como el <b>sistema formal</b> de tareas, relaciones de reporte de autoridad y coordinación que diseña la dirección.</p>
+                <div class="slide-visual-box text-center">
+                    <p style="font-size: 1.1rem; font-style: italic; color: var(--accent-primary); font-weight: 700; margin: 0;">
+                        "La estructura es el esqueleto que sostiene viva a la organización."
+                    </p>
+                </div>
+                <h4>3 Propósitos Esenciales (Daft):</h4>
+                <ul>
+                    <li><b>Asignar responsabilidades:</b> Quién hace qué, evitando vacíos de poder o duplicaciones.</li>
+                    <li><b>Coordinar esfuerzos:</b> Sincronizar las áreas hacia objetivos comunes.</li>
+                    <li><b>Integrar el aprendizaje:</b> Facilitar el flujo horizontal de conocimiento para innovar.</li>
+                </ul>
             </div>
-            
-            <h4>Mecanismos de Coordinación (Mintzberg, 1979):</h4>
-            <ol>
-                <li><b>Ajuste mutuo:</b> Comunicación informal directa (ej. startup de 5 programadores).</li>
-                <li><b>Supervisión directa:</b> Un jefe da órdenes y controla resultados de forma directa.</li>
-                <li><b>Normalización de procesos:</b> Procedimientos escritos, manuales y reglas (ej. McDonald's).</li>
-                <li><b>Normalización de resultados:</b> Metas cuantitativas y outputs esperados (ej. gerentes divisionales con ROI).</li>
-                <li><b>Normalización de habilidades:</b> Capacitación profesional común previa (ej. médicos en quirófano).</li>
-            </ol>
-        </div>
-    `,
-    2: `
-        <div class="express-digest-section">
-            <h3><i class="fa-solid fa-sliders"></i> Dimensiones del Diseño Organizacional</h3>
-            <p>Las dimensiones describen las características internas de la estructura, dividiéndose en:</p>
-            <ul>
-                <li><b>Diferenciación Vertical:</b> Cantidad de niveles jerárquicos de autoridad (estructuras altas vs. planas).</li>
-                <li><b>Diferenciación Horizontal:</b> Nivel de especialización y subdivisión del trabajo en departamentos.</li>
-                <li><b>Dispersión Física:</b> Nivel de descentralización geográfica de las oficinas y fábricas de la empresa.</li>
-                <li><b>Formalización:</b> Nivel de documentación escrita de procesos, manuales de funciones y reglas.</li>
-                <li><b>Centralización:</b> Concentración del poder de decisión en el ápice estratégico.</li>
-            </ul>
-            
-            <h3><i class="fa-solid fa-scale-balanced"></i> Teoría de la Contingencia (Lawrence & Lorsch, 1967)</h3>
-            <p>Establece que <i>"no existe una estructura óptima universal; la estructura adecuada depende de contingencias"</i>:</p>
-            
-            <h4>1. Entorno y Turbulencia (Burns & Stalker, 1961):</h4>
-            <ul>
-                <li><b>Entorno Estable:</b> Estructura <b>Mecanicista</b> (alta especialización, alta formalización, centralizada, jerárquica).</li>
-                <li><b>Entorno Turbulento / VUCA:</b> Estructura <b>Orgánica</b> (equipos autónomos, descentralización, baja formalización, ajuste mutuo).</li>
-            </ul>
-            
-            <h4>2. Tecnología de Producción (Woodward, 1965):</h4>
-            <ul>
-                <li><b>Producción Unitaria / Pequeños Lotes:</b> Estructura orgánica flexible.</li>
-                <li><b>Producción Masiva / Grandes Lotes:</b> Estructura mecanicista altamente formalizada.</li>
-                <li><b>Proceso Continuo (ej. refinería):</b> Estructura orgánica con alta automatización.</li>
-            </ul>
-            
-            <h4>3. Tamaño de la Organización:</h4>
-            <p>A mayor tamaño, mayor es la necesidad de especialización y formalización, requiriendo descentralización operativa para evitar la parálisis del ápice.</p>
-        </div>
-    `,
-    3: `
-        <div class="express-digest-section">
-            <h3><i class="fa-solid fa-star"></i> Modelo Estrella de Jay Galbraith</h3>
-            <p>El diseño organizacional es exitoso solo cuando existe un <b>alineamiento armonioso</b> entre 5 dimensiones de diseño estratégico. La disonancia entre estas sabotea la estrategia de la empresa.</p>
-            
-            <div class="galbraith-star-digest">
-                <div class="star-point">
-                    <strong>1. Estrategia:</strong>
-                    <p>La visión global, metas del negocio y ventajas competitivas del portafolio (costos, diferenciación).</p>
+            `,
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-route" style="color:var(--purple);"></i> La Regla de Alfred Chandler (1962)</h3>
+                <p>El célebre historiador industrial Alfred Chandler formuló una de las máximas más importantes del diseño organizacional:</p>
+                <div class="slide-visual-box" style="border-left: 5px solid var(--purple); background: var(--purple-light); padding: 1rem; border-radius: var(--radius-md);">
+                    <h5 style="margin:0 0 0.5rem 0; color:var(--purple); font-weight:800; font-size:1.1rem;">"La estructura sigue a la estrategia"</h5>
+                    <p style="margin:0; font-size:0.9rem; color:var(--text-secondary);">Si la estrategia cambia y la estructura no se adapta rápidamente, la organización entra en una ineludible crisis operativa y fracasa.</p>
                 </div>
-                <div class="star-point">
-                    <strong>2. Estructura:</strong>
-                    <p>Ubicación del poder de decisión, criterios de departamentalización y jerarquías formales.</p>
-                </div>
-                <div class="star-point">
-                    <strong>3. Procesos y Flujos:</strong>
-                    <p>Sistemas verticales (presupuesto, planes) y mecanismos laterales horizontales (comités, redes de TI).</p>
-                </div>
-                <div class="star-point">
-                    <strong>4. Sistemas de Recompensas:</strong>
-                    <p>Incentivos, OKRs, bonificaciones y métricas que motivan a los empleados hacia las metas de la estrategia.</p>
-                </div>
-                <div class="star-point">
-                    <strong>5. Prácticas de Personal:</strong>
-                    <p>Procesos de selección, desarrollo, capacitación y cultura del talento humano idóneo.</p>
+                <h4 style="margin-top: 1rem;"><i class="fa-solid fa-building" style="color: var(--accent-primary);"></i> Ejemplo en el Perú:</h4>
+                <p>Cuando el <b>BCP</b> implementó una estrategia enfocada en la <i>diferenciación digital</i>, tuvo que reestructurar sus áreas funcionales tradicionales en squads de producto para poder innovar ágilmente.</p>
+            </div>
+            `
+        ],
+        audioText: "La estructura organizacional según Daft es el sistema formal de tareas y coordinación que sostiene a la empresa. Recuerda la regla fundamental de Alfred Chandler de 1962: La estructura sigue a la estrategia. Si la estrategia comercial cambia y la estructura interna no se adapta, la organización entra en crisis.",
+        game: {
+            type: "fill",
+            instruction: "Arrastra o completa las palabras en la máxima de Chandler:",
+            sentence: "La _BLANK_ sigue a la _BLANK_.",
+            options: ["estrategia", "estructura"],
+            correct: ["estructura", "estrategia"]
+        }
+    },
+    "1.2": {
+        id: "1.2",
+        title: "El Organigrama y Dimensiones",
+        module: 1,
+        pdfSource: "06-Sesion 08-TPO.pdf",
+        keywords: ["organigrama", "jerarquía", "departamentalización", "tramo de control", "revela"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-diagram-project" style="color:var(--accent-primary);"></i> El Organigrama y su Revelación</h3>
+                <p>El organigrama es el <b>mapa formal</b> de la estructura organizacional. Muestra gráficamente unidades, niveles de autoridad y canales oficiales de comunicación.</p>
+                <div class="slide-visual-box">
+                    <h5 style="margin-bottom:0.5rem; color:var(--accent-primary);"><i class="fa-solid fa-eye"></i> Lo que revela a primera vista:</h5>
+                    <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.85rem;">
+                        <li><b>Jerarquía:</b> Los niveles verticales de autoridad.</li>
+                        <li><b>Departamentalización:</b> Criterios de agrupación (funciones, productos, clientes).</li>
+                        <li><b>Tramo de Control:</b> Cuántos empleados supervisa directamente cada jefe (estrecho vs. amplio).</li>
+                        <li><b>Centralización:</b> Dónde reside el poder de toma de decisiones.</li>
+                    </ul>
                 </div>
             </div>
-            
-            <blockquote>
-                <i class="fa-solid fa-triangle-exclamation" style="color:var(--warning);"></i> <b>Ejemplo de Disonancia:</b> Implementar equipos ágiles (Estructura) pero medir el desempeño individual de forma vertical y aislada por silos tradicionales (Recompensas).
-            </blockquote>
-        </div>
-    `,
-    4: `
-        <div class="express-digest-section">
-            <h3><i class="fa-solid fa-cubes"></i> Las 5 Partes de la Organización (Mintzberg, 1979)</h3>
-            <p>Mintzberg establece que toda organización compleja consta de cinco componentes clave:</p>
-            <ul>
-                <li><b>Ápice Estratégico:</b> Alta dirección que diseña el rumbo a largo plazo y supervisa globalmente.</li>
-                <li><b>Línea Media:</b> Gerentes medios que enlazan el ápice con el núcleo de operaciones mediante cadena jerárquica.</li>
-                <li><b>Núcleo de Operaciones:</b> Empleados básicos que producen los servicios/bienes primarios.</li>
-                <li><b>Tecnoestructura:</b> Analistas que estandarizan el trabajo (diseñan manuales, procesos y presupuestos).</li>
-                <li><b>Staff de Apoyo:</b> Unidades que brindan soporte indirecto fuera de la corriente principal (legal, limpieza, TI).</li>
-            </ul>
-            
-            <h3>Las 5 Configuraciones Estructurales Clásicas:</h3>
-            <div class="digest-table-wrapper">
-                <table class="digest-table">
-                    <thead>
-                        <tr><th>Estructura</th><th>Parte Dominante</th><th>Mecanismo Clave</th><th>Lógica</th></tr>
-                    </thead>
-                    <tbody>
-                        <tr><td><b>Estructura Simple</b></td><td>Ápice Estratégico</td><td>Supervisión Directa</td><td>Flexible, informal, centralizado</td></tr>
-                        <tr><td><b>Burocracia Mecánica</b></td><td>Tecnoestructura</td><td>Normalización de Procesos</td><td>Eficiente, repetitivo, rígido</td></tr>
-                        <tr><td><b>Burocracia Profesional</b></td><td>Núcleo Operativo</td><td>Normalización de Habilidades</td><td>Alta autonomía, saber calificado</td></tr>
-                        <tr><td><b>Forma Divisional</b></td><td>Línea Media</td><td>Normalización de Resultados</td><td>Autonomía por negocio descentralizado</td></tr>
-                        <tr><td><b>Adhocracia</b></td><td>Staff de Apoyo / Núcleo</td><td>Ajuste Mutuo</td><td>Proyectos innovadores dinámicos</td></tr>
-                    </tbody>
-                </table>
+            `,
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-triangle-exclamation" style="color:var(--warning);"></i> Lo que NO Captura</h3>
+                <p>El organigrama es una radiografía muy valiosa, pero tiene una limitación fundamental: <b>no captura la organización informal</b> ni los flujos reales de comunicación y poder informal entre colaboradores.</p>
+                <div class="slide-visual-box text-center" style="background: var(--accent-light);">
+                    <p style="margin:0; font-size: 0.9rem; font-weight:700; color: var(--text-primary);">
+                        ¡Recuerda! Es solo la estructura formal de reportes, no la realidad total de las interacciones.
+                    </p>
+                </div>
             </div>
-        </div>
-    `,
-    5: `
-        <div class="express-digest-section">
-            <h3><i class="fa-solid fa-water"></i> Modernidad Líquida (Zygmunt Bauman)</h3>
-            <p>La sociedad de consumo y los mercados son cambiantes, volátiles e inciertos ("líquidos"), en contraste con la estabilidad "sólida" tradicional. Las empresas requieren una extrema flexibilidad y adaptabilidad.</p>
-            
-            <h3><i class="fa-solid fa-bolt"></i> Estructuras Ágiles (Modelo Spotify)</h3>
-            <p>Spotify reemplazó las jerarquías con unidades altamente dinámicas y autónomas:</p>
-            <ul>
-                <li><b>Squads:</b> Células pequeñas (6-10 personas) autónomas e interdisciplinarias con responsabilidad completa de un producto.</li>
-                <li><b>Tribus:</b> Agrupación física y conceptual de squads alineados bajo una misma cadena de valor de negocio.</li>
-                <li><b>Chapters:</b> Familias de especialidad (ej. desarrolladores Android de la tribu) guiados por un Chapter Lead para mantener la calidad y el estándar.</li>
-                <li><b>Guilds:</b> Comunidades voluntarias de interés mutuo que cruzan toda la compañía para compartir conocimiento.</li>
-            </ul>
-            
-            <h3><i class="fa-solid fa-network-wired"></i> Economía de Plataformas (Gig Economy)</h3>
-            <p>Empresas como <b>Rappi, Uber y Airbnb</b> operan como <b>organizaciones en red digitales</b>. No poseen activos físicos (camiones, hoteles) ni planillas gigantes. Su coordinación se basa en la <b>estandarización algorítmica</b> (un algoritmo asigna y califica tareas en tiempo real) y el control por reputación digital.</p>
-        </div>
-    `,
-    6: `
-        <div class="express-digest-section">
-            <h3><i class="fa-solid fa-briefcase"></i> Consecuencias del Diseño Organizacional (Sesión 14)</h3>
-            <p>El diseño de una estructura influye directamente en la conducta, motivación y salud de los trabajadores:</p>
-            <ul>
-                <li><b>Exceso de Formalización:</b> Restringe la autonomía, produciendo insatisfacción laboral y riesgos psicosociales (burnout, estrés continuo y alienación).</li>
-                <li><b>Centralización Extrema:</b> Genera lentitud de respuesta al cliente y desmotivación en mandos inferiores.</li>
-                <li><b>Tramo de Control Estrecho:</b> Aumenta los costos y fomenta la microgestión asfixiante sobre los subordinados.</li>
-            </ul>
-            
-            <h3>Análisis Teórico de Casos Empresariales Peruanos:</h3>
-            <ul>
-                <li><b>Interbank:</b> Estructura híbrida/ambidiestra. Coexistencia de operaciones mecanicistas tradicionales reguladas y squads autónomos para innovación digital. Desafío: disonancia de incentivos compartidos.</li>
-                <li><b>Agroexportadora Danper:</b> Transición de Estructura Simple (fundador como cuello de botella) a Estructura Funcional formalizada para estandarizar procesos y lograr exportación masiva.</li>
-                <li><b>Grupo Gloria:</b> Conglomerado diversificado con Estructura Divisional por Producto. Descentraliza el P&L a gerencias regionales (Bolivia, Puerto Rico) evitando la interferencia de la casa matriz en Lima.</li>
-            </ul>
-        </div>
-    `
+            `
+        ],
+        audioText: "El organigrama es la representación visual formal de la estructura de la empresa. Revela la jerarquía, departamentalización y el tramo de control de la organización. Sin embargo, no captura la comunicación informal ni las relaciones dinámicas invisibles entre los empleados.",
+        game: {
+            type: "match",
+            instruction: "Relaciona cada concepto con su definición en el organigrama:",
+            pairs: [
+                { left: "Tramo de control", right: "Número de empleados que reporta a un jefe" },
+                { left: "Departamentalización", right: "Criterio de agrupación (función, cliente, etc.)" },
+                { left: "Jerarquía", right: "Nivel vertical de autoridad en la cadena de mando" }
+            ]
+        }
+    },
+    "1.3": {
+        id: "1.3",
+        title: "Coordinación de Mintzberg",
+        module: 1,
+        pdfSource: "06-Sesion 08-TPO.pdf",
+        keywords: ["mecanismos", "coordinación", "mintzberg", "ajuste mutuo", "supervisión directa", "normalización"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-arrows-spin" style="color:var(--purple);"></i> Los Mecanismos de Henry Mintzberg</h3>
+                <p>Mintzberg (1979) afirma que coordinar es el problema central del diseño organizativo. Desarrolló 5 mecanismos fundamentales:</p>
+                <ol style="font-size:0.9rem; line-height:1.6;">
+                    <li><b>Ajuste Mutuo:</b> Comunicación informal directa (ej. startup de programadores).</li>
+                    <li><b>Supervisión Directa:</b> Un jefe da órdenes directas y controla (ej. capataz de obra).</li>
+                    <li><b>Normalización de Procesos:</b> Procedimientos escritos estándar (ej. recetas en McDonald's).</li>
+                    <li><b>Normalización de Resultados:</b> Metas claras sobre qué entregar, sin importar el cómo (ej. gerentes con metas de venta).</li>
+                    <li><b>Normalización de Habilidades:</b> Saberes previos certificados (ej. médicos en una cirugía quirúrgica).</li>
+                </ol>
+            </div>
+            `
+        ],
+        audioText: "Según Henry Mintzberg, la coordinación es fundamental para evitar silos organizacionales. Los cinco mecanismos son ajuste mutuo por comunicación informal, supervisión directa por mandos, y las normalizaciones de procesos, resultados y habilidades profesionales previas.",
+        game: {
+            type: "sort",
+            instruction: "Clasifica cada caso en su mecanismo de coordinación correspondiente:",
+            columns: ["Normalización de Procesos", "Ajuste Mutuo", "Normalización de Habilidades"],
+            items: [
+                { name: "Médicos cirujanos en sala de operaciones", category: "Normalización de Habilidades" },
+                { name: "Paso a paso para preparar hamburguesa en Burger King", category: "Normalización de Procesos" },
+                { name: "3 programadores independientes en una startup", category: "Ajuste Mutuo" },
+                { name: "Manual de atención al cliente de la SUNAT", category: "Normalización de Procesos" }
+            ]
+        }
+    },
+    "1.4": {
+        id: "1.4",
+        title: "Las 4 Estructuras Clásicas",
+        module: 1,
+        pdfSource: "06-Sesion 08-TPO.pdf",
+        keywords: ["funcional", "divisional", "matricial", "red", "estructuras"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-network-wired" style="color:var(--accent-primary);"></i> Formas de Departamentalización</h3>
+                <p>Daft clasifica las estructuras según cómo agrupan a sus miembros:</p>
+                <div class="digest-table-wrapper" style="font-size: 0.8rem; margin:1rem 0;">
+                    <table class="digest-table" style="width:100%;">
+                        <thead>
+                            <tr><th>Estructura</th><th>Condición Ideal</th><th>Ejemplo</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><td><b>Funcional</b></td><td>1 solo producto, estable</td><td>Gloria S.A.</td></tr>
+                            <tr><td><b>Divisional</b></td><td>Alta variedad de productos o clientes</td><td>Alicorp / BCP</td></tr>
+                            <tr><td><b>Matricial</b></td><td>Proyectos complejos, doble reporte</td><td>Backus / IBM</td></tr>
+                            <tr><td><b>En Red</b></td><td>Servicios digitales, outsourcing</td><td>Rappi Perú</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            `
+        ],
+        audioText: "Las cuatro estructuras tradicionales son la funcional, que agrupa por especialidades como finanzas o ventas; la divisional, que agrupa por productos o clientes; la matricial, que maneja reporte dual; y la estructura en red, para firmas altamente distribuidas como Rappi.",
+        game: {
+            type: "match",
+            instruction: "Relaciona cada tipo de estructura con su ejemplo corporativo representativo:",
+            pairs: [
+                { left: "Estructura Funcional", right: "Gloria S.A. (Finanzas, Ventas centralizados)" },
+                { left: "Estructura Divisional por Cliente", right: "BCP (Banca Personal, Banca PYME, Corporativo)" },
+                { left: "Estructura en Red Digital", right: "Rappi (Coordinación de activos externos)" }
+            ]
+        }
+    },
+    "2.1": {
+        id: "2.1",
+        title: "Anatomía de la Estructura",
+        module: 2,
+        pdfSource: "07-SesiÃ³n 09-TPO.pdf",
+        keywords: ["dimensiones", "diferenciación", "formalización", "centralización", "vertical", "horizontal"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-sliders" style="color:var(--purple);"></i> Dimensiones del Diseño Organizacional</h3>
+                <p>Las dimensiones describen la anatomía interna de cualquier estructura. Son 3 las variables clave:</p>
+                <ul>
+                    <li><b>Diferenciación Vertical:</b> Cantidad de niveles jerárquicos de autoridad (organizaciones altas vs. planas).</li>
+                    <li><b>Diferenciación Horizontal:</b> Nivel de especialización y división de puestos en áreas diferentes.</li>
+                    <li><b>Dispersión Física:</b> Nivel de descentralización geográfica de fábricas, oficinas y activos.</li>
+                </ul>
+            </div>
+            `,
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-lock" style="color:var(--accent-primary);"></i> Formalización y Centralización</h3>
+                <p>Son los dos mecanismos de control más extendidos en la teoría:</p>
+                <ul>
+                    <li><b>Formalización:</b> El grado en que las tareas están documentadas por escrito (manuales, reglamentos, códigos).</li>
+                    <li><b>Centralización:</b> Grado en que la toma de decisiones se concentra exclusivamente en la cúpula del ápice estratégico.</li>
+                </ul>
+            </div>
+            `
+        ],
+        audioText: "Las dimensiones definen el diseño de la estructura. La diferenciación vertical mide los niveles jerárquicos. La diferenciación horizontal mide la división del trabajo. La formalización es la cantidad de manuales escritos, y la centralización indica si las decisiones las toma el ápice o se delegan.",
+        game: {
+            type: "fill",
+            instruction: "Completa la relación de las diferenciaciones en la organización:",
+            sentence: "La diferenciación _BLANK_ mide los niveles jerárquicos de autoridad, mientras la diferenciación _BLANK_ mide la especialización.",
+            options: ["horizontal", "vertical"],
+            correct: ["vertical", "horizontal"]
+        }
+    },
+    "2.2": {
+        id: "2.2",
+        title: "Orgánica vs. Mecanicista",
+        module: 2,
+        pdfSource: "07-SesiÃ³n 09-TPO.pdf",
+        keywords: ["mecanicista", "orgánica", "burns", "stalker", "vuca", "turbulento", "estable"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-scale-balanced" style="color:var(--accent-primary);"></i> El Modelo de Burns & Stalker (1961)</h3>
+                <p>Burns y Stalker demostraron que la estructura de una empresa debe responder a la estabilidad de su entorno:</p>
+                <div class="slide-grid-2" style="font-size:0.8rem;">
+                    <div class="slide-visual-box" style="border-top:4px solid var(--accent-primary); margin:0;">
+                        <h5 style="color:var(--accent-primary); margin-bottom:0.25rem;">Mecanicista</h5>
+                        <p style="margin:0; color:var(--text-secondary);">Para entornos estables. Rígida, alta formalización, muy centralizada, control estricto.</p>
+                    </div>
+                    <div class="slide-visual-box" style="border-top:4px solid var(--success); margin:0;">
+                        <h5 style="color:var(--success); margin-bottom:0.25rem;">Orgánica</h5>
+                        <p style="margin:0; color:var(--text-secondary);">Para entornos turbulentos / VUCA. Flexible, baja formalización, descentralizada, ajuste mutuo.</p>
+                    </div>
+                </div>
+            </div>
+            `
+        ],
+        audioText: "Burns y Stalker identificaron que en entornos estables funciona una estructura mecanicista, con alta centralización y manuales rígidos. Pero en entornos inciertos y turbulentos, se requiere una estructura orgánica, flexible y altamente descentralizada basada en ajuste mutuo.",
+        game: {
+            type: "sort",
+            instruction: "Clasifica los atributos estructurales en Mecanicista u Orgánica:",
+            columns: ["Mecanicista", "Orgánica"],
+            items: [
+                { name: "Alta Formalización y Reglas Escritas", category: "Mecanicista" },
+                { name: "Equipos de Trabajo Autónomos y Colaboración", category: "Orgánica" },
+                { name: "Poder de Decisión Concentrado en el Ápice", category: "Mecanicista" },
+                { name: "Comunicación Horizontal y Ajuste Mutuo", category: "Orgánica" }
+            ]
+        }
+    },
+    "2.3": {
+        id: "2.3",
+        title: "Contingencia y Tamaño",
+        module: 2,
+        pdfSource: "07-SesiÃ³n 09-TPO.pdf",
+        keywords: ["woodward", "tecnología", "masiva", "lotes", "proceso continuo", "tamaño"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-industry" style="color:var(--purple);"></i> Tecnología de Woodward (1965)</h3>
+                <p>Joan Woodward estudió cómo la tecnología industrial impacta el diseño estructural de la organización:</p>
+                <ul>
+                    <li><b>Producción Unitaria / Lotes Pequeños:</b> Hecho a medida. Requiere estructura <b>orgánica</b> adaptable.</li>
+                    <li><b>Producción Masiva / Lotes Grandes:</b> Líneas de montaje estándar. Requiere estructura <b>mecanicista</b> muy formalizada (ej. autos).</li>
+                    <li><b>Proceso Continuo:</b> Altamente automatizada (ej. refinería). Requiere estructura <b>orgánica</b> ágil con supervisión técnica.</li>
+                </ul>
+            </div>
+            `
+        ],
+        audioText: "Joan Woodward descubrió que la tecnología empleada determina la estructura. Las empresas de producción masiva necesitan controles rígidos y mecanicistas, mientras que las firmas de lotes pequeños o de procesos altamente automatizados operan mejor de forma orgánica.",
+        game: {
+            type: "match",
+            instruction: "Relaciona la tecnología industrial con la estructura contingente recomendada:",
+            pairs: [
+                { left: "Producción por Lotes Pequeños", right: "Estructura Orgánica para alta flexibilidad" },
+                { left: "Producción Masiva estándar", right: "Estructura Mecanicista para máxima eficiencia" },
+                { left: "Proceso Continuo automatizado", right: "Estructura Orgánica basada en expertos" }
+            ]
+        }
+    },
+    "3.1": {
+        id: "3.1",
+        title: "Los 5 Vértices de Galbraith",
+        module: 3,
+        pdfSource: "08-SesiÃ³n 10-TPO.pdf",
+        keywords: ["estrella", "galbraith", "vértices", "alineamiento", "diseño", "dimensiones"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-star" style="color:var(--warning);"></i> Modelo Estrella de Jay Galbraith</h3>
+                <p>El diseño de una organización es exitoso únicamente cuando existe un <b>alineamiento armonioso</b> entre 5 vértices de diseño estratégico:</p>
+                <div class="slide-visual-box" style="font-size:0.85rem; padding:0.75rem;">
+                    <ul style="margin:0; padding-left:1.25rem;">
+                        <li><b>Estrategia:</b> Visión, metas comerciales y ventajas competitivas.</li>
+                        <li><b>Estructura:</b> Ubicación del poder de decisión y departamentalización.</li>
+                        <li><b>Procesos:</b> Canales de información y mecanismos de flujo horizontal.</li>
+                        <li><b>Recompensas:</b> Incentivos, OKRs y motivadores económicos/sociales.</li>
+                        <li><b>Personal:</b> Selección, cultura y desarrollo de talento.</li>
+                    </ul>
+                </div>
+            </div>
+            `
+        ],
+        audioText: "El Modelo Estrella de Jay Galbraith enseña que el diseño exitoso requiere el alineamiento armonioso de cinco vértices estratégicos: Estrategia, Estructura, Procesos, Recompensas y Personal. Si uno falla, sabotea los objetivos de toda la empresa.",
+        game: {
+            type: "match",
+            instruction: "Relaciona cada vértice de la Estrella de Galbraith con su definición técnica:",
+            pairs: [
+                { left: "Estrategia", right: "Establece las metas, visión y dirección del negocio" },
+                { left: "Recompensas", right: "Incentivos y métricas de desempeño para el personal" },
+                { left: "Procesos", right: "Flujo de información y sistemas de control lateral" }
+            ]
+        }
+    },
+    "3.2": {
+        id: "3.2",
+        title: "Coherencia y Disonancia",
+        module: 3,
+        pdfSource: "08-SesiÃ³n 10-TPO.pdf",
+        keywords: ["disonancia", "coherencia", "alineamiento", "incoherencia", "sabotea"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-link-slash" style="color:var(--danger);"></i> La Disonancia de Diseño</h3>
+                <p>La disonancia ocurre cuando los componentes de la Estrella se contradicen entre sí. Esto sabotea silenciosamente la estrategia comercial de la empresa.</p>
+                <div class="slide-visual-box" style="border-left: 5px solid var(--danger); background: var(--danger-bg); padding:1rem;">
+                    <h5 style="color:var(--danger); margin:0 0 0.5rem 0;">Ejemplo Crítico de Disonancia:</h5>
+                    <p style="margin:0; font-size:0.9rem;">Exigir que las áreas operen en equipos ágiles multidisciplinarios (Estructura) pero recompensar a los empleados únicamente por su desempeño individual y aislado por silos (Recompensas).</p>
+                </div>
+            </div>
+            `
+        ],
+        audioText: "La disonancia de diseño ocurre cuando los vértices se contradicen. Por ejemplo, si se exige agilidad y trabajo en equipo pero el sistema de incentivos evalúa de forma individual y por silos tradicionales, se genera una incoherencia destructiva.",
+        game: {
+            type: "fill",
+            instruction: "Completa la idea de Galbraith sobre las contradicciones de diseño:",
+            sentence: "Se genera una _BLANK_ cuando la estructura exige agilidad pero las recompensas fomentan el individualismo y silos.",
+            options: ["disonancia", "armonía"],
+            correct: ["disonancia", "armonía"]
+        }
+    },
+    "4.1": {
+        id: "4.1",
+        title: "Los 5 Pilares de Mintzberg",
+        module: 4,
+        pdfSource: "09-Sesion11-TPO.pdf",
+        keywords: ["ápice", "línea media", "núcleo", "tecnoestructura", "staff", "pilares", "partes"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-cubes" style="color:var(--purple);"></i> Los 5 Componentes Clave (1979)</h3>
+                <p>Henry Mintzberg establece que toda organización compleja consta de cinco componentes clave:</p>
+                <ul>
+                    <li><b>Ápice Estratégico:</b> Alta dirección, CEO y Directorio encargados de la visión global.</li>
+                    <li><b>Línea Media:</b> Gerentes de enlace entre el ápice y las operaciones.</li>
+                    <li><b>Núcleo de Operaciones:</b> Empleados que ejecutan el trabajo básico de producción.</li>
+                    <li><b>Tecnoestructura:</b> Analistas que diseñan reglas y estandarizan procesos.</li>
+                    <li><b>Staff de Apoyo:</b> Soporte indirecto a las actividades de la empresa (TI, legal, limpieza).</li>
+                </ul>
+            </div>
+            `
+        ],
+        audioText: "Mintzberg determinó que las organizaciones complejas tienen cinco partes esenciales: el ápice estratégico o alta dirección; la línea media o gerencias medias; el núcleo operativo; la tecnoestructura que define procesos; y el staff que brinda soporte indirecto.",
+        game: {
+            type: "sort",
+            instruction: "Clasifica cada puesto en la parte de la organización de Mintzberg correcta:",
+            columns: ["Ápice Estratégico", "Tecnoestructura", "Staff de Apoyo"],
+            items: [
+                { name: "Gerencia General y CEO corporativo", category: "Ápice Estratégico" },
+                { name: "Analista de Tiempos y Procesos / Estandarizadores", category: "Tecnoestructura" },
+                { name: "Asesor Legal / Abogados de la empresa", category: "Staff de Apoyo" },
+                { name: "Área de Limpieza y Seguridad de planta", category: "Staff de Apoyo" }
+            ]
+        }
+    },
+    "4.2": {
+        id: "4.2",
+        title: "Configuración Simple y Mecánica",
+        module: 4,
+        pdfSource: "09-Sesion11-TPO.pdf",
+        keywords: ["simple", "maquinal", "mecánica", "burocracia", "ápice", "tecnoestructura"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-cube" style="color:var(--accent-primary);"></i> Las Dos Primeras Configuraciones</h3>
+                <p>Mintzberg agrupó las organizaciones según qué parte predomina y qué mecanismo coordina:</p>
+                <ul>
+                    <li><b>Estructura Simple:</b> Predomina el <b>Ápice Estratégico</b>. Coordinación por <b>Supervisión Directa</b>. Flexible, centralizada en el dueño (ej. pequeña tienda o startup recién nacida).</li>
+                    <li><b>Burocracia Maquinal o Mecánica:</b> Predomina la <b>Tecnoestructura</b>. Coordinación por <b>Normalización de Procesos</b>. Rígida, eficiente, altamente regulada (ej. SUNAT, líneas aéreas).</li>
+                </ul>
+            </div>
+            `
+        ],
+        audioText: "La estructura simple está centralizada en el dueño, gobernada por supervisión directa y el ápice estratégico. En contraste, la burocracia maquinal es rígida, eficiente y gobernada por manuales de procesos diseñados por la tecnoestructura.",
+        game: {
+            type: "match",
+            instruction: "Relaciona la configuración estructural con su elemento dominante clave:",
+            pairs: [
+                { left: "Estructura Simple", right: "Ápice Estratégico dominando vía Supervisión Directa" },
+                { left: "Burocracia Mecánica", right: "Tecnoestructura estandarizando los Procesos de trabajo" }
+            ]
+        }
+    },
+    "4.3": {
+        id: "4.3",
+        title: "Profesional, Divisional y Adhocracia",
+        module: 4,
+        pdfSource: "09-Sesion11-TPO.pdf",
+        keywords: ["burocracia profesional", "divisional", "adhocracia", "núcleo", "línea media", "staff", "habilidades"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-folder-open" style="color:var(--purple);"></i> Configuraciones Especializadas</h3>
+                <p>Las últimas tres estructuras son más complejas y descentralizadas:</p>
+                <ul>
+                    <li><b>Burocracia Profesional:</b> Predomina el <b>Núcleo de Operaciones</b>. Coordinación por <b>Normalización de Habilidades</b>. Profesionales calificados y autónomos (ej. hospitales, universidades).</li>
+                    <li><b>Forma Divisional:</b> Predomina la <b>Línea Media</b>. Coordinación por <b>Normalización de Resultados</b>. Unidades independientes con reporte de metas a la matriz (ej. Alicorp, BCP).</li>
+                    <li><b>Adhocracia:</b> Predomina el <b>Staff de Apoyo y Núcleo</b>. Coordinación por <b>Ajuste Mutuo</b>. Innovadora y flexible (ej. consultorías creativas, NASA).</li>
+                </ul>
+            </div>
+            `
+        ],
+        audioText: "La burocracia profesional empodera al núcleo de operarios autónomos como médicos o docentes. La forma divisional descentraliza el poder en la línea media fijando metas de resultados, y la adhocracia fomenta proyectos innovadores gobernados por ajuste mutuo.",
+        game: {
+            type: "match",
+            instruction: "Asocia cada configuración compleja con su mecanismo de coordinación central:",
+            pairs: [
+                { left: "Burocracia Profesional", right: "Normalización de Habilidades (Conocimientos previos)" },
+                { left: "Forma Divisional", right: "Normalización de Resultados (Métricas de negocio)" },
+                { left: "Adhocracia o Innovadora", right: "Ajuste Mutuo (Colaboración informal en proyectos)" }
+            ]
+        }
+    },
+    "5.1": {
+        id: "5.1",
+        title: "Sociedades y Organizaciones Líquidas",
+        module: 5,
+        pdfSource: "SesiÃ³n 12-.pdf",
+        keywords: ["bauman", "líquido", "líquida", "modernidad", "sólida", "flexibilidad"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-water" style="color:var(--accent-primary);"></i> Modernidad Líquida (Zygmunt Bauman)</h3>
+                <p>Zygmunt Bauman define nuestra era como una <b>"modernidad líquida"</b>: los mercados, tecnologías y preferencias son volátiles, cambiantes e inestables, disolviendo las certezas sólidas de antaño.</p>
+                <div class="slide-visual-box" style="border-left: 5px solid var(--accent-primary); background: var(--accent-light);">
+                    <p style="margin:0; font-size:0.9rem; color:var(--text-secondary);">Las organizaciones "sólidas" (burocracias rígidas tradicionales) tienden a fracturarse ante el oleaje del mercado. Las organizaciones "líquidas" deben ser flexibles, mutables y adaptables.</p>
+                </div>
+            </div>
+            `
+        ],
+        audioText: "Zygmunt Bauman acuñó el concepto de Modernidad Líquida para referirse a la inestabilidad de los mercados. Ante este dinamismo, las burocracias sólidas y rígidas tradicionales se rompen, y se requiere que las empresas sean adaptables y líquidas.",
+        game: {
+            type: "fill",
+            instruction: "Rellena el espacio en blanco de la teoría sociológica de Bauman:",
+            sentence: "Zygmunt Bauman sostiene que la modernidad actual es _BLANK_ e inestable, lo que exige total flexibilidad organizacional.",
+            options: ["líquida", "sólida"],
+            correct: ["líquida", "sólida"]
+        }
+    },
+    "5.2": {
+        id: "5.2",
+        title: "Modelo Spotify",
+        module: 5,
+        pdfSource: "SesiÃ³n 12-.pdf",
+        keywords: ["spotify", "squads", "tribus", "chapters", "guilds", "ágil"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-bolt" style="color:var(--success);"></i> El Modelo Spotify en Detalle</h3>
+                <p>Spotify reemplazó los silos tradicionales de reporte con una red de equipos autónomos altamente adaptables:</p>
+                <ul>
+                    <li><b>Squads:</b> Células pequeñas multidisciplinarias (6-10 personas) responsables totales de un producto digital.</li>
+                    <li><b>Tribus:</b> Agrupación física y conceptual de squads alineados bajo un mismo flujo de negocio.</li>
+                    <li><b>Chapters:</b> Familias de misma especialidad (ej. desarrolladores front-end de la tribu) liderados por un chapter lead.</li>
+                    <li><b>Guilds:</b> Comunidades voluntarias de interés mutuo en toda la compañía.</li>
+                </ul>
+            </div>
+            `
+        ],
+        audioText: "El Modelo Spotify es la respuesta ágil de una empresa líquida. Se organiza en squads de responsabilidad completa de producto, agrupaciones llamadas tribus, chapters de la misma disciplina y guilds voluntarios para intercambiar saberes.",
+        game: {
+            type: "sort",
+            instruction: "Clasifica los componentes de agilidad del modelo Spotify según su alcance:",
+            columns: ["Unidad Autónoma", "Alineamiento Técnico", "Comunidad Cruzada"],
+            items: [
+                { name: "Squad multidisciplinar de 6 a 10 integrantes", category: "Unidad Autónoma" },
+                { name: "Chapter (Desarrolladores Android de la Tribu)", category: "Alineamiento Técnico" },
+                { name: "Guild de Diseñadores UX de toda la compañía", category: "Comunidad Cruzada" }
+            ]
+        }
+    },
+    "5.3": {
+        id: "5.3",
+        title: "Economía de Plataformas",
+        module: 5,
+        pdfSource: "SesiÃ³n 12-.pdf",
+        keywords: ["plataformas", "gig", "rappi", "uber", "algorítmica", "reputación", "red"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-mobile-screen" style="color:var(--accent-primary);"></i> Plataformas de la Gig Economy</h3>
+                <p>Empresas como <b>Uber, Rappi y Airbnb</b> operan como <b>organizaciones en red puramente digitales</b>. No poseen activos físicos (camiones, hoteles) ni planillas tradicionales gigantes.</p>
+                <div class="slide-visual-box">
+                    <h5 style="margin-bottom:0.5rem; color:var(--purple);"><i class="fa-solid fa-gears"></i> Dos pilares de control:</h5>
+                    <ul style="margin: 0; padding-left: 1.25rem; font-size: 0.85rem;">
+                        <li><b>Estandarización Algorítmica:</b> Un algoritmo asigna y califica tareas en tiempo real.</li>
+                        <li><b>Control por Reputación Digital:</b> Los clientes y las estrellas califican al prestador, manteniendo el control de calidad sin supervisores tradicionales.</li>
+                    </ul>
+                </div>
+            </div>
+            `
+        ],
+        audioText: "Las plataformas de la Gig Economy como Uber y Rappi son redes digitales sin activos físicos tradicionales. Coordinan a miles de agentes independientes mediante la estandarización algorítmica y controlan la calidad a través de la reputación digital.",
+        game: {
+            type: "match",
+            instruction: "Relaciona las características de las plataformas con sus mecanismos técnicos:",
+            pairs: [
+                { left: "Organización en Red Digital", right: "Modelo sin activos físicos (ej. Uber, Rappi, Airbnb)" },
+                { left: "Estandarización Algorítmica", right: "Algoritmos que asignan tareas, rutas e incentivos" },
+                { left: "Control por Reputación", right: "Calificaciones por estrellas dadas por los usuarios" }
+            ]
+        }
+    },
+    "6.1": {
+        id: "6.1",
+        title: "Consecuencias del Diseño",
+        module: 6,
+        pdfSource: "11-SesiÃ³n 14-TPO.pdf",
+        keywords: ["consecuencias", "formalización", "estrés", "burnout", "alienación", "tramo", "patologías"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-heart-pulse" style="color:var(--danger);"></i> Impacto en las Personas</h3>
+                <p>El diseño de una estructura influye directamente en la salud y el comportamiento laboral. La mala estructuración genera patologías organizacionales:</p>
+                <ul>
+                    <li><b>Exceso de Formalización:</b> Asfixia la iniciativa del trabajador, causando <b>alienación laboral</b> y apatía ante el cliente.</li>
+                    <li><b>Centralización Extrema:</b> Produce una desesperante lentitud en la atención y desmotiva a los mandos inferiores.</li>
+                    <li><b>Tramo de Control Estrecho:</b> Aumenta drásticamente los costos e incentiva la <b>microgestión asfixiante</b> de los jefes sobre sus subordinados.</li>
+                </ul>
+            </div>
+            `
+        ],
+        audioText: "El mal diseño estructural tiene graves consecuencias psicosociales. El exceso de normas y tramos de control estrechos ahogan la autonomía e iniciativa del empleado, provocando desmotivación profunda, estrés continuo y burnout.",
+        game: {
+            type: "fill",
+            instruction: "Completa la patología del diseño organizacional en el trabajador:",
+            sentence: "La microgestión asfixiante y el exceso de formalización destruyen la autonomía laboral, provocando estrés y _BLANK_.",
+            options: ["burnout", "entusiasmo"],
+            correct: ["burnout", "entusiasmo"]
+        }
+    },
+    "6.2": {
+        id: "6.2",
+        title: "Casos Reales Peruanos",
+        module: 6,
+        pdfSource: "11-SesiÃ³n 14-TPO.pdf",
+        keywords: ["gloria", "interbank", "danper", "casos", "peruano", "peruanos"],
+        slides: [
+            `
+            <div class="express-digest-section animate-fade-in">
+                <h3><i class="fa-solid fa-briefcase" style="color:var(--accent-primary);"></i> Análisis Teórico de Casos Locales</h3>
+                <p>Apliquemos los modelos estudiados a grandes corporaciones del mercado nacional:</p>
+                <ul>
+                    <li><b>Agroexportadora Danper:</b> Transicionó de una <i>Estructura Simple</i> (el fundador centralizando todo) a una <i>Estructura Funcional</i> formalizada para estandarizar procesos y lograr exportación a gran escala.</li>
+                    <li><b>Grupo Gloria:</b> Emplea una <i>Estructura Divisional por Producto</i>. Descentraliza las operaciones y el P&L a gerencias regionales de lácteos evitando interferencias.</li>
+                    <li><b>Interbank:</b> Estructura <i>híbrida y ambidiestra</i>. Operación tradicional centralizada y squads ágiles para innovación digital.</li>
+                </ul>
+            </div>
+            `
+        ],
+        audioText: "En el Perú, vemos la teoría aplicada. Danper pasó de una estructura simple y centralizada a una funcional formalizada. El Grupo Gloria opera con una estructura divisional descentralizando responsabilidades, e Interbank convive de forma ambidiestra.",
+        game: {
+            type: "sort",
+            instruction: "Clasifica cada empresa peruana según su diseño de estructura característico:",
+            columns: ["Divisional por Producto", "Estructura Ambidiestra", "Transición a Funcional"],
+            items: [
+                { name: "Grupo Gloria (Unidades de negocio autónomas)", category: "Divisional por Producto" },
+                { name: "Interbank (Silos tradicionales coexistiendo con squads)", category: "Estructura Ambidiestra" },
+                { name: "Danper (Formalizando y agrupando por especialidad comercial)", category: "Transición a Funcional" }
+            ]
+        }
+    }
 };
 
-function openExpressStudy(nodeId) {
-    // Check if locked
-    const node = [...DOM.pathNodes].find(n => parseInt(n.getAttribute('data-node')) === nodeId);
-    if (node && node.classList.contains('locked')) {
-        if (confirm("Este tema está bloqueado conceptualmente según tu progreso. ¿Deseas aplicar el ACCESO DE EMERGENCIA para habilitar todos los temas rápidamente para tu examen de mañana?")) {
+// --- NATIVE SOUND SYNTHESIZER (Duolingo Style Web Audio) ---
+const SoundEffects = {
+    playCorrect() {
+        try {
+            const ctx = new (window.AudioContext || window.webkitAudioContext)();
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+
+            osc.type = 'sine';
+            const now = ctx.currentTime;
+            osc.frequency.setValueAtTime(523.25, now); // C5
+            gain.gain.setValueAtTime(0, now);
+            gain.gain.linearRampToValueAtTime(0.15, now + 0.05);
+            gain.gain.linearRampToValueAtTime(0, now + 0.25);
+            osc.start(now);
+            osc.stop(now + 0.3);
+
+            const osc2 = ctx.createOscillator();
+            const gain2 = ctx.createGain();
+            osc2.connect(gain2);
+            gain2.connect(ctx.destination);
+            osc2.type = 'sine';
+            osc2.frequency.setValueAtTime(659.25, now + 0.08); // E5
+            gain2.gain.setValueAtTime(0, now + 0.08);
+            gain2.gain.linearRampToValueAtTime(0.15, now + 0.13);
+            gain2.gain.linearRampToValueAtTime(0, now + 0.35);
+            osc2.start(now + 0.08);
+            osc2.stop(now + 0.4);
+        } catch (e) {
+            console.error("Audio Context blocked or unsupported", e);
+        }
+    },
+
+    playIncorrect() {
+        try {
+            const ctx = new (window.AudioContext || window.webkitAudioContext)();
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+
+            osc.type = 'triangle';
+            const now = ctx.currentTime;
+            osc.frequency.setValueAtTime(180, now);
+            osc.frequency.linearRampToValueAtTime(110, now + 0.25);
+            gain.gain.setValueAtTime(0, now);
+            gain.gain.linearRampToValueAtTime(0.2, now + 0.05);
+            gain.gain.linearRampToValueAtTime(0, now + 0.3);
+            osc.start(now);
+            osc.stop(now + 0.3);
+        } catch (e) {
+            console.error("Audio Context blocked or unsupported", e);
+        }
+    },
+
+    playFanfare() {
+        try {
+            const ctx = new (window.AudioContext || window.webkitAudioContext)();
+            const now = ctx.currentTime;
+            const notes = [392.00, 523.25, 659.25, 783.99]; // G4 -> C5 -> E5 -> G5
+            notes.forEach((freq, idx) => {
+                const osc = ctx.createOscillator();
+                const gain = ctx.createGain();
+                osc.connect(gain);
+                gain.connect(ctx.destination);
+                osc.type = 'triangle';
+                osc.frequency.setValueAtTime(freq, now + idx * 0.1);
+                gain.gain.setValueAtTime(0, now + idx * 0.1);
+                gain.gain.linearRampToValueAtTime(0.15, now + idx * 0.1 + 0.05);
+                gain.gain.linearRampToValueAtTime(0, now + idx * 0.1 + 0.4);
+                osc.start(now + idx * 0.1);
+                osc.stop(now + idx * 0.1 + 0.5);
+            });
+        } catch (e) {
+            console.error("Audio Context failed", e);
+        }
+    }
+};
+
+// --- SUB-NODE STUDY ENGINE ---
+function handleSubnodeClick(subnodeId, status) {
+    if (status === 'locked') {
+        if (confirm("Este sub-nodo está bloqueado conceptualmente. ¿Deseas aplicar el ACCESO DE EMERGENCIA para habilitar todos los temas rápidamente para tu examen de mañana?")) {
             localStorage.setItem('tpo_emergency_unlocked', 'true');
             updatePathProgress();
-        } else {
-            return;
+            // Try again after unlocking
+            setTimeout(() => handleSubnodeClick(subnodeId, 'active'), 100);
         }
-    }
-    
-    AppState.activeNodeId = nodeId;
-    DOM.expressNodeTag.textContent = `Tema ${nodeId}`;
-    DOM.expressNodeTitle.textContent = NodeTitles[nodeId] ? NodeTitles[nodeId].replace(/^\d+\.\s*/, '') : '';
-    DOM.expressNodeDigest.innerHTML = NodeDigests[nodeId] || "<p>Resumen express en desarrollo para esta sesión.</p>";
-    DOM.expressModal.classList.remove('hidden');
-}
-
-function startNodePractice(nodeId, studyMode) {
-    DOM.expressModal.classList.add('hidden');
-    
-    // Gather all questions for this node
-    const examIds = NodeExamsMapping[nodeId] || [];
-    let questions = [];
-    
-    examIds.forEach(id => {
-        const exam = AppState.exams.find(e => e.id === id);
-        if (exam && exam.questions) {
-            questions = questions.concat(exam.questions);
-        }
-    });
-    
-    if (questions.length === 0) {
-        alert("Asegúrate de que los archivos de examen estén cargados en el servidor local.");
         return;
     }
+
+    initiateSubnodeStudy(subnodeId);
+}
+
+function initiateSubnodeStudy(subnodeId) {
+    // Prevent Speech Synthesis overlap
+    if (window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+    }
+
+    AppState.activeSubnodeId = subnodeId;
+    const subnode = TPO_SUBNODES[subnodeId];
+    if (!subnode) return;
+
+    // Reset TTS UI states
+    DOM.btnPlayTts.classList.remove('hidden');
+    DOM.btnStopTts.classList.add('hidden');
+
+    // Reset Feedback banner states
+    DOM.duoFeedbackBanner.classList.add('hidden');
+
+    // Build study flow stages (Slides -> Game -> Quiz)
+    AppState.subnodeStudyStages = [];
+
+    // Add slides
+    subnode.slides.forEach(slideHtml => {
+        AppState.subnodeStudyStages.push({
+            type: 'slide',
+            html: slideHtml,
+            audioText: subnode.audioText
+        });
+    });
+
+    // Add minigame
+    if (subnode.game) {
+        AppState.subnodeStudyStages.push({
+            type: 'game',
+            game: subnode.game
+        });
+    }
+
+    // Add final quiz stage
+    AppState.subnodeStudyStages.push({
+        type: 'quiz'
+    });
+
+    AppState.currentSubnodeStageIndex = 0;
+
+    // Set static UI text
+    DOM.expressNodeTag.textContent = `Sub-nodo ${subnodeId}`;
+    DOM.expressNodeTitle.textContent = subnode.title;
+
+    // Show modal overlay
+    DOM.expressModal.classList.remove('hidden');
+    renderSubnodeStudyStep();
+}
+
+function renderSubnodeStudyStep() {
+    const stages = AppState.subnodeStudyStages;
+    const currentIndex = AppState.currentSubnodeStageIndex;
+    const stage = stages[currentIndex];
+
+    // Silence any speech synthesis when changing steps
+    if (window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+    }
+    DOM.btnPlayTts.classList.remove('hidden');
+    DOM.btnStopTts.classList.add('hidden');
+
+    // Reset game and feedback drawer elements
+    DOM.gameFeedback.classList.add('hidden');
+
+    // Update Duolingo-style horizontal step indicator
+    const progressPct = (currentIndex / stages.length) * 100;
+    DOM.modalProgressFill.style.width = `${progressPct}%`;
+    DOM.modalStepText.textContent = `Paso ${currentIndex + 1} de ${stages.length}`;
+
+    // Hide all stage sub-panels
+    DOM.modalSlideContainer.classList.add('hidden');
+    DOM.modalGameContainer.classList.add('hidden');
+    DOM.modalQuizContainer.classList.add('hidden');
+    DOM.modalResultsContainer.classList.add('hidden');
+    DOM.duoFeedbackBanner.classList.add('hidden');
+
+    // Show step-by-step footer navigation by default (Quiz and results manage their own navigation)
+    DOM.modalFooterNav.style.display = 'flex';
+    DOM.btnModalPrevStep.disabled = (currentIndex === 0);
+    DOM.btnModalNextStep.disabled = false;
+    DOM.btnModalNextStep.innerHTML = `Siguiente <i class="fa-solid fa-arrow-right"></i>`;
+
+    // Render depending on stage type
+    if (stage.type === 'slide') {
+        DOM.modalSlideContainer.classList.remove('hidden');
+        DOM.expressNodeDigest.innerHTML = stage.html;
+    } else if (stage.type === 'game') {
+        DOM.modalGameContainer.classList.remove('hidden');
+        renderPlaygroundGame(stage.game);
+        
+        // Disable "Next" until game is correctly resolved
+        DOM.btnModalNextStep.disabled = true;
+    } else if (stage.type === 'quiz') {
+        DOM.modalFooterNav.style.display = 'none';
+        DOM.modalQuizContainer.classList.remove('hidden');
+        startSubnodeQuiz();
+    }
+}
+
+// --- TEXT-TO-SPEECH (TTS) VOICEOVER NARRATION ---
+function playSubnodeTts() {
+    const stages = AppState.subnodeStudyStages;
+    const currentIndex = AppState.currentSubnodeStageIndex;
+    const stage = stages[currentIndex];
     
-    // Shuffle and pick 15 questions
-    const shuffled = [...questions].sort(() => Math.random() - 0.5);
-    const selectedQuestions = shuffled.slice(0, 15);
-    
-    // Shuffle options for selected questions
-    const processedQuestions = selectedQuestions.map(q => {
-        const optionsWithIndex = q.options.map((opt, i) => ({text: opt, originalIndex: i}));
-        const shuffledOptions = optionsWithIndex.sort(() => Math.random() - 0.5);
-        const newCorrectIndex = shuffledOptions.findIndex(opt => opt.originalIndex === q.correct);
+    if (!stage || stage.type !== 'slide' || !stage.audioText) return;
+
+    if (!window.speechSynthesis) {
+        alert("La síntesis de voz no está soportada en tu navegador actual.");
+        return;
+    }
+
+    // Terminate existing streams
+    window.speechSynthesis.cancel();
+
+    const utterance = new SpeechSynthesisUtterance(stage.audioText);
+    utterance.lang = 'es-ES';
+    utterance.rate = 0.95; // Crisp, study-friendly rhythm
+
+    utterance.onend = () => {
+        DOM.btnPlayTts.classList.remove('hidden');
+        DOM.btnStopTts.classList.add('hidden');
+    };
+
+    utterance.onerror = () => {
+        DOM.btnPlayTts.classList.remove('hidden');
+        DOM.btnStopTts.classList.add('hidden');
+    };
+
+    DOM.btnPlayTts.classList.add('hidden');
+    DOM.btnStopTts.classList.remove('hidden');
+
+    window.speechSynthesis.speak(utterance);
+}
+
+function stopSubnodeTts() {
+    if (window.speechSynthesis) {
+        window.speechSynthesis.cancel();
+    }
+    DOM.btnPlayTts.classList.remove('hidden');
+    DOM.btnStopTts.classList.add('hidden');
+}
+
+// --- INTERACTIVE MINIGAMES PLAYGROUND ---
+function renderPlaygroundGame(game) {
+    DOM.gameFeedback.classList.add('hidden');
+
+    if (game.type === 'fill') {
+        DOM.gameInstructionText.textContent = game.instruction || "Completa los espacios vacíos con el término correcto:";
+        
+        const sentenceDiv = document.createElement('div');
+        sentenceDiv.className = 'game-fill-sentence';
+        sentenceDiv.style.cssText = `
+            font-size: 1.15rem;
+            line-height: 2.2;
+            text-align: center;
+            font-weight: 600;
+            color: var(--text-primary);
+        `;
+
+        const parts = game.sentence.split('_BLANK_');
+        const shuffledOpts = [...game.options].sort(() => Math.random() - 0.5);
+
+        parts.forEach((part, idx) => {
+            sentenceDiv.appendChild(document.createTextNode(part));
+            if (idx < parts.length - 1) {
+                const select = document.createElement('select');
+                select.className = 'game-fill-blank';
+                select.id = `fill-blank-${idx}`;
+                select.style.cssText = `
+                    background: var(--bg-secondary);
+                    color: var(--accent-primary);
+                    border: none;
+                    border-bottom: 3px solid var(--accent-primary);
+                    font-weight: 800;
+                    padding: 0.2rem 0.5rem;
+                    margin: 0 0.5rem;
+                    border-radius: var(--radius-sm);
+                    font-size: 1rem;
+                    cursor: pointer;
+                `;
+
+                const defaultOpt = document.createElement('option');
+                defaultOpt.value = "";
+                defaultOpt.textContent = "...";
+                select.appendChild(defaultOpt);
+
+                shuffledOpts.forEach(opt => {
+                    const opEl = document.createElement('option');
+                    opEl.value = opt;
+                    opEl.textContent = opt;
+                    select.appendChild(opEl);
+                });
+
+                sentenceDiv.appendChild(select);
+            }
+        });
+
+        DOM.gamePlayground.innerHTML = '';
+        DOM.gamePlayground.appendChild(sentenceDiv);
+
+        // Verification button
+        const verifyBtn = document.createElement('button');
+        verifyBtn.className = 'btn btn-primary';
+        verifyBtn.style.marginTop = '1.5rem';
+        verifyBtn.textContent = 'Verificar';
+        verifyBtn.onclick = () => {
+            let allCorrect = true;
+            for (let i = 0; i < parts.length - 1; i++) {
+                const sel = document.getElementById(`fill-blank-${i}`);
+                if (sel.value !== game.correct[i]) {
+                    allCorrect = false;
+                }
+            }
+
+            if (allCorrect) {
+                SoundEffects.playCorrect();
+                DOM.gameFeedback.className = 'game-feedback success';
+                DOM.gameFeedbackText.textContent = "¡Perfecto! Has completado el enunciado de forma correcta.";
+                DOM.gameFeedback.classList.remove('hidden');
+                DOM.btnModalNextStep.disabled = false;
+                verifyBtn.disabled = true;
+                for (let i = 0; i < parts.length - 1; i++) {
+                    document.getElementById(`fill-blank-${i}`).disabled = true;
+                }
+            } else {
+                SoundEffects.playIncorrect();
+                DOM.gameFeedback.className = 'game-feedback error';
+                DOM.gameFeedbackText.textContent = "Enunciado incorrecto. Revisa el orden conceptual e intenta nuevamente.";
+                DOM.gameFeedback.classList.remove('hidden');
+            }
+        };
+
+        DOM.gamePlayground.appendChild(verifyBtn);
+    } 
+    else if (game.type === 'match') {
+        DOM.gameInstructionText.textContent = game.instruction || "Asocia los conceptos de la izquierda con su contraparte derecha:";
+
+        const container = document.createElement('div');
+        container.className = 'game-match-container';
+        container.style.cssText = 'display:flex; width:100%; justify-content:space-between; gap:1rem;';
+
+        const leftCol = document.createElement('div');
+        leftCol.className = 'game-match-col';
+        leftCol.style.cssText = 'display:flex; flex-direction:column; gap:0.75rem; width:48%;';
+
+        const rightCol = document.createElement('div');
+        rightCol.className = 'game-match-col';
+        rightCol.style.cssText = 'display:flex; flex-direction:column; gap:0.75rem; width:48%;';
+
+        const leftItems = game.pairs.map(p => p.left).sort(() => Math.random() - 0.5);
+        const rightItems = game.pairs.map(p => p.right).sort(() => Math.random() - 0.5);
+
+        let selectedLeft = null;
+        let selectedRight = null;
+        let matchesCount = 0;
+
+        leftItems.forEach(leftVal => {
+            const card = document.createElement('div');
+            card.className = 'game-card-item';
+            card.textContent = leftVal;
+            card.setAttribute('data-left', leftVal);
+            card.onclick = () => {
+                if (card.classList.contains('matched')) return;
+                leftCol.querySelectorAll('.game-card-item').forEach(c => c.classList.remove('selected'));
+                card.classList.add('selected');
+                selectedLeft = leftVal;
+                checkMatchSelection();
+            };
+            leftCol.appendChild(card);
+        });
+
+        rightItems.forEach(rightVal => {
+            const card = document.createElement('div');
+            card.className = 'game-card-item';
+            card.textContent = rightVal;
+            card.setAttribute('data-right', rightVal);
+            card.onclick = () => {
+                if (card.classList.contains('matched')) return;
+                rightCol.querySelectorAll('.game-card-item').forEach(c => c.classList.remove('selected'));
+                card.classList.add('selected');
+                selectedRight = rightVal;
+                checkMatchSelection();
+            };
+            rightCol.appendChild(card);
+        });
+
+        container.appendChild(leftCol);
+        container.appendChild(rightCol);
+
+        DOM.gamePlayground.innerHTML = '';
+        DOM.gamePlayground.appendChild(container);
+
+        function checkMatchSelection() {
+            if (selectedLeft && selectedRight) {
+                const pair = game.pairs.find(p => p.left === selectedLeft && p.right === selectedRight);
+                const leftCard = leftCol.querySelector(`[data-left="${CSS.escape(selectedLeft)}"]`);
+                const rightCard = rightCol.querySelector(`[data-right="${CSS.escape(selectedRight)}"]`);
+
+                if (pair) {
+                    SoundEffects.playCorrect();
+                    leftCard.classList.remove('selected');
+                    rightCard.classList.remove('selected');
+                    leftCard.classList.add('matched');
+                    rightCard.classList.add('matched');
+
+                    selectedLeft = null;
+                    selectedRight = null;
+                    matchesCount++;
+
+                    if (matchesCount === game.pairs.length) {
+                        DOM.gameFeedback.className = 'game-feedback success';
+                        DOM.gameFeedbackText.textContent = "¡Perfecto! Has emparejado todos los conceptos correctamente.";
+                        DOM.gameFeedback.classList.remove('hidden');
+                        DOM.btnModalNextStep.disabled = false;
+                    }
+                } else {
+                    SoundEffects.playIncorrect();
+                    leftCard.style.background = 'rgba(239, 68, 68, 0.2)';
+                    rightCard.style.background = 'rgba(239, 68, 68, 0.2)';
+                    leftCard.style.borderColor = 'var(--danger)';
+                    rightCard.style.borderColor = 'var(--danger)';
+
+                    setTimeout(() => {
+                        leftCard.classList.remove('selected');
+                        rightCard.classList.remove('selected');
+                        leftCard.style.background = '';
+                        rightCard.style.background = '';
+                        leftCard.style.borderColor = '';
+                        rightCard.style.borderColor = '';
+                    }, 600);
+
+                    selectedLeft = null;
+                    selectedRight = null;
+                }
+            }
+        }
+    } 
+    else if (game.type === 'sort') {
+        DOM.gameInstructionText.textContent = game.instruction || "Clasifica los elementos en las columnas académicas correspondientes:";
+
+        // Create flex columns
+        const colsContainer = document.createElement('div');
+        colsContainer.className = 'game-sort-columns';
+        colsContainer.style.cssText = 'display:flex; width:100%; gap:0.75rem;';
+
+        const colElements = {};
+        game.columns.forEach(colName => {
+            const colDiv = document.createElement('div');
+            colDiv.className = 'game-sort-col';
+            colDiv.style.cssText = 'flex:1; background:rgba(15,23,42,0.25); border:1px solid var(--border-glass); border-radius:var(--radius-md); padding:0.75rem; min-height:160px; display:flex; flex-direction:column; gap:0.5rem;';
+
+            const header = document.createElement('h5');
+            header.style.cssText = 'text-align:center; font-weight:800; font-family:"Outfit"; font-size:0.85rem; color:var(--accent-primary); margin-bottom:0.5rem;';
+            header.textContent = colName;
+            colDiv.appendChild(header);
+
+            const itemsCont = document.createElement('div');
+            itemsCont.style.cssText = 'display:flex; flex-direction:column; gap:0.4rem; flex:1;';
+            colDiv.appendChild(itemsCont);
+
+            colsContainer.appendChild(colDiv);
+            colElements[colName] = itemsCont;
+        });
+
+        const poolContainer = document.createElement('div');
+        poolContainer.className = 'game-draggable-pool';
+        poolContainer.style.cssText = 'display:flex; gap:0.5rem; flex-wrap:wrap; justify-content:center; width:100%; margin-top:1rem; border-top:1px solid var(--border-glass); padding-top:0.75rem;';
+
+        DOM.gamePlayground.innerHTML = '';
+        DOM.gamePlayground.appendChild(colsContainer);
+        DOM.gamePlayground.appendChild(poolContainer);
+
+        const cardPlacements = {};
+
+        game.items.forEach((item, idx) => {
+            const card = document.createElement('div');
+            card.className = 'game-card-item';
+            card.style.cssText = 'display:flex; flex-direction:column; gap:0.4rem; padding:0.4rem 0.6rem; font-size:0.8rem; background:var(--bg-primary);';
+
+            const itemText = document.createElement('span');
+            itemText.textContent = item.name;
+            card.appendChild(itemText);
+
+            const select = document.createElement('select');
+            select.style.cssText = 'background:var(--bg-secondary); color:var(--text-primary); border:1px solid var(--border-glass); border-radius:4px; font-size:0.75rem; cursor:pointer; padding:0.1rem;';
+            
+            const defaultOpt = document.createElement('option');
+            defaultOpt.value = "";
+            defaultOpt.textContent = "Clasificar...";
+            select.appendChild(defaultOpt);
+
+            game.columns.forEach(colName => {
+                const opt = document.createElement('option');
+                opt.value = colName;
+                opt.textContent = colName;
+                select.appendChild(opt);
+            });
+
+            card.appendChild(select);
+            poolContainer.appendChild(card);
+            cardPlacements[idx] = { card, select, category: item.category };
+
+            select.onchange = () => {
+                const val = select.value;
+                if (val) {
+                    colElements[val].appendChild(card);
+                } else {
+                    poolContainer.appendChild(card);
+                }
+            };
+        });
+
+        // Verification button
+        const verifyBtn = document.createElement('button');
+        verifyBtn.className = 'btn btn-primary';
+        verifyBtn.style.marginTop = '1rem';
+        verifyBtn.textContent = 'Verificar';
+        verifyBtn.onclick = () => {
+            let allCorrect = true;
+            game.items.forEach((item, idx) => {
+                const p = cardPlacements[idx];
+                if (p.select.value !== p.category) {
+                    allCorrect = false;
+                    p.card.style.borderColor = 'var(--danger)';
+                    p.card.style.background = 'rgba(239, 68, 68, 0.15)';
+                } else {
+                    p.card.style.borderColor = 'var(--success)';
+                    p.card.style.background = 'rgba(16, 185, 129, 0.15)';
+                }
+            });
+
+            if (allCorrect) {
+                SoundEffects.playCorrect();
+                DOM.gameFeedback.className = 'game-feedback success';
+                DOM.gameFeedbackText.textContent = "¡Perfecto! Has clasificado todos los elementos correctamente.";
+                DOM.gameFeedback.classList.remove('hidden');
+                DOM.btnModalNextStep.disabled = false;
+                verifyBtn.disabled = true;
+                game.items.forEach((item, idx) => {
+                    cardPlacements[idx].select.disabled = true;
+                    cardPlacements[idx].card.style.background = 'var(--success-bg)';
+                });
+            } else {
+                SoundEffects.playIncorrect();
+                DOM.gameFeedback.className = 'game-feedback error';
+                DOM.gameFeedbackText.textContent = "Clasificación incorrecta. Revisa qué elementos no encajan.";
+                DOM.gameFeedback.classList.remove('hidden');
+            }
+        };
+
+        DOM.gamePlayground.appendChild(verifyBtn);
+    }
+}
+
+// --- DYNAMIC DUOLINGO QUIZ GENERATOR & FILTER ---
+function getSubnodeQuizQuestions(subnode) {
+    let allQuestions = [];
+    AppState.exams.forEach(exam => {
+        if (exam && exam.questions) {
+            allQuestions = allQuestions.concat(exam.questions);
+        }
+    });
+
+    const keywords = subnode.keywords || [];
+    let matches = allQuestions.filter(q => {
+        const qText = (q.text || '').toLowerCase();
+        const qExp = (q.explanation || '').toLowerCase();
+        return keywords.some(k => {
+            const kw = k.toLowerCase();
+            return qText.includes(kw) || qExp.includes(kw) || (q.options || []).some(o => o.toLowerCase().includes(kw));
+        });
+    });
+
+    // Fall back to module parent questions if matching keywords yields less than 5
+    if (matches.length < 5) {
+        const fallbackQuestions = allQuestions.filter(q => q.nodeId === subnode.module);
+        matches = matches.concat(fallbackQuestions);
+    }
+
+    // Ensure uniqueness
+    const unique = [];
+    const seen = new Set();
+    matches.forEach(q => {
+        const key = q.text;
+        if (!seen.has(key)) {
+            seen.add(key);
+            unique.push(q);
+        }
+    });
+
+    // Shuffle and pick 5
+    const shuffled = unique.sort(() => Math.random() - 0.5);
+    const selected = shuffled.slice(0, 5);
+
+    // Shuffle options for selected questions to randomize answer position
+    return selected.map(q => {
+        const optsWithIndex = q.options.map((opt, i) => ({text: opt, originalIndex: i}));
+        const shuffledOpts = optsWithIndex.sort(() => Math.random() - 0.5);
+        const newCorrectIdx = shuffledOpts.findIndex(opt => opt.originalIndex === q.correct);
         
         return {
             ...q,
-            options: shuffledOptions.map(opt => opt.text),
-            correct: newCorrectIndex
+            options: shuffledOpts.map(o => o.text),
+            correct: newCorrectIdx,
+            originalQuestion: q
         };
     });
-    
-    AppState.currentExamData = {
-        id: 800 + nodeId, // Custom temporary ID for node practice
-        title: `${studyMode === 'practice' ? 'Práctica Express' : 'Cuestionario'} - ${NodeTitles[nodeId].replace(/^\d+\.\s*/, '')}`,
-        session: `Nodo ${nodeId}`,
-        questions: processedQuestions
+}
+
+function startSubnodeQuiz() {
+    const subnode = TPO_SUBNODES[AppState.activeSubnodeId];
+    const questions = getSubnodeQuizQuestions(subnode);
+
+    AppState.subnodeQuizData = {
+        questions: questions,
+        currentQuestionIndex: 0,
+        correctCount: 0,
+        userAnswers: []
     };
-    
-    AppState.currentQuestionIndex = 0;
-    AppState.userAnswers = new Array(processedQuestions.length).fill(null);
-    AppState.timeLeft = 20 * 60; // 20 minutes for practice
-    AppState.studyMode = studyMode;
-    
-    // Toggle active toggle buttons in exam view
-    setExamStudyMode(studyMode);
-    
-    // Show exam
-    DOM.currentExamTitle.textContent = AppState.currentExamData.title;
-    switchView('exam-view');
-    renderQuestion();
-    startTimer();
+
+    renderSubnodeQuizQuestion();
+}
+
+function renderSubnodeQuizQuestion() {
+    const quiz = AppState.subnodeQuizData;
+    const idx = quiz.currentQuestionIndex;
+    const q = quiz.questions[idx];
+
+    // Hide feedback banner drawer
+    DOM.duoFeedbackBanner.classList.add('hidden');
+    DOM.duoFeedbackBanner.classList.remove('correct', 'incorrect');
+
+    DOM.quizQCounter.textContent = `Pregunta ${idx + 1} de 5`;
+    DOM.quizQuestionText.textContent = q.text;
+
+    // Render options
+    DOM.quizOptionsGrid.innerHTML = '';
+    q.options.forEach((opt, optIdx) => {
+        const btn = document.createElement('button');
+        btn.className = 'quiz-opt-btn';
+        
+        const badge = document.createElement('span');
+        badge.className = 'quiz-opt-badge';
+        badge.textContent = String.fromCharCode(65 + optIdx); // A, B, C, D
+
+        const text = document.createElement('span');
+        text.textContent = opt;
+
+        btn.appendChild(badge);
+        btn.appendChild(text);
+
+        btn.onclick = () => handleQuizAnswer(optIdx);
+        DOM.quizOptionsGrid.appendChild(btn);
+    });
+}
+
+function handleQuizAnswer(optIdx) {
+    const quiz = AppState.subnodeQuizData;
+    const idx = quiz.currentQuestionIndex;
+    const q = quiz.questions[idx];
+    const isCorrect = (optIdx === q.correct);
+
+    // Disable all options
+    const btns = DOM.quizOptionsGrid.querySelectorAll('.quiz-opt-btn');
+    btns.forEach(btn => btn.disabled = true);
+
+    const selectedBtn = btns[optIdx];
+    const correctBtn = btns[q.correct];
+
+    // Track user answers
+    quiz.userAnswers.push(optIdx);
+
+    // Dynamic Sound & Visual feedback drawer
+    DOM.duoFeedbackBanner.classList.remove('hidden');
+    DOM.duoFeedbackBanner.classList.remove('correct', 'incorrect');
+
+    if (isCorrect) {
+        SoundEffects.playCorrect();
+        quiz.correctCount++;
+        selectedBtn.classList.add('correct');
+        
+        DOM.duoFeedbackBanner.classList.add('correct');
+        DOM.duoBannerVerdict.textContent = '¡Correcto!';
+        DOM.duoBannerIcon.className = 'fa-solid fa-circle-check';
+        DOM.duoBannerExplanation.innerHTML = q.explanation || "¡Gran trabajo! Comprendes el concepto perfectamente.";
+    } else {
+        SoundEffects.playIncorrect();
+        selectedBtn.classList.add('incorrect');
+        correctBtn.classList.add('correct');
+
+        DOM.duoFeedbackBanner.classList.add('incorrect');
+        DOM.duoBannerVerdict.textContent = 'Incorrecto';
+        DOM.duoBannerIcon.className = 'fa-solid fa-circle-xmark';
+        DOM.duoBannerExplanation.innerHTML = `<b>Respuesta Correcta:</b> ${q.options[q.correct]}<br><br>${q.explanation || 'Revisa los materiales de lectura para profundizar en este punto.'}`;
+        
+        // Push error to reinforcement queue
+        recordQuestionResult(q.originalQuestion.id || q.text, false, 5, q.nodeId);
+    }
+
+    // Wire up next button inside feedback banner
+    DOM.btnDuoNextQ.onclick = () => {
+        advanceSubnodeQuiz();
+    };
+}
+
+function advanceSubnodeQuiz() {
+    const quiz = AppState.subnodeQuizData;
+    quiz.currentQuestionIndex++;
+
+    if (quiz.currentQuestionIndex < 5) {
+        renderSubnodeQuizQuestion();
+    } else {
+        renderSubnodeResults();
+    }
+}
+
+function renderSubnodeResults() {
+    DOM.modalSlideContainer.classList.add('hidden');
+    DOM.modalGameContainer.classList.add('hidden');
+    DOM.modalQuizContainer.classList.add('hidden');
+    DOM.duoFeedbackBanner.classList.add('hidden');
+    DOM.modalFooterNav.style.display = 'none';
+
+    DOM.modalResultsContainer.classList.remove('hidden');
+
+    const quiz = AppState.subnodeQuizData;
+    const correct = quiz.correctCount;
+    const grade = correct * 4; // Max score 20 (4 points per question)
+    const isPassed = grade >= 14;
+
+    DOM.completionScore.textContent = `${grade} / 20`;
+
+    const subnodeId = AppState.activeSubnodeId;
+    if (!AppState.subnodeGrades) {
+        AppState.subnodeGrades = {};
+    }
+
+    // Save if higher than prior score
+    const previousGrade = AppState.subnodeGrades[subnodeId] || 0;
+    if (grade > previousGrade) {
+        AppState.subnodeGrades[subnodeId] = grade;
+        localStorage.setItem('tpo_subnode_grades', JSON.stringify(AppState.subnodeGrades));
+    }
+
+    // Live update the serpentine path behind the modal
+    updatePathProgress();
+
+    const icon = document.getElementById('completion-icon');
+    const title = document.getElementById('completion-title');
+    const msg = document.getElementById('completion-msg');
+    const badge = DOM.completionStatusBadge;
+
+    badge.className = 'grade-badge';
+
+    if (isPassed) {
+        icon.innerHTML = '<i class="fa-solid fa-trophy" style="font-size: 3rem; color: #eab308;"></i>';
+        icon.className = 'celebration-icon animate-bounce';
+        title.textContent = '¡Tema Completado!';
+        msg.textContent = `¡Felicidades! Lograste responder ${correct} de 5 preguntas de forma correcta. Estás un paso más cerca de aprobar el examen.`;
+        badge.textContent = '¡APROBADO!';
+        badge.classList.add('passed');
+        SoundEffects.playFanfare();
+    } else {
+        icon.innerHTML = '<i class="fa-solid fa-circle-exclamation" style="font-size: 3rem; color: var(--danger);"></i>';
+        icon.className = 'celebration-icon';
+        title.textContent = 'Repaso Sugerido';
+        msg.textContent = `Respondiste ${correct} de 5 preguntas correctamente. Necesitas al menos 4 correctas (nota >= 14) para habilitar el siguiente tema de estudio.`;
+        badge.textContent = 'BAJO EL MÍNIMO';
+        badge.classList.add('failed');
+        SoundEffects.playIncorrect();
+    }
 }
 
 function setExamStudyMode(mode) {
@@ -987,24 +2209,52 @@ function setupEventListeners() {
         });
     });
 
-    DOM.pathNodes.forEach(node => {
-        node.addEventListener('click', () => {
-            const nodeId = parseInt(node.getAttribute('data-node'));
-            openExpressStudy(nodeId);
+    // Modal Close
+    if (DOM.expressModalClose) {
+        DOM.expressModalClose.addEventListener('click', () => {
+            DOM.expressModal.classList.add('hidden');
+            stopSubnodeTts();
         });
-    });
+    }
 
-    DOM.expressModalClose.addEventListener('click', () => {
-        DOM.expressModal.classList.add('hidden');
-    });
+    // TTS Voice narrates slide summary
+    if (DOM.btnPlayTts) {
+        DOM.btnPlayTts.addEventListener('click', playSubnodeTts);
+    }
+    if (DOM.btnStopTts) {
+        DOM.btnStopTts.addEventListener('click', stopSubnodeTts);
+    }
 
-    DOM.btnModalPractice.addEventListener('click', () => {
-        startNodePractice(AppState.activeNodeId, 'practice');
-    });
+    // Slide step buttons inside modal
+    if (DOM.btnModalPrevStep) {
+        DOM.btnModalPrevStep.addEventListener('click', () => {
+            if (AppState.currentSubnodeStageIndex > 0) {
+                AppState.currentSubnodeStageIndex--;
+                renderSubnodeStudyStep();
+            }
+        });
+    }
+    if (DOM.btnModalNextStep) {
+        DOM.btnModalNextStep.addEventListener('click', () => {
+            if (AppState.currentSubnodeStageIndex < AppState.subnodeStudyStages.length - 1) {
+                AppState.currentSubnodeStageIndex++;
+                renderSubnodeStudyStep();
+            }
+        });
+    }
 
-    DOM.btnModalTest.addEventListener('click', () => {
-        startNodePractice(AppState.activeNodeId, 'exam');
-    });
+    // Modal Results buttons
+    if (DOM.btnModalFinishLesson) {
+        DOM.btnModalFinishLesson.addEventListener('click', () => {
+            DOM.expressModal.classList.add('hidden');
+            stopSubnodeTts();
+        });
+    }
+    if (DOM.btnModalRetryLesson) {
+        DOM.btnModalRetryLesson.addEventListener('click', () => {
+            initiateSubnodeStudy(AppState.activeSubnodeId);
+        });
+    }
 
     DOM.btnTogglePractice.addEventListener('click', () => {
         setExamStudyMode('practice');
