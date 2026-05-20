@@ -179,6 +179,10 @@ button, input, select, textarea {
     background-clip: text;
 }
 
+.hidden {
+    display: none !important;
+}
+
 /* ==========================================================================
    NAVIGATION TAB BAR & HEADER
    ========================================================================== */
