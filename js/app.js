@@ -13,7 +13,36 @@ const AppState = {
     casesTimerInterval: null,
     casesTimeLeft: 120 * 60, // 120 minutes in seconds
     completedExams: new Set(), // IDs of completed exams
-    theme: 'dark'
+    theme: 'dark',
+    
+    // NEW GAMIFICATION STATES
+    activeTab: 'path-view',
+    studyMode: 'practice', // 'practice' (instant drawer feedback) or 'exam' (timed simulation)
+    questionStartTime: null, // Track time per question
+    activeNodeId: 1,
+    failedQuestions: [], // Incorrect question IDs for reinforcement quiz
+    flashcardsQueue: [],
+    currentFlashcardIndex: 0,
+    currentDeckId: 1
+};
+
+// --- DATA MAPPING ---
+const NodeExamsMapping = {
+    1: [1, 3],
+    2: [4, 11, 12],
+    3: [8, 10, 18],
+    4: [2, 5, 19],
+    5: [6, 7, 9, 14, 15],
+    6: [13, 16, 17, 20]
+};
+
+const NodeTitles = {
+    1: "1. Fundamentos de Estructura",
+    2: "2. Dimensiones y Contingencia",
+    3: "3. Estrella de Galbraith",
+    4: "4. Mintzberg Clásico",
+    5: "5. Agilidad y Modernidad Líquida",
+    6: "6. Casos Prácticos e Integración"
 };
 
 // --- DOM ELEMENTS ---
@@ -24,6 +53,11 @@ const DOM = {
     resultsView: document.getElementById('results-view'),
     casesView: document.getElementById('cases-view'),
     loadingOverlay: document.getElementById('loading-overlay'),
+    
+    // Gamified Views
+    pathView: document.getElementById('path-view'),
+    flashcardsView: document.getElementById('flashcards-view'),
+    statsView: document.getElementById('stats-view'),
     
     // Dashboard
     examGrid: document.getElementById('exam-grid'),
@@ -89,7 +123,43 @@ const DOM = {
     btnCancelAi: document.getElementById('btn-cancel-ai'),
     btnSaveAi: document.getElementById('btn-save-ai'),
     aiModelSelect: document.getElementById('ai-model-select'),
-    apiKeyInputs: document.querySelectorAll('.api-key-input')
+    apiKeyInputs: document.querySelectorAll('.api-key-input'),
+    
+    // NEW GAMIFICATION ELEMENTS
+    navTabBtns: document.querySelectorAll('.nav-tab-btn'),
+    pathNodes: document.querySelectorAll('.path-node-container'),
+    expressModal: document.getElementById('express-study-modal'),
+    expressModalClose: document.getElementById('btn-close-express'),
+    expressNodeTag: document.getElementById('express-node-tag'),
+    expressNodeTitle: document.getElementById('express-node-title'),
+    expressNodeDigest: document.getElementById('express-node-digest'),
+    btnModalPractice: document.getElementById('btn-modal-practice'),
+    btnModalTest: document.getElementById('btn-modal-test'),
+    
+    btnTogglePractice: document.getElementById('btn-toggle-practice'),
+    btnToggleTest: document.getElementById('btn-toggle-test'),
+    feedbackHints: document.getElementById('feedback-hints'),
+    practiceFeedbackDrawer: document.getElementById('practice-feedback-drawer'),
+    drawerVerdict: document.getElementById('drawer-verdict'),
+    drawerText: document.getElementById('drawer-text'),
+    drawerReference: document.getElementById('drawer-reference'),
+    
+    flashcardBox: document.getElementById('flashcard-box'),
+    btnPrevCard: document.getElementById('btn-prev-card'),
+    btnNextCard: document.getElementById('btn-next-card'),
+    cardCounterText: document.getElementById('card-counter-text'),
+    cardFrontCategory: document.getElementById('card-front-category'),
+    cardFrontText: document.getElementById('card-front-text'),
+    cardBackText: document.getElementById('card-back-text'),
+    cardBackRef: document.getElementById('card-back-ref'),
+    flashcardDeckSelect: document.querySelector('.flashcard-deck-select'),
+    
+    statsTotalAnswered: document.getElementById('stats-total-answered'),
+    statsAccuracy: document.getElementById('stats-accuracy'),
+    statsAvgTime: document.getElementById('stats-avg-time'),
+    statsNodesCompleted: document.getElementById('stats-nodes-completed'),
+    masteryList: document.getElementById('mastery-list'),
+    btnStartReinforcement: document.getElementById('btn-start-reinforcement')
 };
 
 // --- INITIALIZATION ---
@@ -98,8 +168,10 @@ document.addEventListener('DOMContentLoaded', initApp);
 async function initApp() {
     setupTheme();
     loadProgress();
+    loadHistoryData();
     await fetchAllExams();
     setupEventListeners();
+    updatePathProgress();
     
     // Hide loading
     setTimeout(() => {
@@ -140,9 +212,20 @@ function loadProgress() {
 }
 
 function saveProgress(examId) {
+    if (!examId || examId >= 800) return; // Don't save practice/reinforcement exams in completed list
     AppState.completedExams.add(examId);
     localStorage.setItem('tpo_completed_exams', JSON.stringify(Array.from(AppState.completedExams)));
     DOM.completedCount.textContent = AppState.completedExams.size;
+    updatePathProgress();
+}
+
+function loadHistoryData() {
+    const savedFailed = localStorage.getItem('tpo_failed_questions');
+    if (savedFailed) {
+        AppState.failedQuestions = JSON.parse(savedFailed);
+    } else {
+        AppState.failedQuestions = [];
+    }
 }
 
 // --- DATA FETCHING ---
@@ -160,14 +243,367 @@ async function fetchAllExams() {
         
         const results = await Promise.all(promises);
         AppState.exams = results.filter(e => e !== null);
+        
+        // Seed questions with metadata for easier sorting and stats
+        AppState.exams.forEach(exam => {
+            let nodeId = 1;
+            for (const [nodeKey, examIds] of Object.entries(NodeExamsMapping)) {
+                if (examIds.includes(exam.id)) {
+                    nodeId = parseInt(nodeKey);
+                    break;
+                }
+            }
+            if (exam.questions) {
+                exam.questions.forEach(q => {
+                    q.nodeId = nodeId;
+                    q.examTitle = exam.title;
+                });
+            }
+        });
+        
         renderDashboard(AppState.exams);
+        initializeFlashcardDeck(1);
     } catch (error) {
         console.error("Failed to fetch exams", error);
         alert("Error cargando los datos. Por favor, asegúrate de estar ejecutando esto en un servidor web local (Live Server, http-server, etc).");
     }
 }
 
-// --- DASHBOARD ---
+// --- VIEW NAVIGATION ENGINE ---
+function switchView(viewId) {
+    const views = ['path-view', 'flashcards-view', 'stats-view', 'dashboard-view', 'cases-view', 'exam-view', 'results-view'];
+    views.forEach(v => {
+        const el = document.getElementById(v);
+        if (el) {
+            if (v === viewId) {
+                el.classList.remove('hidden');
+                setTimeout(() => el.classList.add('active'), 10);
+            } else {
+                el.classList.add('hidden');
+                el.classList.remove('active');
+            }
+        }
+    });
+
+    // Update active state in nav buttons
+    DOM.navTabBtns.forEach(btn => {
+        if (btn.getAttribute('data-target') === viewId) {
+            btn.classList.add('active');
+        } else {
+            btn.classList.remove('active');
+        }
+    });
+    
+    AppState.activeTab = viewId;
+    
+    // Auto-update specific views on tab enter
+    if (viewId === 'stats-view') {
+        renderStats();
+    } else if (viewId === 'flashcards-view') {
+        renderFlashcard();
+    } else if (viewId === 'path-view') {
+        updatePathProgress();
+    }
+    
+    window.scrollTo(0, 0);
+}
+
+// --- PATH PROGRESS & LOCK CONTROLLER ---
+function updatePathProgress() {
+    // Sequential unlock logic based on previous completed exams
+    DOM.pathNodes.forEach(node => {
+        const nodeId = parseInt(node.getAttribute('data-node'));
+        node.classList.remove('active', 'locked', 'completed');
+        
+        if (nodeId === 1) {
+            node.classList.add('active');
+            return;
+        }
+        
+        // Node is unlocked if previous node has at least one completed exam
+        const prevNodeExams = NodeExamsMapping[nodeId - 1] || [];
+        const isPrevCompleted = prevNodeExams.some(examId => AppState.completedExams.has(examId));
+        
+        const currentNodeExams = NodeExamsMapping[nodeId] || [];
+        const isCurrentCompleted = currentNodeExams.every(examId => AppState.completedExams.has(examId));
+        
+        if (isCurrentCompleted) {
+            node.classList.add('completed');
+        } else if (isPrevCompleted || localStorage.getItem('tpo_emergency_unlocked') === 'true') {
+            node.classList.add('active');
+        } else {
+            node.classList.add('locked');
+        }
+    });
+}
+
+// --- EXPRESS STUDY MODAL DIGESTS ---
+const NodeDigests = {
+    1: `
+        <div class="express-digest-section">
+            <h3><i class="fa-solid fa-sitemap"></i> Esqueleto Organizacional</h3>
+            <p>La estructura es el esqueleto de la organización. Según <b>Chandler (1962)</b>: <i>"La estructura sigue a la estrategia"</i>. Si la estrategia cambia y la estructura no se adapta, la organización entra en crisis.</p>
+            
+            <h4>3 Propósitos Esenciales (Daft, 2010):</h4>
+            <ul>
+                <li><b>Asignar responsabilidades:</b> Define quién hace qué y las relaciones de reporte.</li>
+                <li><b>Coordinar esfuerzos:</b> Sincroniza las unidades de trabajo hacia objetivos comunes.</li>
+                <li><b>Integrar el aprendizaje:</b> Facilita el flujo de información horizontal y el conocimiento.</li>
+            </ul>
+            
+            <h4>Las 4 Estructuras Básicas (Cuadro Comparativo):</h4>
+            <div class="digest-table-wrapper">
+                <table class="digest-table">
+                    <thead>
+                        <tr><th>Estructura</th><th>Condición Ideal</th><th>Mayor Riesgo</th><th>Ejemplo</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><b>Funcional</b></td><td>Estable, 1 producto</td><td>Silos funcionales</td><td>Gloria S.A.</td></tr>
+                        <tr><td><b>Divisional</b></td><td>Diversificación alta</td><td>Duplicación de costos</td><td>Alicorp / BCP</td></tr>
+                        <tr><td><b>Matricial</b></td><td>Proyectos complejos</td><td>Conflicto de autoridad</td><td>P&G / Backus</td></tr>
+                        <tr><td><b>En Red</b></td><td>Entornos dinámicos</td><td>Pérdida de control</td><td>Rappi Perú</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <h4>Mecanismos de Coordinación (Mintzberg, 1979):</h4>
+            <ol>
+                <li><b>Ajuste mutuo:</b> Comunicación informal directa (ej. startup de 5 programadores).</li>
+                <li><b>Supervisión directa:</b> Un jefe da órdenes y controla resultados de forma directa.</li>
+                <li><b>Normalización de procesos:</b> Procedimientos escritos, manuales y reglas (ej. McDonald's).</li>
+                <li><b>Normalización de resultados:</b> Metas cuantitativas y outputs esperados (ej. gerentes divisionales con ROI).</li>
+                <li><b>Normalización de habilidades:</b> Capacitación profesional común previa (ej. médicos en quirófano).</li>
+            </ol>
+        </div>
+    `,
+    2: `
+        <div class="express-digest-section">
+            <h3><i class="fa-solid fa-sliders"></i> Dimensiones del Diseño Organizacional</h3>
+            <p>Las dimensiones describen las características internas de la estructura, dividiéndose en:</p>
+            <ul>
+                <li><b>Diferenciación Vertical:</b> Cantidad de niveles jerárquicos de autoridad (estructuras altas vs. planas).</li>
+                <li><b>Diferenciación Horizontal:</b> Nivel de especialización y subdivisión del trabajo en departamentos.</li>
+                <li><b>Dispersión Física:</b> Nivel de descentralización geográfica de las oficinas y fábricas de la empresa.</li>
+                <li><b>Formalización:</b> Nivel de documentación escrita de procesos, manuales de funciones y reglas.</li>
+                <li><b>Centralización:</b> Concentración del poder de decisión en el ápice estratégico.</li>
+            </ul>
+            
+            <h3><i class="fa-solid fa-scale-balanced"></i> Teoría de la Contingencia (Lawrence & Lorsch, 1967)</h3>
+            <p>Establece que <i>"no existe una estructura óptima universal; la estructura adecuada depende de contingencias"</i>:</p>
+            
+            <h4>1. Entorno y Turbulencia (Burns & Stalker, 1961):</h4>
+            <ul>
+                <li><b>Entorno Estable:</b> Estructura <b>Mecanicista</b> (alta especialización, alta formalización, centralizada, jerárquica).</li>
+                <li><b>Entorno Turbulento / VUCA:</b> Estructura <b>Orgánica</b> (equipos autónomos, descentralización, baja formalización, ajuste mutuo).</li>
+            </ul>
+            
+            <h4>2. Tecnología de Producción (Woodward, 1965):</h4>
+            <ul>
+                <li><b>Producción Unitaria / Pequeños Lotes:</b> Estructura orgánica flexible.</li>
+                <li><b>Producción Masiva / Grandes Lotes:</b> Estructura mecanicista altamente formalizada.</li>
+                <li><b>Proceso Continuo (ej. refinería):</b> Estructura orgánica con alta automatización.</li>
+            </ul>
+            
+            <h4>3. Tamaño de la Organización:</h4>
+            <p>A mayor tamaño, mayor es la necesidad de especialización y formalización, requiriendo descentralización operativa para evitar la parálisis del ápice.</p>
+        </div>
+    `,
+    3: `
+        <div class="express-digest-section">
+            <h3><i class="fa-solid fa-star"></i> Modelo Estrella de Jay Galbraith</h3>
+            <p>El diseño organizacional es exitoso solo cuando existe un <b>alineamiento armonioso</b> entre 5 dimensiones de diseño estratégico. La disonancia entre estas sabotea la estrategia de la empresa.</p>
+            
+            <div class="galbraith-star-digest">
+                <div class="star-point">
+                    <strong>1. Estrategia:</strong>
+                    <p>La visión global, metas del negocio y ventajas competitivas del portafolio (costos, diferenciación).</p>
+                </div>
+                <div class="star-point">
+                    <strong>2. Estructura:</strong>
+                    <p>Ubicación del poder de decisión, criterios de departamentalización y jerarquías formales.</p>
+                </div>
+                <div class="star-point">
+                    <strong>3. Procesos y Flujos:</strong>
+                    <p>Sistemas verticales (presupuesto, planes) y mecanismos laterales horizontales (comités, redes de TI).</p>
+                </div>
+                <div class="star-point">
+                    <strong>4. Sistemas de Recompensas:</strong>
+                    <p>Incentivos, OKRs, bonificaciones y métricas que motivan a los empleados hacia las metas de la estrategia.</p>
+                </div>
+                <div class="star-point">
+                    <strong>5. Prácticas de Personal:</strong>
+                    <p>Procesos de selección, desarrollo, capacitación y cultura del talento humano idóneo.</p>
+                </div>
+            </div>
+            
+            <blockquote>
+                <i class="fa-solid fa-triangle-exclamation" style="color:var(--warning);"></i> <b>Ejemplo de Disonancia:</b> Implementar equipos ágiles (Estructura) pero medir el desempeño individual de forma vertical y aislada por silos tradicionales (Recompensas).
+            </blockquote>
+        </div>
+    `,
+    4: `
+        <div class="express-digest-section">
+            <h3><i class="fa-solid fa-cubes"></i> Las 5 Partes de la Organización (Mintzberg, 1979)</h3>
+            <p>Mintzberg establece que toda organización compleja consta de cinco componentes clave:</p>
+            <ul>
+                <li><b>Ápice Estratégico:</b> Alta dirección que diseña el rumbo a largo plazo y supervisa globalmente.</li>
+                <li><b>Línea Media:</b> Gerentes medios que enlazan el ápice con el núcleo de operaciones mediante cadena jerárquica.</li>
+                <li><b>Núcleo de Operaciones:</b> Empleados básicos que producen los servicios/bienes primarios.</li>
+                <li><b>Tecnoestructura:</b> Analistas que estandarizan el trabajo (diseñan manuales, procesos y presupuestos).</li>
+                <li><b>Staff de Apoyo:</b> Unidades que brindan soporte indirecto fuera de la corriente principal (legal, limpieza, TI).</li>
+            </ul>
+            
+            <h3>Las 5 Configuraciones Estructurales Clásicas:</h3>
+            <div class="digest-table-wrapper">
+                <table class="digest-table">
+                    <thead>
+                        <tr><th>Estructura</th><th>Parte Dominante</th><th>Mecanismo Clave</th><th>Lógica</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td><b>Estructura Simple</b></td><td>Ápice Estratégico</td><td>Supervisión Directa</td><td>Flexible, informal, centralizado</td></tr>
+                        <tr><td><b>Burocracia Mecánica</b></td><td>Tecnoestructura</td><td>Normalización de Procesos</td><td>Eficiente, repetitivo, rígido</td></tr>
+                        <tr><td><b>Burocracia Profesional</b></td><td>Núcleo Operativo</td><td>Normalización de Habilidades</td><td>Alta autonomía, saber calificado</td></tr>
+                        <tr><td><b>Forma Divisional</b></td><td>Línea Media</td><td>Normalización de Resultados</td><td>Autonomía por negocio descentralizado</td></tr>
+                        <tr><td><b>Adhocracia</b></td><td>Staff de Apoyo / Núcleo</td><td>Ajuste Mutuo</td><td>Proyectos innovadores dinámicos</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    `,
+    5: `
+        <div class="express-digest-section">
+            <h3><i class="fa-solid fa-water"></i> Modernidad Líquida (Zygmunt Bauman)</h3>
+            <p>La sociedad de consumo y los mercados son cambiantes, volátiles e inciertos ("líquidos"), en contraste con la estabilidad "sólida" tradicional. Las empresas requieren una extrema flexibilidad y adaptabilidad.</p>
+            
+            <h3><i class="fa-solid fa-bolt"></i> Estructuras Ágiles (Modelo Spotify)</h3>
+            <p>Spotify reemplazó las jerarquías con unidades altamente dinámicas y autónomas:</p>
+            <ul>
+                <li><b>Squads:</b> Células pequeñas (6-10 personas) autónomas e interdisciplinarias con responsabilidad completa de un producto.</li>
+                <li><b>Tribus:</b> Agrupación física y conceptual de squads alineados bajo una misma cadena de valor de negocio.</li>
+                <li><b>Chapters:</b> Familias de especialidad (ej. desarrolladores Android de la tribu) guiados por un Chapter Lead para mantener la calidad y el estándar.</li>
+                <li><b>Guilds:</b> Comunidades voluntarias de interés mutuo que cruzan toda la compañía para compartir conocimiento.</li>
+            </ul>
+            
+            <h3><i class="fa-solid fa-network-wired"></i> Economía de Plataformas (Gig Economy)</h3>
+            <p>Empresas como <b>Rappi, Uber y Airbnb</b> operan como <b>organizaciones en red digitales</b>. No poseen activos físicos (camiones, hoteles) ni planillas gigantes. Su coordinación se basa en la <b>estandarización algorítmica</b> (un algoritmo asigna y califica tareas en tiempo real) y el control por reputación digital.</p>
+        </div>
+    `,
+    6: `
+        <div class="express-digest-section">
+            <h3><i class="fa-solid fa-briefcase"></i> Consecuencias del Diseño Organizacional (Sesión 14)</h3>
+            <p>El diseño de una estructura influye directamente en la conducta, motivación y salud de los trabajadores:</p>
+            <ul>
+                <li><b>Exceso de Formalización:</b> Restringe la autonomía, produciendo insatisfacción laboral y riesgos psicosociales (burnout, estrés continuo y alienación).</li>
+                <li><b>Centralización Extrema:</b> Genera lentitud de respuesta al cliente y desmotivación en mandos inferiores.</li>
+                <li><b>Tramo de Control Estrecho:</b> Aumenta los costos y fomenta la microgestión asfixiante sobre los subordinados.</li>
+            </ul>
+            
+            <h3>Análisis Teórico de Casos Empresariales Peruanos:</h3>
+            <ul>
+                <li><b>Interbank:</b> Estructura híbrida/ambidiestra. Coexistencia de operaciones mecanicistas tradicionales reguladas y squads autónomos para innovación digital. Desafío: disonancia de incentivos compartidos.</li>
+                <li><b>Agroexportadora Danper:</b> Transición de Estructura Simple (fundador como cuello de botella) a Estructura Funcional formalizada para estandarizar procesos y lograr exportación masiva.</li>
+                <li><b>Grupo Gloria:</b> Conglomerado diversificado con Estructura Divisional por Producto. Descentraliza el P&L a gerencias regionales (Bolivia, Puerto Rico) evitando la interferencia de la casa matriz en Lima.</li>
+            </ul>
+        </div>
+    `
+};
+
+function openExpressStudy(nodeId) {
+    // Check if locked
+    const node = [...DOM.pathNodes].find(n => parseInt(n.getAttribute('data-node')) === nodeId);
+    if (node && node.classList.contains('locked')) {
+        if (confirm("Este tema está bloqueado conceptualmente según tu progreso. ¿Deseas aplicar el ACCESO DE EMERGENCIA para habilitar todos los temas rápidamente para tu examen de mañana?")) {
+            localStorage.setItem('tpo_emergency_unlocked', 'true');
+            updatePathProgress();
+        } else {
+            return;
+        }
+    }
+    
+    AppState.activeNodeId = nodeId;
+    DOM.expressNodeTag.textContent = `Tema ${nodeId}`;
+    DOM.expressNodeTitle.textContent = NodeTitles[nodeId] ? NodeTitles[nodeId].replace(/^\d+\.\s*/, '') : '';
+    DOM.expressNodeDigest.innerHTML = NodeDigests[nodeId] || "<p>Resumen express en desarrollo para esta sesión.</p>";
+    DOM.expressModal.classList.remove('hidden');
+}
+
+function startNodePractice(nodeId, studyMode) {
+    DOM.expressModal.classList.add('hidden');
+    
+    // Gather all questions for this node
+    const examIds = NodeExamsMapping[nodeId] || [];
+    let questions = [];
+    
+    examIds.forEach(id => {
+        const exam = AppState.exams.find(e => e.id === id);
+        if (exam && exam.questions) {
+            questions = questions.concat(exam.questions);
+        }
+    });
+    
+    if (questions.length === 0) {
+        alert("Asegúrate de que los archivos de examen estén cargados en el servidor local.");
+        return;
+    }
+    
+    // Shuffle and pick 15 questions
+    const shuffled = [...questions].sort(() => Math.random() - 0.5);
+    const selectedQuestions = shuffled.slice(0, 15);
+    
+    // Shuffle options for selected questions
+    const processedQuestions = selectedQuestions.map(q => {
+        const optionsWithIndex = q.options.map((opt, i) => ({text: opt, originalIndex: i}));
+        const shuffledOptions = optionsWithIndex.sort(() => Math.random() - 0.5);
+        const newCorrectIndex = shuffledOptions.findIndex(opt => opt.originalIndex === q.correct);
+        
+        return {
+            ...q,
+            options: shuffledOptions.map(opt => opt.text),
+            correct: newCorrectIndex
+        };
+    });
+    
+    AppState.currentExamData = {
+        id: 800 + nodeId, // Custom temporary ID for node practice
+        title: `${studyMode === 'practice' ? 'Práctica Express' : 'Cuestionario'} - ${NodeTitles[nodeId].replace(/^\d+\.\s*/, '')}`,
+        session: `Nodo ${nodeId}`,
+        questions: processedQuestions
+    };
+    
+    AppState.currentQuestionIndex = 0;
+    AppState.userAnswers = new Array(processedQuestions.length).fill(null);
+    AppState.timeLeft = 20 * 60; // 20 minutes for practice
+    AppState.studyMode = studyMode;
+    
+    // Toggle active toggle buttons in exam view
+    setExamStudyMode(studyMode);
+    
+    // Show exam
+    DOM.currentExamTitle.textContent = AppState.currentExamData.title;
+    switchView('exam-view');
+    renderQuestion();
+    startTimer();
+}
+
+function setExamStudyMode(mode) {
+    AppState.studyMode = mode;
+    if (mode === 'practice') {
+        DOM.btnTogglePractice.classList.add('active');
+        DOM.btnToggleTest.classList.remove('active');
+        DOM.feedbackHints.innerHTML = `<i class="fa-solid fa-info-circle" style="color: var(--accent-primary);"></i> Modo Práctica: Recibirás respuestas explicadas al instante.`;
+    } else {
+        DOM.btnToggleTest.classList.add('active');
+        DOM.btnTogglePractice.classList.remove('active');
+        DOM.feedbackHints.innerHTML = `<i class="fa-solid fa-info-circle" style="color: var(--accent-primary);"></i> Modo Examen: Simulación silenciosa cronometrada. Resultados al final.`;
+    }
+    
+    // If exam is running, re-render question to apply mode styles
+    if (AppState.currentExamData) {
+        renderQuestion();
+    }
+}
+
+// --- DASHBOARD FOR ALL EXAMS GRID ---
 function renderDashboard(examsToRender) {
     DOM.examGrid.innerHTML = '';
     
@@ -176,7 +612,7 @@ function renderDashboard(examsToRender) {
         return;
     }
 
-    examsToRender.forEach((exam, index) => {
+    examsToRender.forEach((exam) => {
         const isCompleted = AppState.completedExams.has(exam.id);
         
         const card = document.createElement('div');
@@ -194,7 +630,11 @@ function renderDashboard(examsToRender) {
             </div>
         `;
         
-        card.addEventListener('click', () => startExam(exam));
+        card.addEventListener('click', () => {
+            // By default traditional exams from grid launch in Test Mode (Modo Examen)
+            AppState.studyMode = 'exam';
+            startExam(exam);
+        });
         DOM.examGrid.appendChild(card);
     });
 }
@@ -208,7 +648,225 @@ function handleSearch(e) {
     renderDashboard(filtered);
 }
 
-// --- EVENT LISTENERS ---
+// --- REPASO RAPIDO: FLASHCARDS DECK ENGINE ---
+function initializeFlashcardDeck(deckId) {
+    AppState.currentDeckId = deckId;
+    
+    // Collect questions of this node
+    const examIds = NodeExamsMapping[deckId] || [];
+    let questions = [];
+    
+    examIds.forEach(id => {
+        const exam = AppState.exams.find(e => e.id === id);
+        if (exam && exam.questions) {
+            questions = questions.concat(exam.questions);
+        }
+    });
+    
+    if (questions.length === 0) {
+        AppState.flashcardsQueue = [
+            {
+                category: `Tema ${deckId}`,
+                front: "Cargando tarjetas...",
+                back: "Las tarjetas estarán disponibles tan pronto se carguen las preguntas JSON. Ejecuta esto con un Live Server local.",
+                ref: "Sesión " + (deckId + 7)
+            }
+        ];
+    } else {
+        // Map questions into premium conceptual flashcards
+        AppState.flashcardsQueue = questions.slice(0, 15).map(q => ({
+            category: q.reference.split(',')[0],
+            front: q.text,
+            back: q.explanation,
+            ref: q.reference
+        }));
+    }
+    
+    AppState.currentFlashcardIndex = 0;
+    renderFlashcard();
+}
+
+function renderFlashcard() {
+    if (AppState.flashcardsQueue.length === 0) return;
+    
+    // Reset flip class
+    DOM.flashcardBox.classList.remove('flipped');
+    
+    const card = AppState.flashcardsQueue[AppState.currentFlashcardIndex];
+    DOM.cardFrontCategory.textContent = card.category;
+    DOM.cardFrontText.textContent = card.front;
+    DOM.cardBackText.textContent = card.back;
+    DOM.cardBackRef.innerHTML = `<i class="fa-solid fa-book-open"></i> Ref: ${card.ref}`;
+    
+    DOM.cardCounterText.textContent = `${AppState.currentFlashcardIndex + 1} / ${AppState.flashcardsQueue.length}`;
+}
+
+function nextFlashcard() {
+    if (AppState.flashcardsQueue.length === 0) return;
+    AppState.currentFlashcardIndex = (AppState.currentFlashcardIndex + 1) % AppState.flashcardsQueue.length;
+    
+    DOM.flashcardBox.classList.remove('flipped');
+    setTimeout(renderFlashcard, 150); // small delay to match card face rotation reset
+}
+
+function prevFlashcard() {
+    if (AppState.flashcardsQueue.length === 0) return;
+    AppState.currentFlashcardIndex = (AppState.currentFlashcardIndex - 1 + AppState.flashcardsQueue.length) % AppState.flashcardsQueue.length;
+    
+    DOM.flashcardBox.classList.remove('flipped');
+    setTimeout(renderFlashcard, 150);
+}
+
+function selectFlashcardDeck(deckId, element) {
+    const deckBtns = DOM.flashcardsView.querySelectorAll('.deck-btn');
+    deckBtns.forEach(btn => btn.classList.remove('active'));
+    element.classList.add('active');
+    
+    initializeFlashcardDeck(deckId);
+}
+
+// --- ESTADISTICAS & REFORZAMIENTO INTELIGENTE ---
+function recordQuestionResult(qId, isCorrect, timeSpentSecs, nodeId) {
+    const history = JSON.parse(localStorage.getItem('tpo_question_history') || '{}');
+    history[qId] = {
+        correct: isCorrect,
+        time: timeSpentSecs,
+        nodeId: nodeId,
+        timestamp: Date.now()
+    };
+    localStorage.setItem('tpo_question_history', JSON.stringify(history));
+    
+    // Synchronize errors list
+    const failed = JSON.parse(localStorage.getItem('tpo_failed_questions') || '[]');
+    const idx = failed.indexOf(qId);
+    if (!isCorrect) {
+        if (idx === -1) failed.push(qId);
+    } else {
+        if (idx !== -1) failed.splice(idx, 1);
+    }
+    AppState.failedQuestions = failed;
+    localStorage.setItem('tpo_failed_questions', JSON.stringify(failed));
+}
+
+function renderStats() {
+    const history = JSON.parse(localStorage.getItem('tpo_question_history') || '{}');
+    const totalAnswered = Object.keys(history).length;
+    
+    let correctCount = 0;
+    let totalTime = 0;
+    
+    const nodeStats = { 1: { correct: 0, total: 0 }, 2: { correct: 0, total: 0 }, 3: { correct: 0, total: 0 }, 4: { correct: 0, total: 0 }, 5: { correct: 0, total: 0 }, 6: { correct: 0, total: 0 } };
+    
+    Object.keys(history).forEach(qId => {
+        const item = history[qId];
+        if (item.correct) correctCount++;
+        totalTime += item.time || 0;
+        
+        const nodeId = item.nodeId;
+        if (nodeId && nodeStats[nodeId]) {
+            nodeStats[nodeId].total++;
+            if (item.correct) nodeStats[nodeId].correct++;
+        }
+    });
+    
+    const accuracy = totalAnswered > 0 ? Math.round((correctCount / totalAnswered) * 100) : 0;
+    const avgTime = totalAnswered > 0 ? Math.round(totalTime / totalAnswered) : 0;
+    
+    // Render statistics boxes
+    DOM.statsTotalAnswered.textContent = totalAnswered;
+    DOM.statsAccuracy.textContent = `${accuracy}%`;
+    DOM.statsAvgTime.textContent = `${avgTime}s`;
+    
+    // Render dynamic Node Mastery Levels
+    let completedCount = 0;
+    DOM.masteryList.innerHTML = '';
+    
+    for (let id = 1; id <= 6; id++) {
+        const stats = nodeStats[id];
+        const masteryPct = stats.total > 0 ? Math.round((stats.correct / stats.total) * 100) : 0;
+        
+        if (masteryPct >= 75) completedCount++;
+        
+        const row = document.createElement('div');
+        row.className = 'mastery-row';
+        row.innerHTML = `
+            <div class="mastery-meta">
+                <span class="mastery-title">${NodeTitles[id]}</span>
+                <span class="mastery-percent">${masteryPct}%</span>
+            </div>
+            <div class="mastery-bar-bg">
+                <div class="mastery-bar-fill" style="width: ${masteryPct}%"></div>
+            </div>
+        `;
+        DOM.masteryList.appendChild(row);
+    }
+    
+    DOM.statsNodesCompleted.textContent = `${completedCount} / 6`;
+}
+
+function startReinforcementQuiz() {
+    const failedList = JSON.parse(localStorage.getItem('tpo_failed_questions') || '[]');
+    
+    if (failedList.length === 0) {
+        alert("¡Excelente! No tienes preguntas con error registradas actualmente. Completa evaluaciones en la Ruta para registrar tus fallas.");
+        return;
+    }
+    
+    // Find failed questions database objects
+    let questions = [];
+    AppState.exams.forEach(exam => {
+        if (exam.questions) {
+            exam.questions.forEach(q => {
+                if (failedList.includes(q.id)) {
+                    questions.push(q);
+                }
+            });
+        }
+    });
+    
+    if (questions.length === 0) {
+        alert("No se pudieron encontrar los datos de tus fallas en la base local. Por favor, reintenta tras responder nuevos exámenes.");
+        return;
+    }
+    
+    // Shuffle and pick 15 questions
+    const shuffled = [...questions].sort(() => Math.random() - 0.5);
+    const selectedQuestions = shuffled.slice(0, 15);
+    
+    const processedQuestions = selectedQuestions.map(q => {
+        const optionsWithIndex = q.options.map((opt, i) => ({text: opt, originalIndex: i}));
+        const shuffledOptions = optionsWithIndex.sort(() => Math.random() - 0.5);
+        const newCorrectIndex = shuffledOptions.findIndex(opt => opt.originalIndex === q.correct);
+        
+        return {
+            ...q,
+            options: shuffledOptions.map(opt => opt.text),
+            correct: newCorrectIndex
+        };
+    });
+    
+    AppState.currentExamData = {
+        id: 999, // Custom temporary ID for reinforcement
+        title: "Reforzamiento Inteligente de Fallas",
+        session: "Debilidades Detectadas",
+        questions: processedQuestions
+    };
+    
+    AppState.currentQuestionIndex = 0;
+    AppState.userAnswers = new Array(processedQuestions.length).fill(null);
+    AppState.timeLeft = 15 * 60; // 15 mins
+    
+    // Run in Practice mode for instant drawer feedback
+    AppState.studyMode = 'practice';
+    setExamStudyMode('practice');
+    
+    DOM.currentExamTitle.textContent = AppState.currentExamData.title;
+    switchView('exam-view');
+    renderQuestion();
+    startTimer();
+}
+
+// --- EVENT LISTENERS REGISTRATION ---
 function setupEventListeners() {
     DOM.themeToggle.addEventListener('click', toggleTheme);
     DOM.searchInput.addEventListener('input', handleSearch);
@@ -244,15 +902,15 @@ function setupEventListeners() {
     // Tabs Navigation for Exams
     DOM.practTabBtns.forEach(btn => {
         btn.addEventListener('click', (e) => {
-            const targetId = e.target.getAttribute('data-target');
+            const targetId = e.currentTarget.getAttribute('data-target');
             
             // Update buttons
             DOM.practTabBtns.forEach(b => {
                 b.classList.remove('active', 'btn-accent');
                 b.classList.add('btn-secondary');
             });
-            e.target.classList.add('active', 'btn-accent');
-            e.target.classList.remove('btn-secondary');
+            e.currentTarget.classList.add('active', 'btn-accent');
+            e.currentTarget.classList.remove('btn-secondary');
             
             // Show Target Tab
             DOM.practExamTabs.forEach(tab => {
@@ -263,7 +921,6 @@ function setupEventListeners() {
             if(targetTab) {
                 targetTab.style.display = 'block';
                 targetTab.classList.add('active');
-                // Small animation
                 targetTab.style.opacity = '0';
                 setTimeout(()=> targetTab.style.opacity = '1', 50);
             }
@@ -326,14 +983,67 @@ function setupEventListeners() {
             DOM.btnReview.innerHTML = '<i class="fa-solid fa-magnifying-glass"></i> Revisar Respuestas';
         }
     });
+
+    // --- NEW GAMIFICATION EVENT HANDLERS ---
+    DOM.navTabBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const viewId = e.currentTarget.getAttribute('data-target');
+            switchView(viewId);
+        });
+    });
+
+    DOM.pathNodes.forEach(node => {
+        node.addEventListener('click', () => {
+            const nodeId = parseInt(node.getAttribute('data-node'));
+            openExpressStudy(nodeId);
+        });
+    });
+
+    DOM.expressModalClose.addEventListener('click', () => {
+        DOM.expressModal.classList.add('hidden');
+    });
+
+    DOM.btnModalPractice.addEventListener('click', () => {
+        startNodePractice(AppState.activeNodeId, 'practice');
+    });
+
+    DOM.btnModalTest.addEventListener('click', () => {
+        startNodePractice(AppState.activeNodeId, 'exam');
+    });
+
+    DOM.btnTogglePractice.addEventListener('click', () => {
+        setExamStudyMode('practice');
+    });
+
+    DOM.btnToggleTest.addEventListener('click', () => {
+        setExamStudyMode('exam');
+    });
+
+    DOM.flashcardBox.addEventListener('click', () => {
+        DOM.flashcardBox.classList.toggle('flipped');
+    });
+
+    DOM.btnPrevCard.addEventListener('click', prevFlashcard);
+    DOM.btnNextCard.addEventListener('click', nextFlashcard);
+
+    // Deck Select button click
+    const deckBtns = DOM.flashcardsView.querySelectorAll('.deck-btn');
+    deckBtns.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            const deckId = parseInt(e.currentTarget.getAttribute('data-deck'));
+            selectFlashcardDeck(deckId, e.currentTarget);
+        });
+    });
+
+    DOM.btnStartReinforcement.addEventListener('click', startReinforcementQuiz);
 }
 
-// --- EXAM LOGIC ---
+// --- EXAM LOGIC ENGINE ---
 function startExam(examData) {
-    // Fisher-Yates Shuffle para mezclar preguntas
+    // Shuffling questions
     const shuffledQuestions = [...examData.questions].sort(() => Math.random() - 0.5);
     
-    // Mezclar opciones de cada pregunta y guardar el nuevo índice correcto
+    // Shuffling options
     const processedQuestions = shuffledQuestions.map(q => {
         const optionsWithIndex = q.options.map((opt, i) => ({text: opt, originalIndex: i}));
         const shuffledOptions = optionsWithIndex.sort(() => Math.random() - 0.5);
@@ -349,8 +1059,11 @@ function startExam(examData) {
     
     AppState.currentExamData = { ...examData, questions: processedQuestions };
     AppState.currentQuestionIndex = 0;
-    AppState.userAnswers = new Array(20).fill(null);
+    AppState.userAnswers = new Array(processedQuestions.length).fill(null);
     AppState.timeLeft = 30 * 60; // 30 mins
+    
+    // Update Mode selectors in view
+    setExamStudyMode(AppState.studyMode);
     
     // Update UI
     DOM.currentExamTitle.textContent = examData.title;
@@ -362,6 +1075,7 @@ function startExam(examData) {
 function renderQuestion() {
     const qIndex = AppState.currentQuestionIndex;
     const qData = AppState.currentExamData.questions[qIndex];
+    const totalQuestions = AppState.currentExamData.questions.length;
     
     // Re-trigger animation
     DOM.questionContainer.classList.remove('animate-slide-up');
@@ -369,8 +1083,8 @@ function renderQuestion() {
     DOM.questionContainer.classList.add('animate-slide-up');
     
     // Header updates
-    DOM.questionCounter.textContent = `Pregunta ${qIndex + 1} de 20`;
-    DOM.progressBar.style.width = `${((qIndex + 1) / 20) * 100}%`;
+    DOM.questionCounter.textContent = `Pregunta ${qIndex + 1} de ${totalQuestions}`;
+    DOM.progressBar.style.width = `${((qIndex + 1) / totalQuestions) * 100}%`;
     
     // Difficulty
     DOM.questionDifficulty.textContent = qData.difficulty === 'basic' ? 'Básica' : (qData.difficulty === 'intermediate' ? 'Intermedia' : 'Avanzada');
@@ -379,43 +1093,109 @@ function renderQuestion() {
     // Question Text
     DOM.questionText.textContent = qData.text;
     
+    // Start track time for this question
+    AppState.questionStartTime = Date.now();
+    
     // Options
     DOM.optionsContainer.innerHTML = '';
     const letters = ['A', 'B', 'C', 'D'];
     
+    const answeredIndex = AppState.userAnswers[qIndex];
+    const isAnswered = answeredIndex !== null;
+    
     qData.options.forEach((optText, index) => {
         const btn = document.createElement('button');
-        btn.className = `option-btn ${AppState.userAnswers[qIndex] === index ? 'selected' : ''}`;
-        btn.innerHTML = `<span class="option-letter">${letters[index]}</span> <span>${optText}</span>`;
+        btn.className = `option-btn`;
         
-        btn.addEventListener('click', () => selectOption(index));
+        if (AppState.studyMode === 'practice') {
+            if (isAnswered) {
+                btn.disabled = true;
+                if (index === qData.correct) {
+                    btn.classList.add('correct');
+                }
+                if (index === answeredIndex && answeredIndex !== qData.correct) {
+                    btn.classList.add('incorrect');
+                }
+                if (index === answeredIndex) {
+                    btn.classList.add('selected');
+                }
+            } else {
+                btn.addEventListener('click', () => selectOption(index));
+            }
+        } else {
+            // Modo Examen: Standard select toggling
+            if (answeredIndex === index) {
+                btn.classList.add('selected');
+            }
+            btn.addEventListener('click', () => selectOption(index));
+        }
+        
+        btn.innerHTML = `<span class="option-letter">${letters[index]}</span> <span>${optText}</span>`;
         DOM.optionsContainer.appendChild(btn);
     });
     
     // Nav Buttons
     DOM.btnPrev.disabled = qIndex === 0;
     
-    if (qIndex === 19) {
+    if (qIndex === totalQuestions - 1) {
         DOM.btnNext.classList.add('hidden');
         DOM.btnSubmit.classList.remove('hidden');
     } else {
         DOM.btnNext.classList.remove('hidden');
         DOM.btnSubmit.classList.add('hidden');
     }
+
+    // Render Drawer in Practice Mode if answered
+    if (AppState.studyMode === 'practice' && isAnswered) {
+        const isCorrect = answeredIndex === qData.correct;
+        
+        DOM.drawerVerdict.innerHTML = isCorrect 
+            ? `<i class="fa-solid fa-circle-check"></i> ¡Excelente Respuesta! 🏆` 
+            : `<i class="fa-solid fa-circle-xmark"></i> ¡Respuesta Incorrecta! ⚠️`;
+        
+        DOM.drawerVerdict.className = `drawer-header ${isCorrect ? 'correct' : 'incorrect'}`;
+        DOM.practiceFeedbackDrawer.className = `practice-feedback-drawer ${isCorrect ? 'correct' : 'incorrect'}`;
+        DOM.drawerText.textContent = qData.explanation;
+        DOM.drawerReference.innerHTML = `<i class="fa-solid fa-book-open"></i> Ref: ${qData.reference}`;
+        
+        DOM.practiceFeedbackDrawer.style.display = 'block';
+    } else {
+        DOM.practiceFeedbackDrawer.style.display = 'none';
+    }
 }
 
 function selectOption(index) {
-    AppState.userAnswers[AppState.currentQuestionIndex] = index;
-    // Rerender options to show selection
-    const buttons = DOM.optionsContainer.querySelectorAll('.option-btn');
-    buttons.forEach((btn, i) => {
-        if (i === index) btn.classList.add('selected');
-        else btn.classList.remove('selected');
-    });
+    const qIndex = AppState.currentQuestionIndex;
+    const qData = AppState.currentExamData.questions[qIndex];
+    
+    if (AppState.studyMode === 'practice') {
+        if (AppState.userAnswers[qIndex] !== null) return; // Prevent multiple clicks
+        
+        AppState.userAnswers[qIndex] = index;
+        const isCorrect = index === qData.correct;
+        
+        // Measure time spent
+        const timeSpent = Math.round((Date.now() - AppState.questionStartTime) / 1000);
+        
+        // Record unique history
+        recordQuestionResult(qData.id, isCorrect, timeSpent, qData.nodeId);
+        
+        // Render immediate styles and drawer
+        renderQuestion();
+    } else {
+        // Modo Examen: Select normally
+        AppState.userAnswers[qIndex] = index;
+        const buttons = DOM.optionsContainer.querySelectorAll('.option-btn');
+        buttons.forEach((btn, i) => {
+            if (i === index) btn.classList.add('selected');
+            else btn.classList.remove('selected');
+        });
+    }
 }
 
 function nextQuestion() {
-    if (AppState.currentQuestionIndex < 19) {
+    const totalQuestions = AppState.currentExamData.questions.length;
+    if (AppState.currentQuestionIndex < totalQuestions - 1) {
         AppState.currentQuestionIndex++;
         renderQuestion();
     }
@@ -464,18 +1244,28 @@ function submitExam() {
     // Calculate Score
     let correctCount = 0;
     const questions = AppState.currentExamData.questions;
+    const totalQuestions = questions.length;
     
     questions.forEach((q, i) => {
-        if (AppState.userAnswers[i] === q.correct) {
+        const userAns = AppState.userAnswers[i];
+        const isCorrect = userAns === q.correct;
+        
+        if (isCorrect) {
             correctCount++;
+        }
+        
+        // Save stats to history if in Modo Examen (since Practice logs immediately on select)
+        if (AppState.studyMode === 'exam') {
+            const timeSpent = 15; // default estimation for timed simulation
+            recordQuestionResult(q.id, isCorrect, timeSpent, q.nodeId);
         }
     });
     
-    const percentage = Math.round((correctCount / 20) * 100);
+    const percentage = Math.round((correctCount / totalQuestions) * 100);
     
-    // Save Progress if passed (e.g. > 10 correct) or just for trying
+    // Save completed exam
     saveProgress(AppState.currentExamData.id);
-    renderDashboard(AppState.exams); // refresh badges
+    renderDashboard(AppState.exams); // refresh completed badges
     
     // Render Results View
     DOM.resultExamTitle.textContent = AppState.currentExamData.title;
@@ -561,32 +1351,11 @@ function buildReviewHTML(questions, userAnswers) {
 
 function exitToDashboard() {
     clearInterval(AppState.timerInterval);
-    switchView('dashboard-view');
+    AppState.currentExamData = null;
+    switchView('path-view'); // Default exit to visual road
 }
 
-// --- UTILS ---
-function switchView(viewId) {
-    DOM.dashboardView.classList.add('hidden');
-    DOM.examView.classList.add('hidden');
-    DOM.resultsView.classList.add('hidden');
-    DOM.casesView.classList.add('hidden');
-    
-    const target = document.getElementById(viewId);
-    target.classList.remove('hidden');
-    
-    // Small delay to allow display:block to apply before animating opacity
-    setTimeout(() => {
-        DOM.dashboardView.classList.remove('active');
-        DOM.examView.classList.remove('active');
-        DOM.resultsView.classList.remove('active');
-        DOM.casesView.classList.remove('active');
-        target.classList.add('active');
-    }, 10);
-    
-    window.scrollTo(0, 0);
-}
-
-// --- Practical Exam Features ---
+// --- Practical Cases saving/loading utilities ---
 function savePracticalExamAnswers() {
     DOM.textareas.forEach(ta => {
         if (ta.value) {

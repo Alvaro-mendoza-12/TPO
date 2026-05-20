@@ -3,82 +3,276 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>TPO Simulator Pro - Teoría y Procesos Organizacionales</title>
-    <meta name="description" content="Simulador de exámenes avanzado para el curso de Teoría y Procesos Organizacionales.">
+    <title>TPO Learning Pro - Teoría y Procesos Organizacionales</title>
+    <meta name="description" content="Plataforma interactiva inteligente de aprendizaje para el curso de Teoría y Procesos Organizacionales.">
     <link rel="icon" type="image/png" href="img/logo.png">
     
-    <!-- Google Fonts: Inter para un look moderno y legible -->
+    <!-- Google Fonts: Inter & Outfit -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;700;900&display=swap" rel="stylesheet">
     
     <!-- CSS -->
     <link rel="stylesheet" href="css/styles.css">
     
-    <!-- Font Awesome para Iconos -->
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <!-- Background Elements for Premium Look -->
+    <!-- Background Elements -->
     <div class="bg-shape shape-1"></div>
     <div class="bg-shape shape-2"></div>
     <div class="bg-shape shape-3"></div>
 
     <header class="app-header glass-panel">
         <div class="logo">
-            <img src="img/logo.png" alt="TPO Logo" style="height: 36px; width: 36px; object-fit: cover; border-radius: 8px; box-shadow: 0 0 10px rgba(74, 222, 128, 0.3);">
-            <h1>TPO <span>Simulator</span></h1>
+            <img src="img/logo.png" alt="TPO Logo" style="height: 36px; width: 36px; object-fit: cover; border-radius: 8px; box-shadow: 0 0 10px rgba(56, 189, 248, 0.4);">
+            <h1>TPO <span>Learning</span></h1>
         </div>
         <div class="header-controls">
-            <button id="btn-show-cases" class="btn btn-accent" style="padding: 0.5rem 1rem; font-size: 0.9rem;">
-                <i class="fa-solid fa-file-contract"></i> Examen Práctico
-            </button>
-            <div class="global-stats">
-                <span class="stat-badge" id="completed-badge">
-                    <i class="fa-solid fa-check-circle"></i> <span id="completed-count">0</span>/20 Exámenes
-                </span>
-            </div>
             <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">
                 <i class="fa-solid fa-moon"></i>
             </button>
         </div>
     </header>
 
+    <!-- Unified Gamified Nav Tab selectors -->
+    <div class="nav-tabs-container">
+        <div class="nav-tabs">
+            <button class="nav-tab-btn active" data-target="path-view">
+                <i class="fa-solid fa-route"></i> Ruta de Aprendizaje
+            </button>
+            <button class="nav-tab-btn" data-target="flashcards-view">
+                <i class="fa-solid fa-clone"></i> Repaso Rápido
+            </button>
+            <button class="nav-tab-btn" data-target="stats-view">
+                <i class="fa-solid fa-chart-pie"></i> Estadísticas
+            </button>
+            <button class="nav-tab-btn" data-target="dashboard-view">
+                <i class="fa-solid fa-list-check"></i> Exámenes
+            </button>
+            <button class="nav-tab-btn" data-target="cases-view">
+                <i class="fa-solid fa-file-contract"></i> Casos Prácticos
+            </button>
+        </div>
+    </div>
+
     <main class="app-container">
         
-        <!-- DASHBOARD VIEW -->
-        <section id="dashboard-view" class="view active">
-            <div class="dashboard-header">
-                <h2>Selecciona un Examen</h2>
-                <p>Mide tus conocimientos en diseño organizacional, estructuras ágiles e innovación.</p>
+        <!-- ================= VIEW: PATH VIEW (Duolingo Camino) ================= -->
+        <section id="path-view" class="view active">
+            <div class="path-introduction">
+                <h2>Tu Ruta de Aprendizaje</h2>
+                <p>Estudia rápido completando los 6 nodos conceptuales del curso para aprobar tu examen.</p>
             </div>
             
-            <!-- Controles de filtro y ordenamiento -->
-            <div class="dashboard-controls glass-panel">
-                <div class="search-box">
-                    <i class="fa-solid fa-search"></i>
-                    <input type="text" id="search-exam" placeholder="Buscar examen o tema...">
+            <div class="path-road">
+                <div class="path-line"></div>
+                
+                <!-- Nodo 1 -->
+                <div class="path-node-container active" data-node="1">
+                    <div class="node-wrapper">
+                        <div class="node-circle">
+                            <i class="fa-solid fa-sitemap"></i>
+                        </div>
+                        <div class="node-label">1. Fundamentos de Estructura</div>
+                    </div>
                 </div>
-            </div>
-
-            <!-- Grid de Exámenes -->
-            <div class="exam-grid" id="exam-grid">
-                <!-- Los exámenes se inyectarán aquí vía JS -->
+                
+                <!-- Nodo 2 -->
+                <div class="path-node-container locked" data-node="2">
+                    <div class="node-wrapper">
+                        <div class="node-circle">
+                            <i class="fa-solid fa-puzzle-piece"></i>
+                        </div>
+                        <div class="node-label">2. Dimensiones y Contingencia</div>
+                    </div>
+                </div>
+                
+                <!-- Nodo 3 -->
+                <div class="path-node-container locked" data-node="3">
+                    <div class="node-wrapper">
+                        <div class="node-circle">
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <div class="node-label">3. Estrella de Galbraith</div>
+                    </div>
+                </div>
+                
+                <!-- Nodo 4 -->
+                <div class="path-node-container locked" data-node="4">
+                    <div class="node-wrapper">
+                        <div class="node-circle">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <div class="node-label">4. Mintzberg Clásico</div>
+                    </div>
+                </div>
+                
+                <!-- Nodo 5 -->
+                <div class="path-node-container locked" data-node="5">
+                    <div class="node-wrapper">
+                        <div class="node-circle">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <div class="node-label">5. Agilidad y Modernidad Líquida</div>
+                    </div>
+                </div>
+                
+                <!-- Nodo 6 -->
+                <div class="path-node-container locked" data-node="6">
+                    <div class="node-wrapper">
+                        <div class="node-circle">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="node-label">6. Casos Prácticos</div>
+                    </div>
+                </div>
             </div>
         </section>
 
 
-        <!-- EXAM VIEW -->
+        <!-- ================= VIEW: FLASHCARDS ================= -->
+        <section id="flashcards-view" class="view hidden">
+            <div class="flashcards-header">
+                <h2>Tarjetas de Repaso Rápido</h2>
+                <p>Haz clic en las tarjetas para voltearlas y memorizar los conceptos teóricos clave de TPO.</p>
+            </div>
+            
+            <div class="flashcard-deck-select">
+                <button class="deck-btn active" data-deck="1">Nodo 1</button>
+                <button class="deck-btn" data-deck="2">Nodo 2</button>
+                <button class="deck-btn" data-deck="3">Nodo 3</button>
+                <button class="deck-btn" data-deck="4">Nodo 4</button>
+                <button class="deck-btn" data-deck="5">Nodo 5</button>
+            </div>
+            
+            <div class="flashcard-stage">
+                <div class="flashcard-3d-box" id="flashcard-box">
+                    <div class="card-face card-front">
+                        <div class="card-category" id="card-front-category">Tema</div>
+                        <h3 id="card-front-text">Cargando tarjeta...</h3>
+                        <div class="hint-text"><i class="fa-solid fa-rotate"></i> Haz clic para voltear</div>
+                    </div>
+                    <div class="card-face card-back">
+                        <p id="card-back-text">Explicación teórica oficial.</p>
+                        <span class="ref" id="card-back-ref">Sesión X</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="flashcards-controls">
+                <button id="btn-prev-card" class="icon-btn"><i class="fa-solid fa-chevron-left"></i></button>
+                <span class="flashcards-progress-text" id="card-counter-text">1 / 10</span>
+                <button id="btn-next-card" class="icon-btn"><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+        </section>
+
+
+        <!-- ================= VIEW: STATS VIEW ================= -->
+        <section id="stats-view" class="view hidden">
+            <div class="stats-header">
+                <h2>Tu Rendimiento de Estudio</h2>
+                <p>Estadísticas en tiempo real para evaluar tu nivel de preparación y reforzar debilidades.</p>
+            </div>
+            
+            <div class="stats-grid-4">
+                <div class="glass-panel stat-box-v2">
+                    <i class="fa-solid fa-reply-all"></i>
+                    <div class="stat-box-value" id="stats-total-answered">0</div>
+                    <div class="stat-box-label">Respondidas</div>
+                </div>
+                <div class="glass-panel stat-box-v2 success">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <div class="stat-box-value" id="stats-accuracy">0%</div>
+                    <div class="stat-box-label">Precisión</div>
+                </div>
+                <div class="glass-panel stat-box-v2 danger">
+                    <i class="fa-solid fa-clock"></i>
+                    <div class="stat-box-value" id="stats-avg-time">0s</div>
+                    <div class="stat-box-label">Tiempo Promedio</div>
+                </div>
+                <div class="glass-panel stat-box-v2 accent">
+                    <i class="fa-solid fa-award"></i>
+                    <div class="stat-box-value" id="stats-nodes-completed">0/6</div>
+                    <div class="stat-box-label">Nodos Dominados</div>
+                </div>
+            </div>
+            
+            <div class="stats-extended-panel">
+                <div class="glass-panel extended-card">
+                    <h3><i class="fa-solid fa-chart-line"></i> Nivel de Maestría por Nodo</h3>
+                    <div class="topic-mastery-list" id="mastery-list">
+                        <!-- Generado dinámicamente -->
+                        <div class="mastery-row">
+                            <div class="mastery-meta">
+                                <span class="mastery-title">1. Fundamentos de Estructura</span>
+                                <span class="mastery-percent">0%</span>
+                            </div>
+                            <div class="mastery-bar-bg">
+                                <div class="mastery-bar-fill" style="width: 0%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="glass-panel extended-card">
+                    <div class="reforzamiento-caja">
+                        <i class="fa-solid fa-brain fa-3x" style="color: var(--accent-primary); margin-bottom: 0.5rem;"></i>
+                        <h3>Reforzamiento Inteligente</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.25rem;">Nuestra IA ha detectado tus áreas de mayor error. Practica un cuestionario de preguntas que fallaste anteriormente para asegurar tu nota de mañana.</p>
+                        <button id="btn-start-reinforcement" class="btn btn-primary" style="width: auto;">
+                            <i class="fa-solid fa-graduation-cap"></i> Iniciar Cuestionario de Refuerzo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ================= VIEW: ALL EXAMS GRID ================= -->
+        <section id="dashboard-view" class="view hidden">
+            <div class="dashboard-header">
+                <h2>Lista Completa de Exámenes</h2>
+                <p>Accede directamente a cualquiera de las 20 evaluaciones disponibles de TPO.</p>
+            </div>
+            
+            <div class="search-container">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="search-exam" placeholder="Buscar examen, sesión o temas...">
+                </div>
+            </div>
+            
+            <div class="exam-grid" id="exam-grid">
+                <!-- Se inyectan dinámicamente -->
+            </div>
+        </section>
+
+
+        <!-- ================= VIEW: EXAM SIMULATOR (Modificado) ================= -->
         <section id="exam-view" class="view hidden">
             <div class="exam-header glass-panel">
                 <button id="btn-exit-exam" class="icon-btn-text">
                     <i class="fa-solid fa-arrow-left"></i> Salir
                 </button>
                 <div class="exam-title-display">
-                    <h2 id="current-exam-title">Examen X</h2>
+                    <h2 id="current-exam-title">Cargando Cuestionario...</h2>
                 </div>
                 <div class="timer" id="exam-timer">
-                    <i class="fa-solid fa-clock"></i> <span id="time-display">30:00</span>
+                    <i class="fa-solid fa-stopwatch"></i> <span id="time-display">30:00</span>
+                </div>
+            </div>
+
+            <!-- Selector de Modos directo en el examen -->
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem; flex-wrap: wrap; gap: 0.75rem; padding: 0 0.5rem;">
+                <div style="display: flex; align-items: center; gap: 0.5rem; background: var(--bg-glass); border: 1px solid var(--border-glass); padding: 0.4rem 0.8rem; border-radius: var(--radius-xl); box-shadow: var(--shadow-sm);">
+                    <span style="font-weight: 700; font-size: 0.85rem; color: var(--text-secondary);">Modo Activo:</span>
+                    <button class="deck-btn active" id="btn-toggle-practice" style="padding: 0.25rem 0.75rem; font-size: 0.8rem; margin:0;"><i class="fa-solid fa-graduation-cap"></i> Práctica</button>
+                    <button class="deck-btn" id="btn-toggle-test" style="padding: 0.25rem 0.75rem; font-size: 0.8rem; margin:0;"><i class="fa-solid fa-stopwatch"></i> Examen</button>
+                </div>
+                <div style="font-size: 0.85rem; color: var(--text-secondary); font-weight: 700;" id="feedback-hints">
+                    <i class="fa-solid fa-info-circle" style="color: var(--accent-primary);"></i> Modo Práctica: Recibirás respuestas explicadas al instante.
                 </div>
             </div>
 
@@ -102,6 +296,19 @@
                 </div>
             </div>
 
+            <!-- Drawer de Retroalimentación en Modo Práctica -->
+            <div class="practice-feedback-drawer" id="practice-feedback-drawer">
+                <div class="drawer-header" id="drawer-verdict">
+                    <i class="fa-solid fa-circle-check"></i> ¡Excelente Respuesta!
+                </div>
+                <div class="drawer-explanation" id="drawer-text">
+                    La estructura sigue a la estrategia...
+                </div>
+                <div class="drawer-ref" id="drawer-reference">
+                    <i class="fa-solid fa-book-open"></i> Ref: Sesión 8
+                </div>
+            </div>
+
             <div class="exam-footer">
                 <button id="btn-prev" class="btn btn-secondary" disabled>
                     <i class="fa-solid fa-chevron-left"></i> Anterior
@@ -116,42 +323,33 @@
         </section>
 
 
-        <!-- RESULTS VIEW -->
+        <!-- ================= VIEW: RESULTS VIEW ================= -->
         <section id="results-view" class="view hidden">
             <div class="results-header glass-panel animate-slide-up">
-                <h2>Resultados del Examen</h2>
-                <h3 id="result-exam-title" class="text-gradient">Examen X</h3>
+                <h2>Resultados de la Evaluación</h2>
+                <h3 id="result-exam-title" class="text-gradient">Examen</h3>
                 
                 <div class="score-display">
                     <div class="score-circle">
                         <svg viewBox="0 0 36 36" class="circular-chart">
-                            <path class="circle-bg"
-                            d="M18 2.0845
-                                a 15.9155 15.9155 0 0 1 0 31.831
-                                a 15.9155 15.9155 0 0 1 0 -31.831"
-                            />
-                            <path class="circle" id="score-circle-path"
-                            stroke-dasharray="0, 100"
-                            d="M18 2.0845
-                                a 15.9155 15.9155 0 0 1 0 31.831
-                                a 15.9155 15.9155 0 0 1 0 -31.831"
-                            />
+                            <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+                            <path class="circle" id="score-circle-path" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
                             <text x="18" y="20.35" class="percentage" id="score-percentage">0%</text>
                         </svg>
                     </div>
                     <div class="score-details">
                         <p class="score-text">Puntaje Final</p>
                         <p class="score-numbers"><span id="score-correct">0</span> / 20 correctas</p>
-                        <p class="score-message" id="score-message">¡Sigue practicando!</p>
+                        <p class="score-message" id="score-message">¡Sigue estudiando para mañana!</p>
                     </div>
                 </div>
                 
                 <div class="results-actions">
                     <button id="btn-review" class="btn btn-primary">
-                        <i class="fa-solid fa-magnifying-glass"></i> Revisar Respuestas
+                        <i class="fa-solid fa-magnifying-glass"></i> Revisar Todas las Respuestas
                     </button>
                     <button id="btn-back-dashboard" class="btn btn-secondary">
-                        <i class="fa-solid fa-house"></i> Volver al Inicio
+                        <i class="fa-solid fa-house"></i> Volver a la Ruta
                     </button>
                 </div>
             </div>
@@ -161,20 +359,17 @@
             </div>
         </section>
 
-        <!-- CASES VIEW (EXAMEN PRÁCTICO) -->
-        <!-- CASES VIEW (EXAMEN PRÁCTICO) -->
+
+        <!-- ================= VIEW: CASES VIEW (Examen Práctico) ================= -->
         <section id="cases-view" class="view hidden">
             <div class="cases-header glass-panel animate-slide-up">
                 <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
-                    <button id="btn-back-dashboard-cases" class="btn btn-secondary">
-                        <i class="fa-solid fa-arrow-left"></i> Volver al Simulador Principal
-                    </button>
                     <div class="timer cases-timer">
-                        <i class="fa-solid fa-stopwatch"></i> <span id="cases-timer-display">00:00</span>
+                        <i class="fa-solid fa-stopwatch"></i> Tiempo Transcurrido: <span id="cases-timer-display">00:00</span>
                     </div>
                 </div>
                 <h2>Exámenes Prácticos (TPO)</h2>
-                <h3 class="text-gradient">Resolución y Análisis de Casos</h3>
+                <h3 class="text-gradient">Resolución y Análisis de Casos de Negocio</h3>
                 <p style="color: var(--text-secondary); margin-top: 0.5rem;">Resuelve basándote en la teoría de los 6 PDFs y la Rúbrica de Evaluación.</p>
                 
                 <!-- TABS NAVIGATION -->
@@ -185,7 +380,7 @@
                     <button class="btn btn-secondary pract-tab-btn" data-target="pract-exam-4">Examen 4</button>
                     <button class="btn btn-secondary pract-tab-btn" data-target="pract-exam-5">Examen 5</button>
                     <button id="btn-config-ai" class="btn btn-secondary" style="margin-left: auto; border: 1px dashed var(--accent-primary); color: var(--accent-primary); background: var(--accent-light); padding: 0.5rem 1rem; font-size: 0.9rem;">
-                        <i class="fa-solid fa-robot"></i> Configurar IA
+                        <i class="fa-solid fa-robot"></i> Configurar IA de Calificación
                     </button>
                 </div>
             </div>
@@ -297,21 +492,21 @@
                     </div>
                 </div>
 
-                <!-- SINGLE SHARED FOOTER FOR THE ACTIVE EXAM -->
+                <!-- SINGLE SHARED FOOTER -->
                 <div class="exam-footer" style="justify-content: center; gap: 1rem; margin-top: 2rem; flex-wrap: wrap; padding-top: 2rem; border-top: 1px solid var(--border-glass);">
                     <button id="btn-submit-practical" class="btn btn-secondary btn-large">
-                        <i class="fa-solid fa-save"></i> Guardar Examen Actual
+                        <i class="fa-solid fa-save"></i> Guardar Respuestas
                     </button>
                     <button id="btn-grade-practical" class="btn btn-primary btn-large">
-                        <i class="fa-solid fa-check-double"></i> Calificar Examen Actual
+                        <i class="fa-solid fa-check-double"></i> Calificar con IA / Rúbrica
                     </button>
                     <button id="btn-load-answers" class="btn btn-large" style="background: var(--accent-light); color: var(--accent-primary); border: 1px solid var(--accent-primary);">
-                        <i class="fa-solid fa-graduation-cap"></i> Ver Respuestas 20/20
+                        <i class="fa-solid fa-graduation-cap"></i> Cargar Solucionario Ideal (Estudio)
                     </button>
                     <button id="btn-print-practical" class="btn btn-accent btn-large">
-                        <i class="fa-solid fa-print"></i> Exportar a PDF
+                        <i class="fa-solid fa-print"></i> Exportar Examen (PDF/Imprimir)
                     </button>
-                    <button id="btn-clear-practical" class="btn btn-secondary btn-large" style="color: var(--danger);">
+                    <button id="btn-clear-practical" class="btn btn-danger btn-large">
                         <i class="fa-solid fa-trash"></i> Borrar Todo
                     </button>
                 </div>
@@ -321,26 +516,46 @@
 
     </main>
 
+    <!-- Modal: ESTUDIO EXPRESS (Novedad) -->
+    <div id="express-study-modal" class="modal-overlay hidden">
+        <div class="glass-panel modal-content-glass animate-slide-up">
+            <button id="btn-close-express" class="icon-btn modal-close-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-header-express">
+                <span id="express-node-tag">Nodo 1</span>
+                <h3 id="express-node-title">Fundamentos de Estructura</h3>
+            </div>
+            
+            <div class="digest-content" id="express-node-digest">
+                <!-- Inyectado dinámicamente -->
+            </div>
+            
+            <div class="modal-footer-express">
+                <button class="btn btn-secondary" id="btn-modal-practice"><i class="fa-solid fa-graduation-cap"></i> Práctica Expres (Retroalimentación)</button>
+                <button class="btn btn-primary" id="btn-modal-test"><i class="fa-solid fa-stopwatch"></i> Cuestionario de Examen</button>
+            </div>
+        </div>
+    </div>
+
     <!-- Modal for Loading -->
     <div id="loading-overlay" class="loading-overlay">
         <div class="spinner"></div>
-        <p>Cargando simulador...</p>
+        <p style="font-weight: 700; font-family: 'Outfit'; font-size: 1.25rem;">Cargando tu plataforma inteligente...</p>
     </div>
 
     <!-- Modal for Grading Practical Exam -->
     <div id="grading-modal" class="loading-overlay hidden" style="background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(8px);">
         <div class="glass-panel" style="max-width: 600px; width: 90%; padding: 2.5rem; text-align: center; position: relative;">
-            <button id="btn-close-grading" class="icon-btn" style="position: absolute; top: 1rem; right: 1rem;"><i class="fa-solid fa-times"></i></button>
+            <button id="btn-close-grading" class="icon-btn" style="position: absolute; top: 1.25rem; right: 1.25rem;"><i class="fa-solid fa-xmark"></i></button>
             
             <div id="grading-loading">
                 <i class="fa-solid fa-robot fa-3x" style="color: var(--accent-primary); margin-bottom: 1rem; animation: pulse 1.5s infinite;"></i>
-                <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem;">IA Analizando Respuestas...</h3>
+                <h3 style="font-size: 1.5rem; margin-bottom: 0.5rem; font-family: 'Outfit';">IA Analizando Respuestas...</h3>
                 <p style="color: var(--text-secondary);">Evaluando similitudes, jerarquías, ejemplos y referencias bibliográficas según la Rúbrica.</p>
             </div>
             
             <div id="grading-results" class="hidden">
-                <h2 style="font-size: 2rem; margin-bottom: 1rem;">Tu Calificación</h2>
-                <div class="score-circle" style="margin: 0 auto 1.5rem auto; width: 150px; height: 150px; position: relative;">
+                <h2 style="font-size: 2rem; margin-bottom: 1rem; font-family: 'Outfit';">Tu Calificación</h2>
+                <div class="score-circle" style="margin: 0 auto 1.5rem auto; width: 140px; height: 140px; position: relative;">
                     <svg viewBox="0 0 36 36" class="circular-chart">
                         <path class="circle-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
                         <path id="grading-score-path" class="circle good" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
@@ -348,13 +563,13 @@
                     </svg>
                 </div>
                 
-                <div style="text-align: left; background: var(--bg-secondary); padding: 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--border-glass); margin-bottom: 1.5rem;">
-                    <h4 style="color: var(--text-primary); margin-bottom: 1rem; font-size: 1.1rem;"><i class="fa-solid fa-list-check"></i> Desglose de Rúbrica (Heurística):</h4>
-                    <ul style="list-style: none; padding: 0; color: var(--text-secondary); line-height: 1.8;" id="grading-breakdown">
+                <div style="text-align: left; background: var(--bg-primary); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-glass); margin-bottom: 1.5rem; max-height: 250px; overflow-y: auto;">
+                    <h4 style="color: var(--text-primary); margin-bottom: 0.75rem; font-size: 1.05rem;"><i class="fa-solid fa-list-check"></i> Desglose de Rúbrica Académica:</h4>
+                    <ul style="list-style: none; padding: 0; color: var(--text-secondary); line-height: 1.8; font-size: 0.85rem;" id="grading-breakdown">
                         <!-- Generado por JS -->
                     </ul>
                 </div>
-                <p id="grading-modal-note" style="font-size: 0.85rem; color: var(--text-muted);"><i class="fa-solid fa-info-circle"></i> Nota: Esta es una evaluación automatizada basada en palabras clave, extensión de los argumentos y presencia teórica. Para la nota final oficial, consulta con el docente.</p>
+                <p id="grading-modal-note" style="font-size: 0.8rem; color: var(--text-muted);"><i class="fa-solid fa-info-circle"></i> Nota: Esta es una evaluación automatizada basada en palabras clave, extensión de los argumentos y presencia teórica. Para la nota final oficial, consulta con el docente.</p>
             </div>
         </div>
     </div>
@@ -362,18 +577,18 @@
     <!-- Modal for Configuring AI API Keys -->
     <div id="ai-modal" class="loading-overlay hidden" style="background: rgba(15, 23, 42, 0.95); backdrop-filter: blur(8px);">
         <div class="glass-panel" style="max-width: 650px; width: 90%; padding: 2.5rem; text-align: left; position: relative; max-height: 90vh; overflow-y: auto;">
-            <button id="btn-close-ai" class="icon-btn" style="position: absolute; top: 1rem; right: 1rem;"><i class="fa-solid fa-times"></i></button>
+            <button id="btn-close-ai" class="icon-btn" style="position: absolute; top: 1.25rem; right: 1.25rem;"><i class="fa-solid fa-xmark"></i></button>
             
             <div style="text-align: center; margin-bottom: 2rem;">
                 <i class="fa-solid fa-robot fa-3x" style="color: var(--accent-primary); margin-bottom: 1rem;"></i>
-                <h3 style="font-size: 1.75rem; margin-bottom: 0.5rem;">Configuración de Inteligencia Artificial</h3>
+                <h3 style="font-size: 1.75rem; margin-bottom: 0.5rem; font-family: 'Outfit';">Configuración de Inteligencia Artificial</h3>
                 <p style="color: var(--text-secondary); font-size: 0.95rem;">Configura tus llaves para evaluar y recibir calificaciones inteligentes basadas en la rúbrica y solucionario de TPO.</p>
             </div>
 
-            <div style="background: var(--success-bg); border: 1px solid var(--success); border-radius: var(--radius-md); padding: 1rem; margin-bottom: 1.5rem; display: flex; gap: 0.75rem; align-items: flex-start;">
+            <div style="background: var(--success-bg); border: 1px solid var(--success-border); border-radius: var(--radius-md); padding: 1rem; margin-bottom: 1.5rem; display: flex; gap: 0.75rem; align-items: flex-start;">
                 <i class="fa-solid fa-circle-info" style="color: var(--success); font-size: 1.2rem; margin-top: 0.1rem;"></i>
-                <div style="font-size: 0.85rem; color: var(--text-secondary);">
-                    <strong>Rotación y Estado de Llaves:</strong> Si una llave está agotada o tiene saldo insuficiente, el sistema la marcará de forma visual con un icono rojo de 🔴 <strong>Vencida/Agotada</strong> y pasará a la siguiente de inmediato de forma automatizada.
+                <div style="font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;">
+                    <strong>Rotación y Estado de Llaves:</strong> Si una llave está agotada o tiene saldo insuficiente, el sistema la marcará de forma visual con un icono rojo de 🔴 <strong>Agotada</strong> y pasará a la siguiente de forma automatizada.
                 </div>
             </div>
 
@@ -390,16 +605,17 @@
             <div class="form-group" style="margin-bottom: 1.25rem;">
                 <label for="ai-model-select"><i class="fa-solid fa-brain"></i> Modelo de Inteligencia Artificial:</label>
                 <select id="ai-model-select" class="exam-textarea" style="min-height: 50px; padding: 0.5rem 1rem;">
-                    <!-- Populated dynamically via JS -->
+                    <!-- Populated dynamically -->
                 </select>
             </div>
 
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
-                <label style="font-weight: 600; color: var(--text-primary); margin: 0;"><i class="fa-solid fa-key"></i> API Keys del Proveedor Seleccionado:</label>
+                <label style="font-weight: 700; color: var(--text-primary); margin: 0;"><i class="fa-solid fa-key"></i> API Keys del Proveedor Seleccionado:</label>
                 <button id="btn-reset-keys" class="btn btn-secondary" style="padding: 0.3rem 0.8rem; font-size: 0.8rem; min-height: auto; display: flex; align-items: center; gap: 0.4rem;"><i class="fa-solid fa-rotate-left"></i> Restablecer Agotadas</button>
             </div>
-            <div id="api-keys-container" style="display: flex; flex-direction: column; gap: 0.75rem; max-height: 250px; overflow-y: auto; padding: 1rem; border: 1px solid var(--border-glass); border-radius: var(--radius-md); background: rgba(0,0,0,0.15); margin-bottom: 1.5rem;">
-                <!-- Populated dynamically via JS -->
+            
+            <div id="api-keys-container" style="display: flex; flex-direction: column; gap: 0.75rem; max-height: 200px; overflow-y: auto; padding: 0.75rem; border: 1px solid var(--border-glass); border-radius: var(--radius-md); background: rgba(0,0,0,0.1); margin-bottom: 1.5rem;">
+                <!-- Populated dynamically -->
             </div>
 
             <div style="display: flex; gap: 1rem; justify-content: flex-end;">
