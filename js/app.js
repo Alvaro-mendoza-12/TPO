@@ -89,8 +89,6 @@ const DOM = {
     scoreCirclePath: document.getElementById('score-circle-path'),
     btnReview: document.getElementById('btn-review'),
     btnBackDashboard: document.getElementById('btn-back-dashboard'),
-    btnShowCases: document.getElementById('btn-show-cases'),
-    btnBackDashboardCases: document.getElementById('btn-back-dashboard-cases'),
     reviewContainer: document.getElementById('review-container'),
     
     // Practical Exam features
@@ -207,7 +205,7 @@ function loadProgress() {
     if (saved) {
         const arr = JSON.parse(saved);
         arr.forEach(id => AppState.completedExams.add(id));
-        DOM.completedCount.textContent = AppState.completedExams.size;
+        if (DOM.completedCount) DOM.completedCount.textContent = AppState.completedExams.size;
     }
 }
 
@@ -215,7 +213,7 @@ function saveProgress(examId) {
     if (!examId || examId >= 800) return; // Don't save practice/reinforcement exams in completed list
     AppState.completedExams.add(examId);
     localStorage.setItem('tpo_completed_exams', JSON.stringify(Array.from(AppState.completedExams)));
-    DOM.completedCount.textContent = AppState.completedExams.size;
+    if (DOM.completedCount) DOM.completedCount.textContent = AppState.completedExams.size;
     updatePathProgress();
 }
 
@@ -303,6 +301,13 @@ function switchView(viewId) {
         renderFlashcard();
     } else if (viewId === 'path-view') {
         updatePathProgress();
+    } else if (viewId === 'cases-view') {
+        loadPracticalExamAnswers();
+        startCasesTimer();
+    }
+    
+    if (viewId !== 'cases-view') {
+        clearInterval(AppState.casesTimerInterval);
     }
     
     window.scrollTo(0, 0);
@@ -873,16 +878,6 @@ function setupEventListeners() {
     
     DOM.btnExitExam.addEventListener('click', exitToDashboard);
     DOM.btnBackDashboard.addEventListener('click', exitToDashboard);
-    DOM.btnBackDashboardCases.addEventListener('click', () => {
-        clearInterval(AppState.casesTimerInterval);
-        exitToDashboard();
-    });
-    
-    DOM.btnShowCases.addEventListener('click', () => {
-        switchView('cases-view');
-        loadPracticalExamAnswers();
-        startCasesTimer();
-    });
     
     // Practical Exam features
     DOM.btnSubmitPractical.addEventListener('click', () => {
